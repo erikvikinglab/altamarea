@@ -1,0 +1,112 @@
+{
+  const $ = id => document.getElementById(id), A = window.Altamarea;
+  // Un file trascinato per errore sulla pagina non si apre e non viene letto.
+  for (const ev of ['dragover', 'drop']) addEventListener(ev, e => e.preventDefault());
+
+  // Apertura: la stessa app su computer e telefono.
+  const dillo = (v, a) => { $('esito').textContent = Approdo.detto[a] || ''; };
+  const sulTelefono = l => l.filter(v => v.id !== 'lavori');
+  const largo = A.Schermo($('largo'), { voci: Approdo.arrivo, colonne: 2, suAzione: dillo });
+  const stretto = A.Schermo($('stretto'), { voci: sulTelefono(Approdo.arrivo), suAzione: dillo });
+  const NOTE = { calma: '', arrivo: '1 arriva', vento: '3 in mare' };
+  const PAROLE = { calma: 'Niente di nuovo: le voci restano piccole e lo schermo respira.', arrivo: 'Serve adesso: Arrivi cresce e diventa viola, le altre restano al loro posto.', vento: 'Non può aspettare: il vento prende metà schermo, e nessuna finestra copre il resto.' };
+  const barche = $('nav-eroe').children;
+  document.querySelectorAll('input[name=sit]').forEach(r => r.addEventListener('change', () => {
+    for (const s of [largo, stretto]) s.libera();
+    largo.aggiorna(Approdo[r.value], { subito: true }); stretto.aggiorna(sulTelefono(Approdo[r.value]), { subito: true });
+    const b = [...barche].find(x => x.textContent.startsWith('Barche'));
+    if (NOTE[r.value]) b.dataset.nota = NOTE[r.value]; else delete b.dataset.nota;
+    $('esito').textContent = PAROLE[r.value];
+  }));
+
+  // Confronto: la stessa notizia nelle due app.
+  const c = A.Schermo($('confronto'), { voci: sulTelefono(Approdo.sera), suAzione: (v, a) => { $('d-alta').textContent = Approdo.detto[a]; } });
+  const solita = (forte, chiusa) => {
+    $('s-velo').hidden = !forte || chiusa; $('s-toast').hidden = forte;
+    $('s-n').textContent = forte ? 5 : 4; $('s-vento-n').textContent = forte ? '36 nodi' : '9 nodi';
+  };
+  $('alza').addEventListener('click', e => {
+    const si = e.currentTarget.getAttribute('aria-pressed') !== 'true';
+    e.currentTarget.setAttribute('aria-pressed', si); e.currentTarget.textContent = si ? 'Cala il vento' : 'Alza il vento';
+    c.libera(); c.aggiorna(sulTelefono(si ? Approdo.seraVento : Approdo.sera), { subito: true }); solita(si);
+    $('d-sempre').textContent = si ? 'Una finestra copre tutto e non dice quanto, né quando. Premi OK.' : 'Pallini, riquadri tutti uguali, un avviso in basso.';
+    $('d-alta').textContent = si ? 'Il vento cresce al suo posto: quanto, da che ora, che cosa fare.' : 'Ogni voce dice il suo stato a parole. Niente chiede attenzione.';
+  });
+  $('s-ok').addEventListener('click', () => { solita(true, true); $('d-sempre').textContent = 'Chiusa la finestra, dell’allerta restano un 5 sulla campana e un riquadro come gli altri.'; $('alza').focus(); });
+
+  // Le tre schermate.
+  const metri = { 3: 12, 4: 13, 7: 15, 9: 15, 12: 12 };
+  document.querySelectorAll('input[name=posto]').forEach(r => r.addEventListener('change', () => { $('posto').textContent = `B${r.value}, fino a ${metri[r.value]} metri`; aggiornaLibera(r.value); }));
+  const libera = $('libera');
+  const aggiornaLibera = n => {
+    // Se la domanda è aperta, torna prima al pulsante: il posto è cambiato.
+    document.querySelector('#c-molo .sicura')?.click(); document.querySelector(`input[name=posto][value="${n}"]`).focus({ preventScroll: true });
+    libera.disabled = false; libera.dataset.conferma = `Libeccio perde il posto B${n} e va richiamata.`;
+  };
+  libera.addEventListener('marea-confermato', () => { const r = document.querySelector('input[name=posto]:checked'); if (r) r.checked = false; $('posto').textContent = 'Nessun posto scelto'; libera.disabled = true; });
+  $('arrivo').addEventListener('submit', e => { e.preventDefault(); $('arrivo-e').textContent = A.validaModulo(e.target) ? 'Tutto corretto, si passa al posto.' : ''; });
+  $('nav-app').addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    const s = b.childNodes[1].textContent.trim(); $('t-sez').textContent = s;
+    document.querySelectorAll('#sezioni>[data-s]').forEach(x => { x.hidden = x.dataset.s !== s; });
+  });
+  $('rimanda').addEventListener('click', () => {
+    const d = document.querySelector('#sezioni [data-s=Conti]'); delete $('nav-app').lastElementChild.dataset.nota; delete $('nav-app').lastElementChild.dataset.urgente;
+    d.innerHTML = `<div class="m-avviso" role="status">${A.icona('check')}<p><strong>Nuovo link pronto per Nina</strong>Nell’app vera partirebbe adesso.</p></div>`;
+  });
+
+  // Catalogo.
+  const V = Object.fromEntries(Approdo.voci.map(v => [v.id, v])), esempi = (id, voci) => { $(id).innerHTML = voci.map(([v, f]) => `<div>${A.voce(v, f)}</div>`).join(''); };
+  A.Schermo($('c-schermo'), { voci: sulTelefono(Approdo.arrivo) });
+  const forte = { ...V.vento, ...Approdo.forte };
+  esempi('c-voce', [[V.posti, 'goccia'], [V.posti, 'riga'], [{ ...V.messaggi, livello: 'attivo' }, 'scheda'], [forte, 'piano']]);
+  esempi('c-andamento', [[V.incassi, 'riga'], [{ ...V.incassi, livello: 'attivo' }, 'piano']]);
+  esempi('c-elenco', [[V.arrivi, 'goccia'], [V.arrivi, 'riga'], [{ ...V.arrivi, livello: 'attivo' }, 'scheda']]);
+  const l = sulTelefono(Approdo.arrivo); $('c-bilancio').innerHTML = A.bilancio(l, A.alloca(l));
+  // Negli esempi fermi le voci non si aprono: i pulsanti servono solo dentro Schermo.
+  document.querySelectorAll('#c-voce .m-voce,#c-andamento .m-voce,#c-elenco .m-voce').forEach(v => { v.parentElement.inert = true; });
+
+  const livelli = ['Porto', 'Molo B', 'Posto 7', 'Servizi', 'Corrente'], scendi = $('perc-giu');
+  const limite = () => { scendi.disabled = $('perc').percorso.livelli.length >= livelli.length; };
+  scendi.addEventListener('click', () => { const p = $('perc').percorso; if (p.livelli.length < livelli.length) p.scendi(livelli[p.livelli.length]); limite(); });
+  $('perc').addEventListener('marea-percorso', limite);
+  $('mod').addEventListener('submit', e => { e.preventDefault(); $('mod-e').textContent = A.validaModulo(e.target) ? 'Tutto corretto. Nell’app vera l’armatore sarebbe salvato.' : ''; });
+
+  // Allegato simulato: non c'è nessun campo per i file, quindi niente può essere scelto o inviato.
+  const finto = $('finto'), nome = finto.querySelector('[data-nome]'), barra = $('finto-p'); let giro = 0;
+  finto.addEventListener('click', () => {
+    clearInterval(giro); let n = 0; barra.hidden = false; nome.textContent = 'libeccio.jpg, 2,4 MB';
+    const passo = () => { $('finto-b').value = n; barra.querySelector('div>span').textContent = n < 5 ? `${n} di 5` : 'Finito, per finta'; if (n++ >= 5) clearInterval(giro); };
+    passo(); giro = setInterval(passo, 450);
+  });
+
+  // Icone: ricerca tra le 380.
+  const lib = $('lib'); lib.innerHTML = '<div></div><p role="status" class="muto"></p><div class="lib"></div>';
+  const cerca = A.Campo(lib.firstChild, { tipo: 'ricerca', etichetta: 'Cerca un’icona', segnaposto: 'nave, vento, trash', facoltativo: true }).input;
+  lib.querySelector('.m-sopra span')?.remove();
+  const prime = ['ship', 'wind', 'waves', 'map-pin', 'calendar', 'phone', 'search', 'trash', 'lock', 'cash', 'sun', 'storm'];
+  const mostra = () => {
+    const q = cerca.value.trim(), t = q ? A.cercaIcone(q) : prime;
+    lib.children[1].textContent = !q ? '' : t.length > 12 ? `Le prime 12 di ${t.length}` : t.length ? '' : 'Nessuna icona. Prova una parola più semplice.';
+    lib.lastChild.innerHTML = t.slice(0, 12).map(n => `<span>${A.icona(n)}${n}</span>`).join('');
+  };
+  lib.addEventListener('marea-campo', mostra); mostra();
+
+  // Trova un componente e lo apre nella sua scheda.
+  const art = [...document.querySelectorAll('.lista>article')], titolo = a => a.querySelector('h3').textContent;
+  A.Ricerca($('cerca-c'), { etichetta: 'Trova un componente', segnaposto: 'Per esempio conferma', opzioni: art.map(titolo), suScelta: n => {
+    const a = art.find(x => titolo(x) === n), p = a.closest('[role=tabpanel]');
+    document.querySelector(`[aria-controls="${p.id}"]`).click();
+    document.querySelector('.trovato')?.classList.remove('trovato'); a.classList.add('trovato'); a.scrollIntoView({ block: 'start' });
+  } });
+
+  // Copia il codice.
+  const copia = (testo, fine) => { const no = () => fine('Il browser non permette la copia: seleziona il codice a mano.'); try { navigator.clipboard.writeText(testo).then(() => fine('Copiato'), no); } catch { no(); } };
+  document.addEventListener('click', e => {
+    const b = e.target.closest('[data-copia]'); if (!b) return;
+    if (b.dataset.copia === 'inizio') return copia($('inizio-t').textContent, t => { $('copiato').textContent = t; });
+    copia(b.closest('.cod').querySelector('code').textContent, t => { b.nextElementSibling.textContent = t; });
+  });
+  document.querySelectorAll('.catalogo button.m-etichetta').forEach(b => b.addEventListener('click', () => b.setAttribute('aria-pressed', b.getAttribute('aria-pressed') !== 'true')));
+  A.avvia();
+}
