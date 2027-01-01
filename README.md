@@ -35,6 +35,10 @@ Da provare: https://altamarea.erikvikinglab.com
 
 Lo stesso esempio è in [esempio.html](esempio.html).
 
+## Chiaro e scuro
+
+I colori seguono l’impostazione del dispositivo. Metti in ogni pagina `<meta name="color-scheme" content="light dark">` e dai allo sfondo `var(--ground)` e al testo `var(--ink)`. Per fissare un tema scrivi `data-tema="giorno"` o `data-tema="notte"` nell’elemento `html`, oppure in una sola parte della pagina.
+
 ## Che cosa c’è
 
 | Cartella o file | Contenuto |

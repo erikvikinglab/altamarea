@@ -3,6 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d0d0f" media="(prefers-color-scheme: dark)">
 <title>Altamarea, design system per applicazioni che non interrompono</title>
 <link rel="canonical" href="https://altamarea.erikvikinglab.com/">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
@@ -25,7 +28,7 @@
 <body>
 <a class="salta" href="#contenuto">Vai al contenuto</a>
 <header class="largo">
-  <a href="#inizio" class="marchio"><img src="immagini/logo.svg" width="467" height="114" alt="Altamarea"></a>
+  <a href="#inizio" class="marchio"><picture><source srcset="immagini/logo-notte.svg" media="(prefers-color-scheme: dark)"><img src="immagini/logo.svg" width="467" height="114" alt="Altamarea"></picture></a>
   <nav aria-label="Sezioni">
     <a href="#problema">Cosa risolve</a>
     <a href="#funziona">Come funziona</a>
@@ -590,7 +593,7 @@ Altamarea.cercaIcone('nave')</code></pre><div class="fila"><button type="button"
     <details class="m-dettagli"><summary>È accessibile?<svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></summary><div><p>Ci abbiamo lavorato dall’inizio. Le aree da toccare partono da 44 pixel, tutto si usa da tastiera e un’urgenza nuova viene annunciata ai lettori di schermo senza spostare il focus. Nessuno stato è affidato solo al colore. Non abbiamo ancora fatto una verifica esterna né prove con utenti che usano tecnologie assistive.</p></div></details>
     <details class="m-dettagli"><summary>E se ho più di sette cose da mostrare?<svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></summary><div><p>Sette voci per colonna è il massimo. Le meno importanti si raccolgono in una voce sola, “Altre”, che apre l’elenco completo. Su uno schermo largo le colonne sono due, ognuna con le sue 12 unità.</p></div></details>
     <details class="m-dettagli"><summary>Posso cambiare il viola?<svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></summary><div><p>Sì. I colori sono variabili CSS in <code>tokens.css</code>: cambia <code>--attivo</code> e <code>--focus</code>. Scegli un colore che si legga bene con il testo bianco sopra, e usalo solo per ciò che è attivo.</p></div></details>
-    <details class="m-dettagli"><summary>C’è il tema scuro?<svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></summary><div><p>Sì. Aggiungi <code>data-tema="notte"</code> all’elemento <code>html</code>, oppure a una sola parte della pagina.</p></div></details>
+    <details class="m-dettagli"><summary>C’è il tema scuro?<svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></summary><div><p>Sì, e parte da solo: segue l’impostazione del dispositivo. Per fissarlo scrivi <code>data-tema="notte"</code> o <code>data-tema="giorno"</code> nell’elemento <code>html</code>, oppure in una sola parte della pagina.</p></div></details>
   </div>
   </div>
 </section>
@@ -599,9 +602,9 @@ Altamarea.cercaIcone('nave')</code></pre><div class="fila"><button type="button"
 <footer>
   <div class="riva" style="--p:50%"><svg viewBox="0 0 40 28" aria-hidden="true"><path fill="none" stroke="currentColor" d="M0 27.5C20 27.5 20 .5 40 .5"/></svg></div>
   <div class="largo piede">
-    <div><img src="immagini/logo.svg" width="467" height="114" alt="Altamarea"><p>Il design system per applicazioni che non interrompono.</p></div>
+    <div><picture><source srcset="immagini/logo-notte.svg" media="(prefers-color-scheme: dark)"><img src="immagini/logo.svg" width="467" height="114" alt="Altamarea"></picture><p>Il design system per applicazioni che non interrompono.</p></div>
     <nav aria-label="Fondo pagina"><a href="#funziona">Come funziona</a><a href="#componenti">Componenti</a><a href="#domande">Domande frequenti</a><a href="https://github.com/erikvikinglab/altamarea">GitHub</a><a href="privacy.html">Privacy e cookie</a><a href="altamarea/LICENZE.txt">Licenze dei materiali</a></nav>
-    <div class="lab"><p>Un progetto di</p><a href="https://erikvikinglab.com"><img src="immagini/erik-viking-lab.svg" width="798" height="212" alt="Erik Viking Lab"></a></div>
+    <div class="lab"><p>Un progetto di</p><a href="https://erikvikinglab.com"><picture><source srcset="immagini/erik-viking-lab-notte.svg" media="(prefers-color-scheme: dark)"><img src="immagini/erik-viking-lab.svg" width="798" height="212" alt="Erik Viking Lab"></picture></a></div>
     <p class="muto fine">© 2027 Erik Viking Lab. Questo sito non usa cookie.</p>
   </div>
 </footer>

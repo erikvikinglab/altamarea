@@ -38,7 +38,16 @@ Il viola, `attivo`, dice una cosa sola: questo è attivo adesso. Usalo per il pu
 
 Il rosso cremisi, `errore`, segna i campi da correggere e la scelta che non si annulla in Conferma: contorno, icona e testo. Diventa un fondo solo mentre si preme quella scelta. È un rosso freddo, che tende al viola.
 
-Il nero pieno, `urgente`, è riservato alle voci urgenti e porta sempre anche la parola Urgente. Sui fondi pieni usa `on-attivo` e `on-urgente` per testo e contorni. I due temi sono `giorno` e `notte`; `giorno` è quello predefinito.
+Il nero pieno, `urgente`, è riservato alle voci urgenti e porta sempre anche la parola Urgente. Sui fondi pieni usa `on-attivo` e `on-urgente` per testo e contorni. Per testo, icone e linee viola sul fondo usa `attivo-testo`: di notte è più chiaro di `attivo`.
+
+### Chiaro e scuro
+
+I due temi sono `giorno` e `notte`. Ogni app li gestisce entrambi e, se non dici altro, segue il dispositivo, anche quando cambia mentre l’app è aperta.
+
+- `data-tema="giorno"` o `data-tema="notte"` forza un tema, su tutta la pagina o su una sua parte. Se l’app fa scegliere, offri tre voci: Come il dispositivo, Chiaro, Scuro.
+- Metti nella pagina `<meta name="color-scheme" content="light dark">`: evita il lampo bianco all’apertura e impedisce al telefono di invertire i colori da solo.
+- Dai sempre allo sfondo `ground` e al testo `ink`. Un colore scritto a mano, anche bianco o nero, nell’altro tema si rompe.
+- Grafici e disegni prendono il colore dal testo che li circonda, `currentColor`.
 
 ## Caratteri
 
