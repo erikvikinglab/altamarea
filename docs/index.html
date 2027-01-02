@@ -1,22 +1,26 @@
 <!DOCTYPE html>
-<html lang="it">
+<html lang="en">
 <head>
 <meta charset="utf-8">
+<script src="js/lingua.js" data-lingue="it=it/"></script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0d0d0f" media="(prefers-color-scheme: dark)">
-<title>Altamarea, design system per applicazioni che non interrompono</title>
+<title>Altamarea, a design system for apps that don’t interrupt</title>
 <link rel="canonical" href="https://altamarea.erikvikinglab.com/">
+<link rel="alternate" hreflang="en" href="https://altamarea.erikvikinglab.com/">
+<link rel="alternate" hreflang="it" href="https://altamarea.erikvikinglab.com/it/">
+<link rel="alternate" hreflang="x-default" href="https://altamarea.erikvikinglab.com/">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta property="og:type" content="website"><meta property="og:locale" content="it_IT"><meta property="og:site_name" content="Altamarea"><meta property="og:url" content="https://altamarea.erikvikinglab.com/">
-<meta property="og:title" content="Altamarea, design system per applicazioni che non interrompono">
-<meta property="og:description" content="44 componenti UI in HTML, CSS e JavaScript. Niente popup, niente toast, niente pallini rossi.">
-<meta property="og:image" content="https://altamarea.erikvikinglab.com/immagini/anteprima.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Il logo di Altamarea e l’app di esempio Approdo su un telefono">
+<meta property="og:type" content="website"><meta property="og:locale" content="en_GB"><meta property="og:locale:alternate" content="it_IT"><meta property="og:site_name" content="Altamarea"><meta property="og:url" content="https://altamarea.erikvikinglab.com/">
+<meta property="og:title" content="Altamarea, a design system for apps that don’t interrupt">
+<meta property="og:description" content="44 UI components in HTML, CSS and JavaScript. No pop-ups, no toasts, no red dots.">
+<meta property="og:image" content="https://altamarea.erikvikinglab.com/immagini/anteprima.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="The Altamarea logo and the example app Approdo on a phone">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://altamarea.erikvikinglab.com/#sito","url":"https://altamarea.erikvikinglab.com/","name":"Altamarea","inLanguage":"it","publisher":{"@id":"https://altamarea.erikvikinglab.com/#lab"}},{"@type":"Organization","@id":"https://altamarea.erikvikinglab.com/#lab","name":"Erik Viking Lab","url":"https://erikvikinglab.com","sameAs":["https://github.com/erikvikinglab"]},{"@type":"SoftwareSourceCode","name":"Altamarea","url":"https://altamarea.erikvikinglab.com/","codeRepository":"https://github.com/erikvikinglab/altamarea","license":"https://www.apache.org/licenses/LICENSE-2.0","isAccessibleForFree":true,"programmingLanguage":["JavaScript","CSS","HTML"],"inLanguage":"it","author":{"@id":"https://altamarea.erikvikinglab.com/#lab"},"description":"Design system per applicazioni web: 44 componenti UI in HTML, CSS e JavaScript, senza dipendenze."}]}</script>
-<meta name="description" content="Altamarea è un design system open source per applicazioni web: 44 componenti UI in HTML, CSS e JavaScript, senza dipendenze. Niente popup né pallini rossi.">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://altamarea.erikvikinglab.com/#sito","url":"https://altamarea.erikvikinglab.com/","name":"Altamarea","inLanguage":"en","publisher":{"@id":"https://altamarea.erikvikinglab.com/#lab"}},{"@type":"Organization","@id":"https://altamarea.erikvikinglab.com/#lab","name":"Erik Viking Lab","url":"https://erikvikinglab.com","sameAs":["https://github.com/erikvikinglab"]},{"@type":"SoftwareSourceCode","name":"Altamarea","url":"https://altamarea.erikvikinglab.com/","codeRepository":"https://github.com/erikvikinglab/altamarea","license":"https://www.apache.org/licenses/LICENSE-2.0","isAccessibleForFree":true,"programmingLanguage":["JavaScript","CSS","HTML"],"inLanguage":"en","author":{"@id":"https://altamarea.erikvikinglab.com/#lab"},"description":"Design system for web apps: 44 UI components in HTML, CSS and JavaScript, with no dependencies."}]}</script>
+<meta name="description" content="Altamarea is an open source design system for web apps: 44 UI components in HTML, CSS and JavaScript, with no dependencies. No pop-ups, no red dots.">
 <link rel="icon" href="immagini/icona.svg" type="image/svg+xml">
 <link rel="icon" href="immagini/favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="immagini/icona-180.png">
@@ -26,14 +30,15 @@
 <link rel="stylesheet" href="css/sito.css">
 </head>
 <body>
-<a class="salta" href="#contenuto">Vai al contenuto</a>
+<a class="salta" href="#contenuto">Skip to content</a>
 <header class="largo">
   <a href="#inizio" class="marchio"><picture><source srcset="immagini/logo-notte.svg" media="(prefers-color-scheme: dark)"><img src="immagini/logo.svg" width="467" height="114" alt="Altamarea"></picture></a>
-  <nav aria-label="Sezioni">
-    <a href="#problema">Cosa risolve</a>
-    <a href="#funziona">Come funziona</a>
-    <a href="#differenze">Differenze</a>
-    <a href="#componenti">Componenti</a>
+  <nav class="lingue" aria-label="Language"><a href="./" hreflang="en" lang="en" aria-current="true">English</a><svg viewBox="0 0 18 9" aria-hidden="true"><path d="M0 .5C9 .5 9 8.5 18 8.5"/></svg><a href="it/" hreflang="it" lang="it">Italiano</a></nav>
+  <nav aria-label="Sections" class="sezioni">
+    <a href="#problema">What it solves</a>
+    <a href="#funziona">How it works</a>
+    <a href="#differenze">Differences</a>
+    <a href="#componenti">Components</a>
     <a href="https://github.com/erikvikinglab/altamarea">GitHub</a>
   </nav>
 </header>
@@ -41,16 +46,16 @@
 <main id="contenuto">
 <section class="apre largo" id="inizio">
   <div class="dice">
-    <h1>Un design system per applicazioni che non interrompono</h1>
-    <p class="intro">Altamarea è una libreria di componenti in HTML, CSS e JavaScript. Tu dici quanto conta ogni cosa in questo momento, lei le dà lo spazio giusto sullo schermo. Le altre si fanno piccole da sole.</p>
-    <p class="fila"><a class="m-azione piena" href="https://github.com/erikvikinglab/altamarea">Scarica da GitHub</a><a class="m-azione" href="#componenti">Prova i componenti</a></p>
-    <p class="muto fatti">Gratuito e open source. 44 componenti, 380 icone, nessuna libreria da installare.</p>
+    <h1>A design system for apps that don’t interrupt</h1>
+    <p class="intro">Altamarea is a library of components in HTML, CSS and JavaScript. You say how much each thing matters right now, and it gets the right amount of space on the screen. Everything else shrinks by itself.</p>
+    <p class="fila"><a class="m-azione piena" href="https://github.com/erikvikinglab/altamarea">Download from GitHub</a><a class="m-azione" href="#componenti">Try the components</a></p>
+    <p class="muto fatti">Free and open source. 44 components, 380 icons, no libraries to install.</p>
   </div>
   <figure class="scena">
-    <fieldset class="m-scelta"><legend>Che cosa succede al porto?</legend><div>
-      <label><input type="radio" name="sit" id="s-calma" value="calma">Tutto calmo</label>
-      <label><input type="radio" name="sit" id="s-arrivo" value="arrivo" checked>Arriva una barca</label>
-      <label><input type="radio" name="sit" id="s-vento" value="vento">Vento forte</label>
+    <fieldset class="m-scelta"><legend>What’s happening at the harbour?</legend><div>
+      <label><input type="radio" name="sit" id="s-calma" value="calma">All quiet</label>
+      <label><input type="radio" name="sit" id="s-arrivo" value="arrivo" checked>A boat arrives</label>
+      <label><input type="radio" name="sit" id="s-vento" value="vento">Strong wind</label>
     </div></fieldset>
     <div class="schermi">
       <div class="finestra"><div class="dentro">
@@ -60,10 +65,10 @@
       <div class="telefono"><div class="dentro">
         <div class="barra"><strong>Approdo</strong><span>11:20</span></div>
         <div id="stretto"></div>
-        <nav class="m-nav" id="nav-eroe" aria-label="Sezioni di Approdo, esempio"><button type="button" aria-current="page"><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" /><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /></svg>Oggi</button><button type="button"><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z" /><path d="M15 5.764v15" /><path d="M9 3.236v15" /></svg>Posti</button><button type="button" data-nota="1 arriva"><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 21c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1 .6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1" /><path d="M19.38 20A11.6 11.6 0 0 0 21 14l-9-4-9 4c0 2.9.94 5.34 2.81 7.76" /><path d="M19 13V7a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v6" /><path d="M12 10v4" /><path d="M12 2v3" /></svg>Barche</button><button type="button"><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="12" x="2" y="6" rx="2" /><circle cx="12" cy="12" r="2" /><path d="M6 12h.01M18 12h.01" /></svg>Conti</button></nav>
+        <nav class="m-nav" id="nav-eroe" aria-label="Approdo sections, example"><button type="button" aria-current="page"><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" /><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /></svg>Today</button><button type="button"><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z" /><path d="M15 5.764v15" /><path d="M9 3.236v15" /></svg>Berths</button><button type="button" data-nota="1 arriving"><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 21c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1 .6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1" /><path d="M19.38 20A11.6 11.6 0 0 0 21 14l-9-4-9 4c0 2.9.94 5.34 2.81 7.76" /><path d="M19 13V7a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v6" /><path d="M12 10v4" /><path d="M12 2v3" /></svg>Boats</button><button type="button"><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="12" x="2" y="6" rx="2" /><circle cx="12" cy="12" r="2" /><path d="M6 12h.01M18 12h.01" /></svg>Money</button></nav>
       </div></div>
     </div>
-    <figcaption id="esito" role="status">Approdo è un’app inventata per un piccolo porto turistico. È fatta con i componenti veri: tocca le voci.</figcaption>
+    <figcaption id="esito" role="status">Approdo is a made-up app for a small marina. It’s built with the real components: tap the items.</figcaption>
   </figure>
 </section>
 
@@ -71,26 +76,26 @@
   <div class="riva su" style="--p:58%"><svg viewBox="0 0 40 28" aria-hidden="true"><path fill="none" stroke="currentColor" d="M0 27.5C20 27.5 20 .5 40 .5"/></svg></div>
   <div class="largo">
   <div class="capo">
-    <h2>Il problema: nelle app tutto è urgente allo stesso modo</h2>
-    <p>Ogni funzione nuova porta con sé un avviso, un pallino o una finestra. Presi uno alla volta hanno senso. Insieme coprono il lavoro di chi usa l’app, e la notizia importante si presenta come quella inutile.</p>
+    <h2>The problem: in most apps, everything is equally urgent</h2>
+    <p>Every new feature brings an alert, a dot or a dialog with it. One at a time, they make sense. Together they cover the work of the person using the app, and the news that matters looks just like the news that doesn’t.</p>
   </div>
   <div class="confronto">
     <figure>
-      <figcaption><h3>L’app di sempre</h3><p class="muto" id="d-sempre">Pallini, riquadri tutti uguali, un avviso in basso.</p></figcaption>
+      <figcaption><h3>The usual app</h3><p class="muto" id="d-sempre">Dots, identical boxes, a notice at the bottom.</p></figcaption>
       <div class="telefono"><div class="dentro solita" id="solita">
-        <div class="s-su"><b>Porto</b><span class="s-camp"><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9" /><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0" /></svg><i id="s-n">4</i></span></div>
-        <div class="s-g"><div><small>Arrivi</small><b>3</b></div><div><small>Posti liberi</small><b>6</b></div><div><small>Vento</small><b id="s-vento-n">9 nodi</b></div><div><small>Incassi</small><b>420 €</b></div><div><small>Messaggi</small><b>2</b><i>2</i></div><div><small>Lavori</small><b>1</b><i>1</i></div></div>
-        <div class="s-l"><b>Attività recenti</b><p>Stella ha confermato l’arrivo</p><p>Nina ha pagato 96 €</p><p>Nuovo messaggio da Luca</p></div>
-        <div class="s-toast" id="s-toast"><span>Pagamento ricevuto</span><u>OK</u></div>
-        <div class="s-velo" id="s-velo" hidden><div role="group" aria-label="Esempio di finestra"><b>Allerta vento</b><p>È stata rilevata una condizione che richiede attenzione.</p><button type="button" id="s-ok">OK</button></div></div>
+        <div class="s-su"><b>Marina</b><span class="s-camp"><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9" /><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0" /></svg><i id="s-n">4</i></span></div>
+        <div class="s-g"><div><small>Arrivals</small><b>3</b></div><div><small>Free berths</small><b>6</b></div><div><small>Wind</small><b id="s-vento-n">9 knots</b></div><div><small>Takings</small><b>€420</b></div><div><small>Messages</small><b>2</b><i>2</i></div><div><small>Repairs</small><b>1</b><i>1</i></div></div>
+        <div class="s-l"><b>Recent activity</b><p>Stella confirmed the arrival</p><p>Nina paid €96</p><p>New message from Luca</p></div>
+        <div class="s-toast" id="s-toast"><span>Payment received</span><u>OK</u></div>
+        <div class="s-velo" id="s-velo" hidden><div role="group" aria-label="Example of a dialog"><b>Wind alert</b><p>A condition that requires attention has been detected.</p><button type="button" id="s-ok">OK</button></div></div>
       </div></div>
     </figure>
     <div class="leva">
-      <p>Sono le 17. Arriva la stessa notizia su tutte e due.</p>
-      <button type="button" class="m-azione" id="alza" aria-pressed="false">Alza il vento</button>
+      <p>It’s 17:00. The same news reaches both apps.</p>
+      <button type="button" class="m-azione" id="alza" aria-pressed="false">Raise the wind</button>
     </div>
     <figure>
-      <figcaption><h3>La stessa app con Altamarea</h3><p class="muto" id="d-alta">Ogni voce dice il suo stato a parole. Niente chiede attenzione.</p></figcaption>
+      <figcaption><h3>The same app with Altamarea</h3><p class="muto" id="d-alta">Each item says how it’s doing in words. Nothing asks for attention.</p></figcaption>
       <div class="telefono"><div class="dentro">
         <div class="barra"><strong>Approdo</strong><span>17:00</span></div>
         <div id="confronto"></div>
@@ -98,9 +103,9 @@
     </figure>
   </div>
   <ul class="tre">
-    <li><h3>Meno interruzioni</h3><p>Una novità non si apre sopra a quello che stai facendo. Cambia la voce che la riguarda, nel punto in cui sai già di trovarla.</p></li>
-    <li><h3>Priorità decise una volta sola</h3><p>Nel team si discute di quanto conta una cosa, non di quale riquadro fare più grande. La forma segue da sola, con la stessa regola per tutti.</p></li>
-    <li><h3>Schermate che restano ferme</h3><p>L’ordine delle voci non cambia mai. I cambi che possono attendere arrivano 8 secondi dopo l’ultimo tocco, non sotto il dito.</p></li>
+    <li><h3>Fewer interruptions</h3><p>News doesn’t open on top of what you’re doing. It changes the item it belongs to, in the place where you already know to look.</p></li>
+    <li><h3>Priorities decided once</h3><p>The team discusses how much something matters, not which box to make bigger. The shape follows by itself, with the same rule for everyone.</p></li>
+    <li><h3>Screens that stay put</h3><p>The order of the items never changes. Changes that can wait arrive 8 seconds after the last tap, not under your finger.</p></li>
   </ul>
   </div>
 </section>
@@ -109,26 +114,26 @@
   <div class="riva" style="--p:30%"><svg viewBox="0 0 40 28" aria-hidden="true"><path fill="none" stroke="currentColor" d="M0 27.5C20 27.5 20 .5 40 .5"/></svg></div>
   <div class="largo">
   <div class="capo">
-    <h2>Ogni schermata ha 12 unità di attenzione</h2>
-    <p>È un bilancio: se una voce sale, le altre scendono. Chi progetta assegna un livello, e Altamarea calcola la forma. Sotto vedi la stessa voce nelle sue quattro forme.</p>
+    <h2>Every screen has 12 units of attention</h2>
+    <p>It’s a budget: if one item goes up, the others go down. The designer assigns a level, and Altamarea works out the shape. Below is the same item in its four shapes.</p>
   </div>
-  <div class="forme" id="forme"><figure><div inert><section class="m-voce f-goccia l-fermo con-serie"><button type="button" class="m-testa" aria-expanded="false"><span class="m-nome">Vento</span><span class="m-breve">9 nodi</span></button><div class="m-corpo"></div></section></div><figcaption><b>1</b><span><strong>Goccia, livello fermo</strong>Niente di nuovo</span></figcaption></figure>
-<figure><div inert><section class="m-voce f-riga l-quieto con-serie"><button type="button" class="m-testa" aria-expanded="false"><span class="m-nome">Vento</span><span class="m-tit">Brezza fino a sera</span></button><div class="m-corpo"><span class="m-barre" role="img" aria-label="9 8 nodi, 11 11 nodi, 13 14 nodi, 15 13 nodi, 17 10 nodi, 19 9 nodi"><span class=""><b style="--p:0.5714285714285714"><i></i></b></span><span class=""><b style="--p:0.7857142857142857"><i></i></b></span><span class=""><b style="--p:1"><i></i></b></span><span class=""><b style="--p:0.9285714285714286"><i></i></b></span><span class=""><b style="--p:0.7142857142857143"><i></i></b></span><span class="ora"><b style="--p:0.6428571428571429"><i></i></b></span></span></div></section></div><figcaption><b>2</b><span><strong>Riga, livello quieto</strong>Può aspettare</span></figcaption></figure>
-<figure><div inert><section class="m-voce f-scheda l-attivo con-serie"><button type="button" class="m-testa" aria-expanded="false"><span class="m-nome">Vento</span><span class="m-tit">Il vento sale dalle 19</span></button><div class="m-corpo"><span class="m-barre" role="img" aria-label="15 13 nodi, 16 17 nodi, 17 22 nodi, 18 29 nodi, 19 36 nodi"><span class=""><b style="--p:0.3611111111111111"><i></i></b></span><span class=""><b style="--p:0.4722222222222222"><i></i></b></span><span class=""><b style="--p:0.6111111111111112"><i></i></b></span><span class=""><b style="--p:0.8055555555555556"><i></i></b></span><span class="ora"><b style="--p:1"><i></i></b></span></span></div></section></div><figcaption><b>4</b><span><strong>Scheda, livello attivo</strong>Serve adesso</span></figcaption></figure>
-<figure><div inert><section class="m-voce f-piano l-urgente con-serie"><button type="button" class="m-testa" aria-expanded="true"><span class="m-nome">Vento<strong class="m-urg">Urgente</strong></span><span class="m-tit">Vento a 36 nodi dalle 19</span></button><div class="m-corpo"><span class="m-barre" role="img" aria-label="15 13 nodi, 16 17 nodi, 17 22 nodi, 18 29 nodi, 19 36 nodi"><span class=""><b style="--p:0.3611111111111111"><em>13</em><i></i></b><em>15</em></span><span class=""><b style="--p:0.4722222222222222"><em>17</em><i></i></b><em>16</em></span><span class=""><b style="--p:0.6111111111111112"><em>22</em><i></i></b><em>17</em></span><span class=""><b style="--p:0.8055555555555556"><em>29</em><i></i></b><em>18</em></span><span class="ora"><b style="--p:1"><em>36</em><i></i></b><em>19</em></span></span><div class="m-azioni"><button type="button" class="m-azione " data-azione="avvisa">Avvisa gli equipaggi</button></div></div></section></div><figcaption><b>6</b><span><strong>Piano, livello urgente</strong>Non può aspettare</span></figcaption></figure></div>
+  <div class="forme" id="forme"><figure><div inert><section class="m-voce f-goccia l-fermo con-serie"><button type="button" class="m-testa" aria-expanded="false"><span class="m-nome">Wind</span><span class="m-breve">9 knots</span></button><div class="m-corpo"></div></section></div><figcaption><b>1</b><span><strong>Drop, level fermo</strong>Nothing new</span></figcaption></figure>
+<figure><div inert><section class="m-voce f-riga l-quieto con-serie"><button type="button" class="m-testa" aria-expanded="false"><span class="m-nome">Wind</span><span class="m-tit">Breeze until evening</span></button><div class="m-corpo"><span class="m-barre" role="img" aria-label="9 8 knots, 11 11 knots, 13 14 knots, 15 13 knots, 17 10 knots, 19 9 knots"><span class=""><b style="--p:0.5714285714285714"><i></i></b></span><span class=""><b style="--p:0.7857142857142857"><i></i></b></span><span class=""><b style="--p:1"><i></i></b></span><span class=""><b style="--p:0.9285714285714286"><i></i></b></span><span class=""><b style="--p:0.7142857142857143"><i></i></b></span><span class="ora"><b style="--p:0.6428571428571429"><i></i></b></span></span></div></section></div><figcaption><b>2</b><span><strong>Row, level quieto</strong>It can wait</span></figcaption></figure>
+<figure><div inert><section class="m-voce f-scheda l-attivo con-serie"><button type="button" class="m-testa" aria-expanded="false"><span class="m-nome">Wind</span><span class="m-tit">The wind picks up from 19:00</span></button><div class="m-corpo"><span class="m-barre" role="img" aria-label="15 13 knots, 16 17 knots, 17 22 knots, 18 29 knots, 19 36 knots"><span class=""><b style="--p:0.3611111111111111"><i></i></b></span><span class=""><b style="--p:0.4722222222222222"><i></i></b></span><span class=""><b style="--p:0.6111111111111112"><i></i></b></span><span class=""><b style="--p:0.8055555555555556"><i></i></b></span><span class="ora"><b style="--p:1"><i></i></b></span></span></div></section></div><figcaption><b>4</b><span><strong>Card, level attivo</strong>Needed now</span></figcaption></figure>
+<figure><div inert><section class="m-voce f-piano l-urgente con-serie"><button type="button" class="m-testa" aria-expanded="true"><span class="m-nome">Wind<strong class="m-urg">Urgent</strong></span><span class="m-tit">36-knot wind from 19:00</span></button><div class="m-corpo"><span class="m-barre" role="img" aria-label="15 13 knots, 16 17 knots, 17 22 knots, 18 29 knots, 19 36 knots"><span class=""><b style="--p:0.3611111111111111"><em>13</em><i></i></b><em>15</em></span><span class=""><b style="--p:0.4722222222222222"><em>17</em><i></i></b><em>16</em></span><span class=""><b style="--p:0.6111111111111112"><em>22</em><i></i></b><em>17</em></span><span class=""><b style="--p:0.8055555555555556"><em>29</em><i></i></b><em>18</em></span><span class="ora"><b style="--p:1"><em>36</em><i></i></b><em>19</em></span></span><div class="m-azioni"><button type="button" class="m-azione " data-azione="avvisa">Warn the crews</button></div></div></section></div><figcaption><b>6</b><span><strong>Panel, level urgente</strong>It can’t wait</span></figcaption></figure></div>
   <div class="codice-e-testo">
     <div>
-      <h3>Nel codice scrivi solo quanto conta</h3>
-      <p>Il livello è un dato, come il titolo o l’ora. Quando cambia, la schermata si ridisegna entro le 12 unità. L’algoritmo è una funzione senza dipendenze: si può riscrivere anche in Swift o Kotlin per un’app nativa.</p>
-      <p>Nei test, <code>Altamarea.verifica(voci)</code> elenca le regole violate: troppe voci, due urgenze insieme, testi troppo lunghi.</p>
+      <h3>In the code, you only write how much it matters</h3>
+      <p>The level is data, like the title or the time. When it changes, the screen redraws itself within the 12 units. The algorithm is a function with no dependencies: you can rewrite it in Swift or Kotlin for a native app.</p>
+      <p>In your tests, <code>Altamarea.verifica(voci)</code> lists the rules that are broken: too many items, two urgent ones together, texts that are too long.</p>
     </div>
-    <pre tabindex="0" aria-label="Esempio di codice"><code>{
-  id: 'vento',
-  nome: 'Vento',
+    <pre tabindex="0" aria-label="Code example"><code>{
+  id: 'wind',
+  nome: 'Wind',
   <b>livello: 'urgente'</b>,
-  goccia: '36 nodi',
-  riga: 'Raffiche dalle 19',
-  titolo: 'Vento a 36 nodi dalle 19'
+  goccia: '36 knots',
+  riga: 'Gusts from 19:00',
+  titolo: '36-knot wind from 19:00'
 }</code></pre>
   </div>
   </div>
@@ -138,56 +143,56 @@
   <div class="riva su" style="--p:72%"><svg viewBox="0 0 40 28" aria-hidden="true"><path fill="none" stroke="currentColor" d="M0 27.5C20 27.5 20 .5 40 .5"/></svg></div>
   <div class="largo">
   <div class="capo">
-    <h2>Dentro Approdo, schermata per schermata</h2>
-    <p>Un design system si capisce usandolo. Queste tre schermate sono vere: scegli un posto, correggi il telefono, apri i conti.</p>
+    <h2>Inside Approdo, screen by screen</h2>
+    <p>You understand a design system by using it. These three screens are real: choose a berth, correct the phone number, open the money section.</p>
   </div>
   <div class="schermate">
     <article>
       <div class="telefono"><div class="dentro">
-        <nav class="m-percorso" data-livelli="Porto,Molo B,Posti" aria-label="Percorso, esempio"></nav>
-        <p class="muto stretta">Scegli un posto libero per Libeccio, 12 metri.</p>
-        <fieldset class="molo"><legend class="nascosto">Posti del Molo B</legend><label class="preso"><svg viewBox="0 0 26 84" aria-hidden="true"><path d="M3 84V45.5C3 28 9 18.89999999999999 13 14C17 18.89999999999999 23 28 23 45.5V84Z"/></svg><span>1<span class="nascosto">, occupato</span></span></label><label class="preso"><svg viewBox="0 0 26 84" aria-hidden="true"><path d="M3 84V37.8C3 16.799999999999997 9 5.8799999999999955 13 0C17 5.8799999999999955 23 16.799999999999997 23 37.8V84Z"/></svg><span>2<span class="nascosto">, occupato</span></span></label><label class="libero"><svg viewBox="0 0 26 84" aria-hidden="true"><path d="M3 84V42.199999999999996C3 23.199999999999996 9 13.319999999999993 13 8C17 13.319999999999993 23 23.199999999999996 23 42.199999999999996V84Z"/></svg><span>3<span class="nascosto">, libero</span></span><input type="radio" name="posto" id="posto-3" value="3"></label><label class="libero"><svg viewBox="0 0 26 84" aria-hidden="true"><path d="M3 84V42.199999999999996C3 23.199999999999996 9 13.319999999999993 13 8C17 13.319999999999993 23 23.199999999999996 23 42.199999999999996V84Z"/></svg><span>4<span class="nascosto">, libero</span></span><input type="radio" name="posto" id="posto-4" value="4"></label><label class="preso"><svg viewBox="0 0 26 84" aria-hidden="true"><path d="M3 84V43.3C3 24.799999999999997 9 15.179999999999993 13 10C17 15.179999999999993 23 24.799999999999997 23 43.3V84Z"/></svg><span>5<span class="nascosto">, occupato</span></span></label><label class="preso"><svg viewBox="0 0 26 84" aria-hidden="true"><path d="M3 84V49.9C3 34.4 9 26.339999999999996 13 22C17 26.339999999999996 23 34.4 23 49.9V84Z"/></svg><span>6<span class="nascosto">, occupato</span></span></label><label class="libero"><svg viewBox="0 0 26 84" aria-hidden="true"><path d="M3 84V42.199999999999996C3 23.199999999999996 9 13.319999999999993 13 8C17 13.319999999999993 23 23.199999999999996 23 42.199999999999996V84Z"/></svg><span>7<span class="nascosto">, libero</span></span><input type="radio" name="posto" id="posto-7" value="7" checked></label><label class="preso"><svg viewBox="0 0 26 84" aria-hidden="true"><path d="M3 84V40C3 20 9 9.599999999999994 13 4C17 9.599999999999994 23 20 23 40V84Z"/></svg><span>8<span class="nascosto">, occupato</span></span></label><label class="libero"><svg viewBox="0 0 26 84" aria-hidden="true"><path d="M3 84V42.199999999999996C3 23.199999999999996 9 13.319999999999993 13 8C17 13.319999999999993 23 23.199999999999996 23 42.199999999999996V84Z"/></svg><span>9<span class="nascosto">, libero</span></span><input type="radio" name="posto" id="posto-9" value="9"></label><label class="preso"><svg viewBox="0 0 26 84" aria-hidden="true"><path d="M3 84V47.699999999999996C3 31.199999999999996 9 22.619999999999997 13 18C17 22.619999999999997 23 31.199999999999996 23 47.699999999999996V84Z"/></svg><span>10<span class="nascosto">, occupato</span></span></label><label class="preso"><svg viewBox="0 0 26 84" aria-hidden="true"><path d="M3 84V41.099999999999994C3 21.599999999999994 9 11.459999999999994 13 6C17 11.459999999999994 23 21.599999999999994 23 41.099999999999994V84Z"/></svg><span>11<span class="nascosto">, occupato</span></span></label><label class="libero"><svg viewBox="0 0 26 84" aria-hidden="true"><path d="M3 84V42.199999999999996C3 23.199999999999996 9 13.319999999999993 13 8C17 13.319999999999993 23 23.199999999999996 23 42.199999999999996V84Z"/></svg><span>12<span class="nascosto">, libero</span></span><input type="radio" name="posto" id="posto-12" value="12"></label></fieldset>
-        <p id="posto" role="status" class="grande">B7, fino a 15 metri</p>
-        <div id="c-molo"><button type="button" class="m-azione" data-conferma="Libeccio perde il posto B7 e va richiamata." data-si="Libera" data-no="Tieni" data-segno="trash" id="libera">Libera il posto</button></div>
+        <nav class="m-percorso" data-livelli="Marina,Pier B,Berths" aria-label="Path, example"></nav>
+        <p class="muto stretta">Choose a free berth for Libeccio, 12 metres.</p>
+        <fieldset class="molo"><legend class="nascosto">Berths on Pier B</legend><label class="preso"><svg viewBox="0 0 26 84" aria-hidden="true"><path d="M3 84V45.5C3 28 9 18.89999999999999 13 14C17 18.89999999999999 23 28 23 45.5V84Z"/></svg><span>1<span class="nascosto">, taken</span></span></label><label class="preso"><svg viewBox="0 0 26 84" aria-hidden="true"><path d="M3 84V37.8C3 16.799999999999997 9 5.8799999999999955 13 0C17 5.8799999999999955 23 16.799999999999997 23 37.8V84Z"/></svg><span>2<span class="nascosto">, taken</span></span></label><label class="libero"><svg viewBox="0 0 26 84" aria-hidden="true"><path d="M3 84V42.199999999999996C3 23.199999999999996 9 13.319999999999993 13 8C17 13.319999999999993 23 23.199999999999996 23 42.199999999999996V84Z"/></svg><span>3<span class="nascosto">, free</span></span><input type="radio" name="posto" id="posto-3" value="3"></label><label class="libero"><svg viewBox="0 0 26 84" aria-hidden="true"><path d="M3 84V42.199999999999996C3 23.199999999999996 9 13.319999999999993 13 8C17 13.319999999999993 23 23.199999999999996 23 42.199999999999996V84Z"/></svg><span>4<span class="nascosto">, free</span></span><input type="radio" name="posto" id="posto-4" value="4"></label><label class="preso"><svg viewBox="0 0 26 84" aria-hidden="true"><path d="M3 84V43.3C3 24.799999999999997 9 15.179999999999993 13 10C17 15.179999999999993 23 24.799999999999997 23 43.3V84Z"/></svg><span>5<span class="nascosto">, taken</span></span></label><label class="preso"><svg viewBox="0 0 26 84" aria-hidden="true"><path d="M3 84V49.9C3 34.4 9 26.339999999999996 13 22C17 26.339999999999996 23 34.4 23 49.9V84Z"/></svg><span>6<span class="nascosto">, taken</span></span></label><label class="libero"><svg viewBox="0 0 26 84" aria-hidden="true"><path d="M3 84V42.199999999999996C3 23.199999999999996 9 13.319999999999993 13 8C17 13.319999999999993 23 23.199999999999996 23 42.199999999999996V84Z"/></svg><span>7<span class="nascosto">, free</span></span><input type="radio" name="posto" id="posto-7" value="7" checked></label><label class="preso"><svg viewBox="0 0 26 84" aria-hidden="true"><path d="M3 84V40C3 20 9 9.599999999999994 13 4C17 9.599999999999994 23 20 23 40V84Z"/></svg><span>8<span class="nascosto">, taken</span></span></label><label class="libero"><svg viewBox="0 0 26 84" aria-hidden="true"><path d="M3 84V42.199999999999996C3 23.199999999999996 9 13.319999999999993 13 8C17 13.319999999999993 23 23.199999999999996 23 42.199999999999996V84Z"/></svg><span>9<span class="nascosto">, free</span></span><input type="radio" name="posto" id="posto-9" value="9"></label><label class="preso"><svg viewBox="0 0 26 84" aria-hidden="true"><path d="M3 84V47.699999999999996C3 31.199999999999996 9 22.619999999999997 13 18C17 22.619999999999997 23 31.199999999999996 23 47.699999999999996V84Z"/></svg><span>10<span class="nascosto">, taken</span></span></label><label class="preso"><svg viewBox="0 0 26 84" aria-hidden="true"><path d="M3 84V41.099999999999994C3 21.599999999999994 9 11.459999999999994 13 6C17 11.459999999999994 23 21.599999999999994 23 41.099999999999994V84Z"/></svg><span>11<span class="nascosto">, taken</span></span></label><label class="libero"><svg viewBox="0 0 26 84" aria-hidden="true"><path d="M3 84V42.199999999999996C3 23.199999999999996 9 13.319999999999993 13 8C17 13.319999999999993 23 23.199999999999996 23 42.199999999999996V84Z"/></svg><span>12<span class="nascosto">, free</span></span><input type="radio" name="posto" id="posto-12" value="12"></label></fieldset>
+        <p id="posto" role="status" class="grande">B7, up to 15 metres</p>
+        <div id="c-molo"><button type="button" class="m-azione" data-conferma="Libeccio loses berth B7 and needs a phone call." data-si="Free it" data-no="Keep" data-segno="trash" id="libera">Free the berth</button></div>
       </div></div>
-      <h3>Sai dove sei e che cosa rischi</h3>
-      <p>Il percorso scende un gradino a ogni livello. La conferma prende il posto del pulsante: nessuna finestra sopra la mappa, e la scelta sicura è quella piena.</p>
+      <h3>You know where you are and what’s at stake</h3>
+      <p>The path goes down a step at every level. The confirmation takes the place of the button: no dialog over the map, and the safe choice is the filled one.</p>
     </article>
     <article>
       <div class="telefono"><div class="dentro">
-        <header class="m-testata"><button type="button" aria-label="Indietro, esempio"><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6" /></svg></button><p>Nuovo arrivo</p></header>
-        <ol class="m-passi"><li class="fatto"><svg class="m-icona" viewBox="0 0 24 24" role="img" aria-label="Fatto"><path d="M20 6 9 17l-5-5" /></svg> Barca</li><li aria-current="step">Contatti</li><li>Posto</li></ol>
+        <header class="m-testata"><button type="button" aria-label="Back, example"><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6" /></svg></button><p>New arrival</p></header>
+        <ol class="m-passi"><li class="fatto"><svg class="m-icona" viewBox="0 0 24 24" role="img" aria-label="Done"><path d="M20 6 9 17l-5-5" /></svg> Boat</li><li aria-current="step">Contacts</li><li>Berth</li></ol>
         <form id="arrivo" novalidate>
-          <div data-campo="testo" data-etichetta="Chi è al timone" data-icona="user" data-valore="Marta Riva" data-auto="off"></div>
-          <div data-campo="telefono" data-etichetta="Telefono" data-valore="347 123 45" data-valida data-auto="off"></div>
-          <div data-campo="misura" data-etichetta="Lunghezza della barca" data-valore="12" data-max="48"></div>
-          <div data-campo="ora" data-etichetta="Ora di arrivo" data-valore="11:30"></div>
-          <div><button type="submit" class="m-azione">Continua</button></div>
+          <div data-campo="testo" data-etichetta="Who’s at the helm" data-icona="user" data-valore="Marta Riva" data-auto="off"></div>
+          <div data-campo="telefono" data-etichetta="Phone" data-valore="347 123 45" data-valida data-auto="off"></div>
+          <div data-campo="misura" data-etichetta="Boat length" data-valore="12" data-max="48"></div>
+          <div data-campo="ora" data-etichetta="Arrival time" data-valore="11:30"></div>
+          <div><button type="submit" class="m-azione">Continue</button></div>
           <p role="status" id="arrivo-e" class="stretta"></p>
         </form>
       </div></div>
-      <h3>L’errore dice come rimediare</h3>
-      <p>“Mancano 2 cifre” invece di “valore non valido”. Venti tipi di campo controllano il formato: telefono, IBAN, codice fiscale, partita IVA, date e misure con la loro unità.</p>
+      <h3>The error says how to fix it</h3>
+      <p>“2 digits missing” instead of “invalid value”. Twenty kinds of field check the format: phone, IBAN, Italian tax code and VAT number, dates, and measurements with their unit.</p>
     </article>
     <article>
       <div class="telefono"><div class="dentro">
-        <div class="barra"><strong id="t-sez">Barche</strong><span>11:42</span></div>
+        <div class="barra"><strong id="t-sez">Boats</strong><span>11:42</span></div>
         <div id="sezioni">
-          <div data-s="Oggi" hidden><div class="m-vuoto"><h3>Giornata tranquilla</h3><p>I prossimi arrivi sono alle 15:00 e alle 17:00.</p></div></div>
-          <div data-s="Posti" hidden><div class="m-vuoto"><h3>6 posti liberi</h3><p>Il più grande è il B9, fino a 15 metri.</p></div></div>
-          <div data-s="Barche" class="righe">
-            <div class="m-persona"><span aria-hidden="true">LI</span><span>Libeccio<small>12 m, Marta Riva</small></span><span class="m-stato corso">In arrivo</span></div>
-            <div class="m-persona"><span aria-hidden="true">ST</span><span>Stella<small>9 m, Luca Ferri</small></span><span class="m-stato">Alle 15</span></div>
-            <div class="m-persona"><span aria-hidden="true">NI</span><span>Nina<small>14 m, Sara Conti</small></span><span class="m-stato">Alle 17</span></div>
-            <div class="m-persona"><span aria-hidden="true">OR</span><span>Orsa<small>7 m, Marco Galli</small></span><span class="m-stato fatto">Al B2</span></div>
-            <div class="m-persona"><span aria-hidden="true">TE</span><span>Teti<small>11 m, Lucia Moretti</small></span><span class="m-stato fatto">Al B5</span></div>
+          <div data-s="Today" hidden><div class="m-vuoto"><h3>A quiet day</h3><p>The next arrivals are at 15:00 and 17:00.</p></div></div>
+          <div data-s="Berths" hidden><div class="m-vuoto"><h3>6 free berths</h3><p>The largest is B9, up to 15 metres.</p></div></div>
+          <div data-s="Boats" class="righe">
+            <div class="m-persona"><span aria-hidden="true">LI</span><span>Libeccio<small>12 m, Marta Riva</small></span><span class="m-stato corso">Arriving</span></div>
+            <div class="m-persona"><span aria-hidden="true">ST</span><span>Stella<small>9 m, Luca Ferri</small></span><span class="m-stato">At 15:00</span></div>
+            <div class="m-persona"><span aria-hidden="true">NI</span><span>Nina<small>14 m, Sara Conti</small></span><span class="m-stato">At 17:00</span></div>
+            <div class="m-persona"><span aria-hidden="true">OR</span><span>Orsa<small>7 m, Marco Galli</small></span><span class="m-stato fatto">In B2</span></div>
+            <div class="m-persona"><span aria-hidden="true">TE</span><span>Teti<small>11 m, Lucia Moretti</small></span><span class="m-stato fatto">In B5</span></div>
           </div>
-          <div data-s="Conti" hidden><div class="m-avviso errore"><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg><div><p><strong>96 € non riusciti</strong>La carta di Nina è stata rifiutata alle 11:38.</p><div class="m-azioni"><button type="button" class="m-azione" id="rimanda">Manda un nuovo link</button></div></div></div></div>
+          <div data-s="Money" hidden><div class="m-avviso errore"><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg><div><p><strong>€96 payment failed</strong>Nina’s card was declined at 11:38.</p><div class="m-azioni"><button type="button" class="m-azione" id="rimanda">Send a new link</button></div></div></div></div>
         </div>
-        <nav class="m-nav" id="nav-app" aria-label="Sezioni, esempio"><button type="button"><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" /><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /></svg>Oggi</button><button type="button"><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z" /><path d="M15 5.764v15" /><path d="M9 3.236v15" /></svg>Posti</button><button type="button" aria-current="page"><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 21c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1 .6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1" /><path d="M19.38 20A11.6 11.6 0 0 0 21 14l-9-4-9 4c0 2.9.94 5.34 2.81 7.76" /><path d="M19 13V7a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v6" /><path d="M12 10v4" /><path d="M12 2v3" /></svg>Barche</button><button type="button" data-nota="Urgente" data-urgente><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="12" x="2" y="6" rx="2" /><circle cx="12" cy="12" r="2" /><path d="M6 12h.01M18 12h.01" /></svg>Conti</button></nav>
+        <nav class="m-nav" id="nav-app" aria-label="Sections, example"><button type="button"><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" /><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /></svg>Today</button><button type="button"><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z" /><path d="M15 5.764v15" /><path d="M9 3.236v15" /></svg>Berths</button><button type="button" aria-current="page"><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 21c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1 .6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1" /><path d="M19.38 20A11.6 11.6 0 0 0 21 14l-9-4-9 4c0 2.9.94 5.34 2.81 7.76" /><path d="M19 13V7a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v6" /><path d="M12 10v4" /><path d="M12 2v3" /></svg>Boats</button><button type="button" data-nota="Urgent" data-urgente><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="12" x="2" y="6" rx="2" /><circle cx="12" cy="12" r="2" /><path d="M6 12h.01M18 12h.01" /></svg>Money</button></nav>
       </div></div>
-      <h3>La linea si alza dove serve</h3>
-      <p>Al posto del pallino rosso con un numero, il bordo della navigazione sale sopra la sezione che ha una novità e la dice a parole. Poi torna piatto.</p>
+      <h3>The line rises where it’s needed</h3>
+      <p>Instead of a red dot with a number, the edge of the navigation rises above the section that has news and says it in words. Then it goes flat again.</p>
     </article>
   </div>
   </div>
@@ -197,24 +202,24 @@
   <div class="riva" style="--p:18%"><svg viewBox="0 0 40 28" aria-hidden="true"><path fill="none" stroke="currentColor" d="M0 27.5C20 27.5 20 .5 40 .5"/></svg></div>
   <div class="largo">
   <div class="capo">
-    <h2>Perché è diverso dagli altri design system</h2>
-    <p>Di solito un design system ti dà i pezzi e lascia a te decidere quanto devono farsi notare. Altamarea ha i pezzi e anche la regola che li tiene in equilibrio. Ecco che cosa cambia, caso per caso.</p>
+    <h2>Why it’s different from other design systems</h2>
+    <p>A design system usually gives you the pieces and leaves it to you to decide how much they should stand out. Altamarea has the pieces and also the rule that keeps them in balance. Here’s what changes, case by case.</p>
   </div>
   <div class="m-tabella differenze"><table>
-    <thead><tr><th scope="col">Quando</th><th scope="col">Di solito</th><th scope="col">Con Altamarea</th></tr></thead>
+    <thead><tr><th scope="col">When</th><th scope="col">Usually</th><th scope="col">With Altamarea</th></tr></thead>
     <tbody>
-      <tr><th scope="row">C’è una novità</th><td>Un avviso compare sopra la pagina e sparisce dopo pochi secondi</td><td>Cresce la voce che la riguarda, e resta lì finché serve</td></tr>
-      <tr><th scope="row">Un’azione non si annulla</th><td>Una finestra copre tutto, con due pulsanti dello stesso peso</td><td>La domanda prende il posto del pulsante e la scelta sicura è quella in evidenza</td></tr>
-      <tr><th scope="row">Una sezione ha aggiornamenti</th><td>Un pallino rosso dice quanti, non quali</td><td>La linea si alza e lo dice a parole: “2 in arrivo”, “Urgente”</td></tr>
-      <tr><th scope="row">Si compone la schermata principale</th><td>Riquadri uguali, oppure grandezze scelte caso per caso</td><td>Quattro forme calcolate dal livello, entro 12 unità</td></tr>
-      <tr><th scope="row">Un campo è sbagliato</th><td>Spesso un messaggio generico, a volte solo il colore rosso</td><td>Contorno più spesso, icona e una frase che dice cosa correggere</td></tr>
-      <tr><th scope="row">Qualcosa non si può usare</th><td>È grigio chiaro, e si confonde</td><td>È tratteggiato, quindi si riconosce anche senza colori</td></tr>
-      <tr><th scope="row">Si usa il colore</th><td>Più colori per marchio, categorie e stati</td><td>Uno solo, il viola, e vuol dire “attivo adesso”. Il rosso resta agli errori</td></tr>
+      <tr><th scope="row">There’s news</th><td>A notice appears over the page and disappears after a few seconds</td><td>The item it belongs to grows, and stays there as long as it’s needed</td></tr>
+      <tr><th scope="row">An action can’t be undone</th><td>A dialog covers everything, with two buttons of equal weight</td><td>The question takes the place of the button, and the safe choice stands out</td></tr>
+      <tr><th scope="row">A section has updates</th><td>A red dot says how many, not which ones</td><td>The line rises and says it in words: “2 arriving”, “Urgent”</td></tr>
+      <tr><th scope="row">You lay out the main screen</th><td>Equal boxes, or sizes chosen case by case</td><td>Four shapes worked out from the level, within 12 units</td></tr>
+      <tr><th scope="row">A field is wrong</th><td>Often a generic message, sometimes only the colour red</td><td>A thicker outline, an icon and a sentence that says what to correct</td></tr>
+      <tr><th scope="row">Something can’t be used</th><td>It’s light grey, and easy to miss</td><td>It’s dashed, so you can tell even without colour</td></tr>
+      <tr><th scope="row">Colour is used</th><td>Several colours for brand, categories and states</td><td>Just one, purple, and it means “active now”. Red is kept for errors</td></tr>
     </tbody>
   </table></div>
   <div class="onesto">
-    <h3>Quando conviene sceglierne un altro</h3>
-    <p>Altamarea è giovane. Se ti servono componenti già pronti per React o Vue, un kit per Figma o anni di casi d’uso documentati, oggi un sistema più maturo ti serve meglio. È adatta se parti da zero, se lavori in HTML e JavaScript, o se la tua app ha poche cose importanti che cambiano durante la giornata: prenotazioni, consegne, turni, impianti, assistenza.</p>
+    <h3>When to choose another one</h3>
+    <p>Altamarea is young. If you need ready-made components for React or Vue, a Figma kit or years of documented use cases, today a more mature system will serve you better. It’s a good fit if you’re starting from scratch, if you work in HTML and JavaScript, or if your app has a few important things that change during the day: bookings, deliveries, shifts, equipment, support.</p>
   </div>
   </div>
 </section>
@@ -223,321 +228,321 @@
   <div class="riva su" style="--p:44%"><svg viewBox="0 0 40 28" aria-hidden="true"><path fill="none" stroke="currentColor" d="M0 27.5C20 27.5 20 .5 40 .5"/></svg></div>
   <div class="largo">
   <div class="capo">
-    <h2>I componenti, tutti da provare</h2>
-    <p>Qui ci sono tutti i 44 componenti UI di Altamarea, funzionanti e con il loro codice. Quello che scrivi resta in questa pagina: il sito non invia e non salva niente.</p>
+    <h2>The components, all ready to try</h2>
+    <p>Here are all 44 of Altamarea’s UI components, working and with their code. Names in the code are in Italian, as in the library. What you type stays on this page: the site doesn’t send it or save it.</p>
   </div>
   <div class="cerca-c" id="cerca-c"></div>
   <div class="catalogo">
-<div class="m-schede"><div role="tablist" aria-label="Gruppi di componenti"><button type="button" role="tab" id="tab-Struttura" aria-controls="gr-Struttura" aria-selected="false">Struttura</button><button type="button" role="tab" id="tab-Campi" aria-controls="gr-Campi" aria-selected="false">Campi</button><button type="button" role="tab" id="tab-Controlli" aria-controls="gr-Controlli" aria-selected="true">Controlli</button><button type="button" role="tab" id="tab-Navigazione" aria-controls="gr-Navigazione" aria-selected="false">Navigazione</button><button type="button" role="tab" id="tab-Contenuti" aria-controls="gr-Contenuti" aria-selected="false">Contenuti</button></div></div>
+<div class="m-schede"><div role="tablist" aria-label="Component groups"><button type="button" role="tab" id="tab-Struttura" aria-controls="gr-Struttura" aria-selected="false">Structure</button><button type="button" role="tab" id="tab-Campi" aria-controls="gr-Campi" aria-selected="false">Fields</button><button type="button" role="tab" id="tab-Controlli" aria-controls="gr-Controlli" aria-selected="true">Controls</button><button type="button" role="tab" id="tab-Navigazione" aria-controls="gr-Navigazione" aria-selected="false">Navigation</button><button type="button" role="tab" id="tab-Contenuti" aria-controls="gr-Contenuti" aria-selected="false">Content</button></div></div>
 <div role="tabpanel" id="gr-Struttura" aria-labelledby="tab-Struttura"><div class="lista">
-<article id="c-bilancio-art"><h3>Bilancio</h3><p>Mostra quante unità di attenzione sono state spese. Serve mentre progetti, non nell’app finita.</p><div class="prova"><div id="c-bilancio"></div></div><details class="cod"><summary>Codice</summary><pre tabindex="0" aria-label="Codice di Bilancio"><code>Altamarea.Schermo(elemento, { voci, mostraBilancio: true })</code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copia</button><span role="status" class="muto"></span></div></details></article>
-<article id="c-andamento-art"><h3>Andamento</h3><p>È una voce con una serie di numeri, disegnata senza librerie di grafici.</p><div class="prova"><div id="c-andamento" class="g"></div></div><details class="cod"><summary>Codice</summary><pre tabindex="0" aria-label="Codice di Andamento"><code>{ id: 'vento', nome: 'Vento', unita: 'nodi',
-  serie: [['9', 8], ['11', 11], ['13', 14]], … }</code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copia</button><span role="status" class="muto"></span></div></details></article>
-<article id="c-elenco-art"><h3>Elenco</h3><p>È una voce con righe di testo e dettaglio.</p><div class="prova"><div id="c-elenco" class="g"></div></div><details class="cod"><summary>Codice</summary><pre tabindex="0" aria-label="Codice di Elenco"><code>{ id: 'arrivi', nome: 'Arrivi',
-  elenco: [['Libeccio', '11:30'], ['Stella', '15:00']], … }</code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copia</button><span role="status" class="muto"></span></div></details></article>
-<article id="c-voce-art"><h3>Voce</h3><p>È l’unità di contenuto: un argomento dell’app che cambia forma secondo quanto conta adesso.</p><div class="prova"><div id="c-voce" class="g"></div></div><details class="cod"><summary>Codice</summary><pre tabindex="0" aria-label="Codice di Voce"><code>Altamarea.voce({ id: 'vento', nome: 'Vento', livello: 'urgente',
-  goccia: '36 nodi', riga: 'Raffiche dalle 19',
-  titolo: 'Vento a 36 nodi dalle 19', … }, 'piano')</code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copia</button><span role="status" class="muto"></span></div></details></article>
-<article id="c-schermo-art"><h3>Schermo</h3><p>Distribuisce 12 unità di attenzione tra le voci e le tiene aggiornate.</p><div class="prova"><div id="c-schermo"></div></div><details class="cod"><summary>Codice</summary><pre tabindex="0" aria-label="Codice di Schermo"><code>const oggi = Altamarea.Schermo(elemento, { voci });
+<article id="c-bilancio-art"><h3>Budget</h3><p>Shows how many units of attention have been spent. For use while designing, not in the finished app.</p><div class="prova"><div id="c-bilancio"></div></div><details class="cod"><summary>Code</summary><pre tabindex="0" aria-label="Code for Budget"><code>Altamarea.Schermo(element, { voci, mostraBilancio: true })</code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copy</button><span role="status" class="muto"></span></div></details></article>
+<article id="c-andamento-art"><h3>Trend</h3><p>An item with a series of numbers, drawn without chart libraries.</p><div class="prova"><div id="c-andamento" class="g"></div></div><details class="cod"><summary>Code</summary><pre tabindex="0" aria-label="Code for Trend"><code>{ id: 'wind', nome: 'Wind', unita: 'knots',
+  serie: [['9', 8], ['11', 11], ['13', 14]], … }</code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copy</button><span role="status" class="muto"></span></div></details></article>
+<article id="c-elenco-art"><h3>List</h3><p>An item with lines of text and detail.</p><div class="prova"><div id="c-elenco" class="g"></div></div><details class="cod"><summary>Code</summary><pre tabindex="0" aria-label="Code for List"><code>{ id: 'arrivals', nome: 'Arrivals',
+  elenco: [['Libeccio', '11:30'], ['Stella', '15:00']], … }</code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copy</button><span role="status" class="muto"></span></div></details></article>
+<article id="c-voce-art"><h3>Item</h3><p>The unit of content: a topic in the app that changes shape depending on how much it matters now.</p><div class="prova"><div id="c-voce" class="g"></div></div><details class="cod"><summary>Code</summary><pre tabindex="0" aria-label="Code for Item"><code>Altamarea.voce({ id: 'wind', nome: 'Wind', livello: 'urgente',
+  goccia: '36 knots', riga: 'Gusts from 19:00',
+  titolo: '36-knot wind from 19:00', … }, 'piano')</code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copy</button><span role="status" class="muto"></span></div></details></article>
+<article id="c-schermo-art"><h3>Screen</h3><p>Shares out 12 units of attention among the items and keeps them up to date.</p><div class="prova"><div id="c-schermo"></div></div><details class="cod"><summary>Code</summary><pre tabindex="0" aria-label="Code for Screen"><code>const today = Altamarea.Schermo(element, { voci });
 
-// Dati nuovi: le urgenze entrano subito,
-// il resto aspetta che la persona abbia finito.
-oggi.aggiorna(voci);</code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copia</button><span role="status" class="muto"></span></div></details></article>
+// New data: urgent items come in at once,
+// the rest waits until the person has finished.
+today.aggiorna(voci);</code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copy</button><span role="status" class="muto"></span></div></details></article>
 </div></div>
 <div role="tabpanel" id="gr-Campi" aria-labelledby="tab-Campi"><div class="lista">
-<article id="c-selettore-art"><h3>Selettore</h3><p>Fa prendere una tra più di tre opzioni.</p><div class="prova"><label class="m-campo"><span>Tipo di sosta</span><span class="m-dentro"><select id="sel"><option>Una notte</option><option>Fine settimana</option><option>Un mese</option><option>Tutta la stagione</option></select><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></span></label></div><details class="cod"><summary>Codice</summary><pre tabindex="0" aria-label="Codice di Selettore"><code>&lt;label class=&quot;m-campo&quot;>
-&lt;span>Tipo di sosta&lt;/span>
+<article id="c-selettore-art"><h3>Select</h3><p>Lets you pick one of more than three options.</p><div class="prova"><label class="m-campo"><span>Type of stay</span><span class="m-dentro"><select id="sel"><option>One night</option><option>Weekend</option><option>One month</option><option>Whole season</option></select><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></span></label></div><details class="cod"><summary>Code</summary><pre tabindex="0" aria-label="Code for Select"><code>&lt;label class=&quot;m-campo&quot;>
+&lt;span>Type of stay&lt;/span>
 &lt;span class=&quot;m-dentro&quot;>
 &lt;select id=&quot;sel&quot;>
-&lt;option>Una notte&lt;/option>
-&lt;option>Fine settimana&lt;/option>
-&lt;option>Un mese&lt;/option>
-&lt;option>Tutta la stagione&lt;/option>&lt;/select>
-&lt;span data-icona=&quot;chevron-down&quot;>&lt;/span>&lt;/span>&lt;/label></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copia</button><span role="status" class="muto"></span></div></details></article>
-<article id="c-campoaccesso-art"><h3>Campi per l’accesso</h3><p>I campi di accesso riconoscono utente e password e funzionano con i gestori di password.</p><div class="prova"><div data-campo="utente" data-etichetta="Nome utente" ></div><div data-campo="password" data-etichetta="Password" ></div></div><details class="cod"><summary>Codice</summary><pre tabindex="0" aria-label="Codice di Campi per l’accesso"><code>&lt;div data-campo=&quot;utente&quot; data-etichetta=&quot;Nome utente&quot; >&lt;/div>
-&lt;div data-campo=&quot;password&quot; data-etichetta=&quot;Password&quot; >&lt;/div></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copia</button><span role="status" class="muto"></span></div></details></article>
-<article id="c-testolungo-art"><h3>Testo lungo</h3><p>Raccoglie un testo di più righe.</p><div class="prova"><label class="m-campo"><span>Note sulla barca</span><textarea id="tl" rows="4" placeholder="Che cosa hai notato?" aria-describedby="tl-h">La cima di poppa è consumata. Controllare anche il parabordo.</textarea><small id="tl-h">Le vede solo chi lavora al porto</small></label></div><details class="cod"><summary>Codice</summary><pre tabindex="0" aria-label="Codice di Testo lungo"><code>&lt;label class=&quot;m-campo&quot;>
-&lt;span>Note sulla barca&lt;/span>
-&lt;textarea id=&quot;tl&quot; rows=&quot;4&quot; placeholder=&quot;Che cosa hai notato?&quot; aria-describedby=&quot;tl-h&quot;>La cima di poppa è consumata. Controllare anche il parabordo.&lt;/textarea>
-&lt;small id=&quot;tl-h&quot;>Le vede solo chi lavora al porto&lt;/small>&lt;/label></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copia</button><span role="status" class="muto"></span></div></details></article>
-<article id="c-ricerca-art"><h3>Ricerca</h3><p>Suggerisce mentre scrivi, senza coprire la pagina.</p><div class="prova"><div data-ricerca="Armatore" data-opzioni='["Marta Riva","Luca Ferri","Sara Conti","Marco Galli","Lucia Moretti","Martina Sala"]'></div><p class="l" style="margin-top:10px">Prova a scrivere “mar”</p></div><details class="cod"><summary>Codice</summary><pre tabindex="0" aria-label="Codice di Ricerca"><code>&lt;div data-ricerca=&quot;Armatore&quot; data-opzioni='[&quot;Marta Riva&quot;,&quot;Luca Ferri&quot;,&quot;Sara Conti&quot;,&quot;Marco Galli&quot;,&quot;Lucia Moretti&quot;,&quot;Martina Sala&quot;]'>&lt;/div>
-&lt;p class=&quot;l&quot; style=&quot;margin-top:10px&quot;>Prova a scrivere “mar”&lt;/p></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copia</button><span role="status" class="muto"></span></div></details></article>
-<article id="c-campopagamenti-art"><h3>Campi per i pagamenti</h3><p>I campi di pagamento verificano anche la cifra di controllo, quindi trovano gli errori di battitura.</p><div class="prova"><div data-campo="importo" data-etichetta="Importo" ></div><div data-campo="carta" data-etichetta="Numero della carta" ></div><div data-campo="iban" data-etichetta="IBAN" ></div><div data-campo="fiscale" data-etichetta="Codice fiscale" ></div><div data-campo="iva" data-etichetta="Partita IVA" ></div></div><details class="cod"><summary>Codice</summary><pre tabindex="0" aria-label="Codice di Campi per i pagamenti"><code>&lt;div data-campo=&quot;importo&quot; data-etichetta=&quot;Importo&quot; >&lt;/div>
-&lt;div data-campo=&quot;carta&quot; data-etichetta=&quot;Numero della carta&quot; >&lt;/div>
+&lt;option>One night&lt;/option>
+&lt;option>Weekend&lt;/option>
+&lt;option>One month&lt;/option>
+&lt;option>Whole season&lt;/option>&lt;/select>
+&lt;span data-icona=&quot;chevron-down&quot;>&lt;/span>&lt;/span>&lt;/label></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copy</button><span role="status" class="muto"></span></div></details></article>
+<article id="c-campoaccesso-art"><h3>Sign-in fields</h3><p>Sign-in fields recognise username and password and work with password managers.</p><div class="prova"><div data-campo="utente" data-etichetta="Username" ></div><div data-campo="password" data-etichetta="Password" ></div></div><details class="cod"><summary>Code</summary><pre tabindex="0" aria-label="Code for Sign-in fields"><code>&lt;div data-campo=&quot;utente&quot; data-etichetta=&quot;Username&quot; >&lt;/div>
+&lt;div data-campo=&quot;password&quot; data-etichetta=&quot;Password&quot; >&lt;/div></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copy</button><span role="status" class="muto"></span></div></details></article>
+<article id="c-testolungo-art"><h3>Long text</h3><p>Collects a text of several lines.</p><div class="prova"><label class="m-campo"><span>Notes on the boat</span><textarea id="tl" rows="4" placeholder="What did you notice?" aria-describedby="tl-h">The stern line is worn. Check the fender too.</textarea><small id="tl-h">Only the marina staff can see them</small></label></div><details class="cod"><summary>Code</summary><pre tabindex="0" aria-label="Code for Long text"><code>&lt;label class=&quot;m-campo&quot;>
+&lt;span>Notes on the boat&lt;/span>
+&lt;textarea id=&quot;tl&quot; rows=&quot;4&quot; placeholder=&quot;What did you notice?&quot; aria-describedby=&quot;tl-h&quot;>The stern line is worn. Check the fender too.&lt;/textarea>
+&lt;small id=&quot;tl-h&quot;>Only the marina staff can see them&lt;/small>&lt;/label></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copy</button><span role="status" class="muto"></span></div></details></article>
+<article id="c-ricerca-art"><h3>Search</h3><p>Makes suggestions while you type, without covering the page.</p><div class="prova"><div data-ricerca="Owner" data-opzioni='["Marta Riva","Luca Ferri","Sara Conti","Marco Galli","Lucia Moretti","Martina Sala"]'></div><p class="l" style="margin-top:10px">Try typing “mar”</p></div><details class="cod"><summary>Code</summary><pre tabindex="0" aria-label="Code for Search"><code>&lt;div data-ricerca=&quot;Owner&quot; data-opzioni='[&quot;Marta Riva&quot;,&quot;Luca Ferri&quot;,&quot;Sara Conti&quot;,&quot;Marco Galli&quot;,&quot;Lucia Moretti&quot;,&quot;Martina Sala&quot;]'>&lt;/div>
+&lt;p class=&quot;l&quot; style=&quot;margin-top:10px&quot;>Try typing “mar”&lt;/p></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copy</button><span role="status" class="muto"></span></div></details></article>
+<article id="c-campopagamenti-art"><h3>Payment fields</h3><p>Payment fields also verify the check digit, so they catch typing mistakes.</p><div class="prova"><div data-campo="importo" data-etichetta="Amount" ></div><div data-campo="carta" data-etichetta="Card number" ></div><div data-campo="iban" data-etichetta="IBAN" ></div><div data-campo="fiscale" data-etichetta="Italian tax code" ></div><div data-campo="iva" data-etichetta="Italian VAT number" ></div></div><details class="cod"><summary>Code</summary><pre tabindex="0" aria-label="Code for Payment fields"><code>&lt;div data-campo=&quot;importo&quot; data-etichetta=&quot;Amount&quot; >&lt;/div>
+&lt;div data-campo=&quot;carta&quot; data-etichetta=&quot;Card number&quot; >&lt;/div>
 &lt;div data-campo=&quot;iban&quot; data-etichetta=&quot;IBAN&quot; >&lt;/div>
-&lt;div data-campo=&quot;fiscale&quot; data-etichetta=&quot;Codice fiscale&quot; >&lt;/div>
-&lt;div data-campo=&quot;iva&quot; data-etichetta=&quot;Partita IVA&quot; >&lt;/div></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copia</button><span role="status" class="muto"></span></div></details></article>
-<article id="c-campomoduli-art"><h3>Campi in un modulo</h3><p>Più campi insieme si controllano con una sola chiamata.</p><div class="prova"><form id="mod" novalidate class="g"><div data-campo="testo" data-etichetta="Nome e cognome" data-icona="user" data-segnaposto="Marta Riva" data-auto="name"></div><div data-campo="telefono" data-etichetta="Telefono" ></div><div data-campo="email" data-etichetta="Email" data-facoltativo></div><div><button type="submit" class="m-azione">Salva l’armatore</button></div><p id="mod-e" role="status" style="margin:0;min-height:1.5em"></p></form></div><details class="cod"><summary>Codice</summary><pre tabindex="0" aria-label="Codice di Campi in un modulo"><code>&lt;form id=&quot;mod&quot; novalidate class=&quot;g&quot;>
-&lt;div data-campo=&quot;testo&quot; data-etichetta=&quot;Nome e cognome&quot; data-icona=&quot;user&quot; data-segnaposto=&quot;Marta Riva&quot; data-auto=&quot;name&quot;>&lt;/div>
-&lt;div data-campo=&quot;telefono&quot; data-etichetta=&quot;Telefono&quot; >&lt;/div>
+&lt;div data-campo=&quot;fiscale&quot; data-etichetta=&quot;Italian tax code&quot; >&lt;/div>
+&lt;div data-campo=&quot;iva&quot; data-etichetta=&quot;Italian VAT number&quot; >&lt;/div></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copy</button><span role="status" class="muto"></span></div></details></article>
+<article id="c-campomoduli-art"><h3>Fields in a form</h3><p>Several fields together are checked with a single call.</p><div class="prova"><form id="mod" novalidate class="g"><div data-campo="testo" data-etichetta="Full name" data-icona="user" data-segnaposto="Marta Riva" data-auto="name"></div><div data-campo="telefono" data-etichetta="Phone" ></div><div data-campo="email" data-etichetta="Email" data-facoltativo></div><div><button type="submit" class="m-azione">Save the owner</button></div><p id="mod-e" role="status" style="margin:0;min-height:1.5em"></p></form></div><details class="cod"><summary>Code</summary><pre tabindex="0" aria-label="Code for Fields in a form"><code>&lt;form id=&quot;mod&quot; novalidate class=&quot;g&quot;>
+&lt;div data-campo=&quot;testo&quot; data-etichetta=&quot;Full name&quot; data-icona=&quot;user&quot; data-segnaposto=&quot;Marta Riva&quot; data-auto=&quot;name&quot;>&lt;/div>
+&lt;div data-campo=&quot;telefono&quot; data-etichetta=&quot;Phone&quot; >&lt;/div>
 &lt;div data-campo=&quot;email&quot; data-etichetta=&quot;Email&quot; data-facoltativo>&lt;/div>
 &lt;div>
-&lt;button type=&quot;submit&quot; class=&quot;m-azione&quot;>Salva l’armatore&lt;/button>&lt;/div>
+&lt;button type=&quot;submit&quot; class=&quot;m-azione&quot;>Save the owner&lt;/button>&lt;/div>
 &lt;p id=&quot;mod-e&quot; role=&quot;status&quot; style=&quot;margin:0;min-height:1.5em&quot;>&lt;/p>
-&lt;/form></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copia</button><span role="status" class="muto"></span></div></details></article>
-<article id="c-campocontatti-art"><h3>Campi per i contatti</h3><p>I campi di contatto hanno l’icona del dato e controllano il formato.</p><div class="prova"><div data-campo="telefono" data-etichetta="Telefono" data-aiuto="Tocca il prefisso per cambiare paese"></div><div data-campo="email" data-etichetta="Email" ></div><div data-campo="indirizzo" data-etichetta="Indirizzo" ></div><div data-campo="cap" data-etichetta="CAP" ></div><div data-campo="sito" data-etichetta="Sito web" data-facoltativo></div></div><details class="cod"><summary>Codice</summary><pre tabindex="0" aria-label="Codice di Campi per i contatti"><code>&lt;div data-campo=&quot;telefono&quot; data-etichetta=&quot;Telefono&quot; data-aiuto=&quot;Tocca il prefisso per cambiare paese&quot;>&lt;/div>
+&lt;/form></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copy</button><span role="status" class="muto"></span></div></details></article>
+<article id="c-campocontatti-art"><h3>Contact fields</h3><p>Contact fields show an icon for the kind of data and check the format.</p><div class="prova"><div data-campo="telefono" data-etichetta="Phone" data-aiuto="Tap the prefix to change country"></div><div data-campo="email" data-etichetta="Email" ></div><div data-campo="indirizzo" data-etichetta="Address" ></div><div data-campo="cap" data-etichetta="Postcode" ></div><div data-campo="sito" data-etichetta="Website" data-facoltativo></div></div><details class="cod"><summary>Code</summary><pre tabindex="0" aria-label="Code for Contact fields"><code>&lt;div data-campo=&quot;telefono&quot; data-etichetta=&quot;Phone&quot; data-aiuto=&quot;Tap the prefix to change country&quot;>&lt;/div>
 &lt;div data-campo=&quot;email&quot; data-etichetta=&quot;Email&quot; >&lt;/div>
-&lt;div data-campo=&quot;indirizzo&quot; data-etichetta=&quot;Indirizzo&quot; >&lt;/div>
-&lt;div data-campo=&quot;cap&quot; data-etichetta=&quot;CAP&quot; >&lt;/div>
-&lt;div data-campo=&quot;sito&quot; data-etichetta=&quot;Sito web&quot; data-facoltativo>&lt;/div></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copia</button><span role="status" class="muto"></span></div></details></article>
-<article id="c-campomisure-art"><h3>Campi per le misure</h3><p>I campi di misura mostrano l’unità dentro il campo, a destra.</p><div class="prova"><div data-campo="misura" data-etichetta="Lunghezza della cima" data-valore="1,8"></div><div data-campo="misura" data-etichetta="Pescaggio" data-unita="cm,mm,pollici" data-valore="180"></div><div data-campo="peso" data-etichetta="Peso" data-valore="940"></div><div data-campo="percentuale" data-etichetta="Sconto" data-min="0" data-max="100"></div><div data-campo="numero" data-etichetta="Pressione dell’acqua" data-unita="bar" data-icona="gauge" data-segnaposto="3,5"></div><div data-campo="data" data-etichetta="Data di arrivo" ></div><div data-campo="ora" data-etichetta="Ora di arrivo" ></div></div><details class="cod"><summary>Codice</summary><pre tabindex="0" aria-label="Codice di Campi per le misure"><code>&lt;div data-campo=&quot;misura&quot; data-etichetta=&quot;Lunghezza della cima&quot; data-valore=&quot;1,8&quot;>&lt;/div>
-&lt;div data-campo=&quot;misura&quot; data-etichetta=&quot;Pescaggio&quot; data-unita=&quot;cm,mm,pollici&quot; data-valore=&quot;180&quot;>&lt;/div>
-&lt;div data-campo=&quot;peso&quot; data-etichetta=&quot;Peso&quot; data-valore=&quot;940&quot;>&lt;/div>
-&lt;div data-campo=&quot;percentuale&quot; data-etichetta=&quot;Sconto&quot; data-min=&quot;0&quot; data-max=&quot;100&quot;>&lt;/div>
-&lt;div data-campo=&quot;numero&quot; data-etichetta=&quot;Pressione dell’acqua&quot; data-unita=&quot;bar&quot; data-icona=&quot;gauge&quot; data-segnaposto=&quot;3,5&quot;>&lt;/div>
-&lt;div data-campo=&quot;data&quot; data-etichetta=&quot;Data di arrivo&quot; >&lt;/div>
-&lt;div data-campo=&quot;ora&quot; data-etichetta=&quot;Ora di arrivo&quot; >&lt;/div></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copia</button><span role="status" class="muto"></span></div></details></article>
-<article id="c-campo-art"><h3>Campo</h3><p>Raccoglie un dato scritto dalla persona, semplice o con un formato preciso.</p><div class="prova"><div data-campo="testo" data-etichetta="Vuoto, con segnaposto" data-segnaposto="Per esempio Libeccio" data-aiuto="Il nome che vedrai nell’elenco"></div><div data-campo="testo" data-etichetta="Compilato" data-valore="Libeccio"></div><div data-campo="email" data-etichetta="Corretto" data-valore="marta@esempio.it" data-valida></div><div data-campo="email" data-etichetta="Sbagliato" data-valore="marta.esempio.it" data-valida></div><div data-campo="testo" data-etichetta="Colore" data-facoltativo data-segnaposto="Per esempio blu scuro"></div><div data-campo="testo" data-etichetta="Disattivato" data-disattivato data-valore="Porto Vecchio" data-aiuto="Lo può cambiare solo chi amministra"></div><div data-campo="telefono" data-etichetta="Disattivato, con prefisso" data-disattivato data-valore="347 123 4567"></div><div data-campo="testo" data-etichetta="Sola lettura" data-lettura data-valore="Ricevuta 2027-014"></div></div><details class="cod"><summary>Codice</summary><pre tabindex="0" aria-label="Codice di Campo"><code>&lt;div data-campo=&quot;testo&quot; data-etichetta=&quot;Vuoto, con segnaposto&quot; data-segnaposto=&quot;Per esempio Libeccio&quot; data-aiuto=&quot;Il nome che vedrai nell’elenco&quot;>&lt;/div>
-&lt;div data-campo=&quot;testo&quot; data-etichetta=&quot;Compilato&quot; data-valore=&quot;Libeccio&quot;>&lt;/div>
-&lt;div data-campo=&quot;email&quot; data-etichetta=&quot;Corretto&quot; data-valore=&quot;marta@esempio.it&quot; data-valida>&lt;/div>
-&lt;div data-campo=&quot;email&quot; data-etichetta=&quot;Sbagliato&quot; data-valore=&quot;marta.esempio.it&quot; data-valida>&lt;/div>
-&lt;div data-campo=&quot;testo&quot; data-etichetta=&quot;Colore&quot; data-facoltativo data-segnaposto=&quot;Per esempio blu scuro&quot;>&lt;/div>
-&lt;div data-campo=&quot;testo&quot; data-etichetta=&quot;Disattivato&quot; data-disattivato data-valore=&quot;Porto Vecchio&quot; data-aiuto=&quot;Lo può cambiare solo chi amministra&quot;>&lt;/div>
-&lt;div data-campo=&quot;telefono&quot; data-etichetta=&quot;Disattivato, con prefisso&quot; data-disattivato data-valore=&quot;347 123 4567&quot;>&lt;/div>
-&lt;div data-campo=&quot;testo&quot; data-etichetta=&quot;Sola lettura&quot; data-lettura data-valore=&quot;Ricevuta 2027-014&quot;>&lt;/div></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copia</button><span role="status" class="muto"></span></div></details></article>
-<article id="c-campoerrori-art"><h3>Campi con errori</h3><p>Un errore dice cosa correggere, con parole precise.</p><div class="prova"><div data-campo="telefono" data-etichetta="Telefono" data-valore="347 123 45" data-valida></div><div data-campo="email" data-etichetta="Email" data-valore="marta@esempio" data-valida></div><div data-campo="utente" data-etichetta="Nome utente" data-valore="marta riva" data-valida></div><div data-campo="password" data-etichetta="Password" data-valore="mareggiata" data-valida></div><div data-campo="indirizzo" data-etichetta="Indirizzo" data-valore="Via Roma" data-valida></div><div data-campo="sito" data-etichetta="Sito web" data-valore="porto" data-valida></div><div data-campo="iban" data-etichetta="IBAN" data-valore="IT60X0542811101000000123457" data-valida></div><div data-campo="fiscale" data-etichetta="Codice fiscale" data-valore="RSSMRA85T10A562" data-valida></div><div data-campo="misura" data-etichetta="Lunghezza della cima" data-valore="12" data-max="5" data-valida></div><div data-campo="data" data-etichetta="Data di arrivo" data-valore="31/02/2027" data-valida></div></div><details class="cod"><summary>Codice</summary><pre tabindex="0" aria-label="Codice di Campi con errori"><code>&lt;div data-campo=&quot;telefono&quot; data-etichetta=&quot;Telefono&quot; data-valore=&quot;347 123 45&quot; data-valida>&lt;/div>
+&lt;div data-campo=&quot;indirizzo&quot; data-etichetta=&quot;Address&quot; >&lt;/div>
+&lt;div data-campo=&quot;cap&quot; data-etichetta=&quot;Postcode&quot; >&lt;/div>
+&lt;div data-campo=&quot;sito&quot; data-etichetta=&quot;Website&quot; data-facoltativo>&lt;/div></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copy</button><span role="status" class="muto"></span></div></details></article>
+<article id="c-campomisure-art"><h3>Measurement fields</h3><p>Measurement fields show the unit inside the field, on the right.</p><div class="prova"><div data-campo="misura" data-etichetta="Rope length" data-valore="1.8"></div><div data-campo="misura" data-etichetta="Draught" data-unita="cm,mm,inches" data-valore="180"></div><div data-campo="peso" data-etichetta="Weight" data-valore="940"></div><div data-campo="percentuale" data-etichetta="Discount" data-min="0" data-max="100"></div><div data-campo="numero" data-etichetta="Water pressure" data-unita="bar" data-icona="gauge" data-segnaposto="3.5"></div><div data-campo="data" data-etichetta="Arrival date" ></div><div data-campo="ora" data-etichetta="Arrival time" ></div></div><details class="cod"><summary>Code</summary><pre tabindex="0" aria-label="Code for Measurement fields"><code>&lt;div data-campo=&quot;misura&quot; data-etichetta=&quot;Rope length&quot; data-valore=&quot;1.8&quot;>&lt;/div>
+&lt;div data-campo=&quot;misura&quot; data-etichetta=&quot;Draught&quot; data-unita=&quot;cm,mm,inches&quot; data-valore=&quot;180&quot;>&lt;/div>
+&lt;div data-campo=&quot;peso&quot; data-etichetta=&quot;Weight&quot; data-valore=&quot;940&quot;>&lt;/div>
+&lt;div data-campo=&quot;percentuale&quot; data-etichetta=&quot;Discount&quot; data-min=&quot;0&quot; data-max=&quot;100&quot;>&lt;/div>
+&lt;div data-campo=&quot;numero&quot; data-etichetta=&quot;Water pressure&quot; data-unita=&quot;bar&quot; data-icona=&quot;gauge&quot; data-segnaposto=&quot;3.5&quot;>&lt;/div>
+&lt;div data-campo=&quot;data&quot; data-etichetta=&quot;Arrival date&quot; >&lt;/div>
+&lt;div data-campo=&quot;ora&quot; data-etichetta=&quot;Arrival time&quot; >&lt;/div></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copy</button><span role="status" class="muto"></span></div></details></article>
+<article id="c-campo-art"><h3>Field</h3><p>Collects something the person types, either free text or a precise format.</p><div class="prova"><div data-campo="testo" data-etichetta="Empty, with placeholder" data-segnaposto="For example Libeccio" data-aiuto="The name you’ll see in the list"></div><div data-campo="testo" data-etichetta="Filled in" data-valore="Libeccio"></div><div data-campo="email" data-etichetta="Correct" data-valore="marta@esempio.it" data-valida></div><div data-campo="email" data-etichetta="Wrong" data-valore="marta.esempio.it" data-valida></div><div data-campo="testo" data-etichetta="Colour" data-facoltativo data-segnaposto="For example dark blue"></div><div data-campo="testo" data-etichetta="Disabled" data-disattivato data-valore="Porto Vecchio" data-aiuto="Only an administrator can change it"></div><div data-campo="telefono" data-etichetta="Disabled, with prefix" data-disattivato data-valore="347 123 4567"></div><div data-campo="testo" data-etichetta="Read only" data-lettura data-valore="Receipt 2027-014"></div></div><details class="cod"><summary>Code</summary><pre tabindex="0" aria-label="Code for Field"><code>&lt;div data-campo=&quot;testo&quot; data-etichetta=&quot;Empty, with placeholder&quot; data-segnaposto=&quot;For example Libeccio&quot; data-aiuto=&quot;The name you’ll see in the list&quot;>&lt;/div>
+&lt;div data-campo=&quot;testo&quot; data-etichetta=&quot;Filled in&quot; data-valore=&quot;Libeccio&quot;>&lt;/div>
+&lt;div data-campo=&quot;email&quot; data-etichetta=&quot;Correct&quot; data-valore=&quot;marta@esempio.it&quot; data-valida>&lt;/div>
+&lt;div data-campo=&quot;email&quot; data-etichetta=&quot;Wrong&quot; data-valore=&quot;marta.esempio.it&quot; data-valida>&lt;/div>
+&lt;div data-campo=&quot;testo&quot; data-etichetta=&quot;Colour&quot; data-facoltativo data-segnaposto=&quot;For example dark blue&quot;>&lt;/div>
+&lt;div data-campo=&quot;testo&quot; data-etichetta=&quot;Disabled&quot; data-disattivato data-valore=&quot;Porto Vecchio&quot; data-aiuto=&quot;Only an administrator can change it&quot;>&lt;/div>
+&lt;div data-campo=&quot;telefono&quot; data-etichetta=&quot;Disabled, with prefix&quot; data-disattivato data-valore=&quot;347 123 4567&quot;>&lt;/div>
+&lt;div data-campo=&quot;testo&quot; data-etichetta=&quot;Read only&quot; data-lettura data-valore=&quot;Receipt 2027-014&quot;>&lt;/div></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copy</button><span role="status" class="muto"></span></div></details></article>
+<article id="c-campoerrori-art"><h3>Fields with errors</h3><p>An error says what to correct, in precise words.</p><div class="prova"><div data-campo="telefono" data-etichetta="Phone" data-valore="347 123 45" data-valida></div><div data-campo="email" data-etichetta="Email" data-valore="marta@esempio" data-valida></div><div data-campo="utente" data-etichetta="Username" data-valore="marta riva" data-valida></div><div data-campo="password" data-etichetta="Password" data-valore="mareggiata" data-valida></div><div data-campo="indirizzo" data-etichetta="Address" data-valore="Via Roma" data-valida></div><div data-campo="sito" data-etichetta="Website" data-valore="porto" data-valida></div><div data-campo="iban" data-etichetta="IBAN" data-valore="IT60X0542811101000000123457" data-valida></div><div data-campo="fiscale" data-etichetta="Italian tax code" data-valore="RSSMRA85T10A562" data-valida></div><div data-campo="misura" data-etichetta="Rope length" data-valore="12" data-max="5" data-valida></div><div data-campo="data" data-etichetta="Arrival date" data-valore="31/02/2027" data-valida></div></div><details class="cod"><summary>Code</summary><pre tabindex="0" aria-label="Code for Fields with errors"><code>&lt;div data-campo=&quot;telefono&quot; data-etichetta=&quot;Phone&quot; data-valore=&quot;347 123 45&quot; data-valida>&lt;/div>
 &lt;div data-campo=&quot;email&quot; data-etichetta=&quot;Email&quot; data-valore=&quot;marta@esempio&quot; data-valida>&lt;/div>
-&lt;div data-campo=&quot;utente&quot; data-etichetta=&quot;Nome utente&quot; data-valore=&quot;marta riva&quot; data-valida>&lt;/div>
+&lt;div data-campo=&quot;utente&quot; data-etichetta=&quot;Username&quot; data-valore=&quot;marta riva&quot; data-valida>&lt;/div>
 &lt;div data-campo=&quot;password&quot; data-etichetta=&quot;Password&quot; data-valore=&quot;mareggiata&quot; data-valida>&lt;/div>
-&lt;div data-campo=&quot;indirizzo&quot; data-etichetta=&quot;Indirizzo&quot; data-valore=&quot;Via Roma&quot; data-valida>&lt;/div>
-&lt;div data-campo=&quot;sito&quot; data-etichetta=&quot;Sito web&quot; data-valore=&quot;porto&quot; data-valida>&lt;/div>
+&lt;div data-campo=&quot;indirizzo&quot; data-etichetta=&quot;Address&quot; data-valore=&quot;Via Roma&quot; data-valida>&lt;/div>
+&lt;div data-campo=&quot;sito&quot; data-etichetta=&quot;Website&quot; data-valore=&quot;porto&quot; data-valida>&lt;/div>
 &lt;div data-campo=&quot;iban&quot; data-etichetta=&quot;IBAN&quot; data-valore=&quot;IT60X0542811101000000123457&quot; data-valida>&lt;/div>
-&lt;div data-campo=&quot;fiscale&quot; data-etichetta=&quot;Codice fiscale&quot; data-valore=&quot;RSSMRA85T10A562&quot; data-valida>&lt;/div>
-&lt;div data-campo=&quot;misura&quot; data-etichetta=&quot;Lunghezza della cima&quot; data-valore=&quot;12&quot; data-max=&quot;5&quot; data-valida>&lt;/div>
-&lt;div data-campo=&quot;data&quot; data-etichetta=&quot;Data di arrivo&quot; data-valore=&quot;31/02/2027&quot; data-valida>&lt;/div></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copia</button><span role="status" class="muto"></span></div></details></article>
+&lt;div data-campo=&quot;fiscale&quot; data-etichetta=&quot;Italian tax code&quot; data-valore=&quot;RSSMRA85T10A562&quot; data-valida>&lt;/div>
+&lt;div data-campo=&quot;misura&quot; data-etichetta=&quot;Rope length&quot; data-valore=&quot;12&quot; data-max=&quot;5&quot; data-valida>&lt;/div>
+&lt;div data-campo=&quot;data&quot; data-etichetta=&quot;Arrival date&quot; data-valore=&quot;31/02/2027&quot; data-valida>&lt;/div></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copy</button><span role="status" class="muto"></span></div></details></article>
 </div></div>
 <div role="tabpanel" id="gr-Controlli" aria-labelledby="tab-Controlli"><div class="lista">
-<article id="c-cursore-art"><h3>Cursore</h3><p>Sceglie un valore quando la precisione non conta.</p><div class="prova"><div class="m-cursore" data-unita="€"><div><label for="cu">Spesa massima a notte</label><output for="cu"></output></div><input id="cu" type="range" min="0" max="500" step="10" value="180"></div></div><details class="cod"><summary>Codice</summary><pre tabindex="0" aria-label="Codice di Cursore"><code>&lt;div class=&quot;m-cursore&quot; data-unita=&quot;€&quot;>
+<article id="c-cursore-art"><h3>Slider</h3><p>Chooses a value when precision doesn’t matter.</p><div class="prova"><div class="m-cursore" data-unita="€"><div><label for="cu">Maximum price per night</label><output for="cu"></output></div><input id="cu" type="range" min="0" max="500" step="10" value="180"></div></div><details class="cod"><summary>Code</summary><pre tabindex="0" aria-label="Code for Slider"><code>&lt;div class=&quot;m-cursore&quot; data-unita=&quot;€&quot;>
 &lt;div>
-&lt;label for=&quot;cu&quot;>Spesa massima a notte&lt;/label>
+&lt;label for=&quot;cu&quot;>Maximum price per night&lt;/label>
 &lt;output for=&quot;cu&quot;>&lt;/output>&lt;/div>
-&lt;input id=&quot;cu&quot; type=&quot;range&quot; min=&quot;0&quot; max=&quot;500&quot; step=&quot;10&quot; value=&quot;180&quot;>&lt;/div></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copia</button><span role="status" class="muto"></span></div></details></article>
-<article id="c-scelta-art"><h3>Scelta</h3><p>Fa prendere una tra due o tre opzioni, tutte visibili.</p><div class="prova"><fieldset class="m-scelta"><legend>Lato di ormeggio</legend><div><label><input type="radio" name="lato" id="c-sc1" checked>Destra</label><label><input type="radio" name="lato" id="c-sc2">Sinistra</label></div></fieldset></div><details class="cod"><summary>Codice</summary><pre tabindex="0" aria-label="Codice di Scelta"><code>&lt;fieldset class=&quot;m-scelta&quot;>
-&lt;legend>Lato di ormeggio&lt;/legend>
+&lt;input id=&quot;cu&quot; type=&quot;range&quot; min=&quot;0&quot; max=&quot;500&quot; step=&quot;10&quot; value=&quot;180&quot;>&lt;/div></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copy</button><span role="status" class="muto"></span></div></details></article>
+<article id="c-scelta-art"><h3>Choice</h3><p>Lets you pick one of two or three options, all visible.</p><div class="prova"><fieldset class="m-scelta"><legend>Mooring side</legend><div><label><input type="radio" name="lato" id="c-sc1" checked>Starboard</label><label><input type="radio" name="lato" id="c-sc2">Port</label></div></fieldset></div><details class="cod"><summary>Code</summary><pre tabindex="0" aria-label="Code for Choice"><code>&lt;fieldset class=&quot;m-scelta&quot;>
+&lt;legend>Mooring side&lt;/legend>
 &lt;div>
 &lt;label>
-&lt;input type=&quot;radio&quot; name=&quot;lato&quot; id=&quot;c-sc1&quot; checked>Destra&lt;/label>
+&lt;input type=&quot;radio&quot; name=&quot;lato&quot; id=&quot;c-sc1&quot; checked>Starboard&lt;/label>
 &lt;label>
-&lt;input type=&quot;radio&quot; name=&quot;lato&quot; id=&quot;c-sc2&quot;>Sinistra&lt;/label>
+&lt;input type=&quot;radio&quot; name=&quot;lato&quot; id=&quot;c-sc2&quot;>Port&lt;/label>
 &lt;/div>
-&lt;/fieldset></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copia</button><span role="status" class="muto"></span></div></details></article>
-<article id="c-quantita-art"><h3>Quantità</h3><p>Cambia un numero piccolo a passi di uno.</p><div class="prova"><div class="m-quantita"><label for="qta">Persone a bordo</label><div><button type="button" data-meno><svg class="m-icona" viewBox="0 0 24 24" role="img" aria-label="Una in meno"><path d="M5 12h14" /></svg></button><input id="qta" type="number" min="0" max="10" value="2"><button type="button" data-piu><svg class="m-icona" viewBox="0 0 24 24" role="img" aria-label="Una in più"><path d="M5 12h14" /><path d="M12 5v14" /></svg></button></div></div></div><details class="cod"><summary>Codice</summary><pre tabindex="0" aria-label="Codice di Quantità"><code>&lt;div class=&quot;m-quantita&quot;>
-&lt;label for=&quot;qta&quot;>Persone a bordo&lt;/label>
+&lt;/fieldset></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copy</button><span role="status" class="muto"></span></div></details></article>
+<article id="c-quantita-art"><h3>Quantity</h3><p>Changes a small number in steps of one.</p><div class="prova"><div class="m-quantita"><label for="qta">People on board</label><div><button type="button" data-meno><svg class="m-icona" viewBox="0 0 24 24" role="img" aria-label="One fewer"><path d="M5 12h14" /></svg></button><input id="qta" type="number" min="0" max="10" value="2"><button type="button" data-piu><svg class="m-icona" viewBox="0 0 24 24" role="img" aria-label="One more"><path d="M5 12h14" /><path d="M12 5v14" /></svg></button></div></div></div><details class="cod"><summary>Code</summary><pre tabindex="0" aria-label="Code for Quantity"><code>&lt;div class=&quot;m-quantita&quot;>
+&lt;label for=&quot;qta&quot;>People on board&lt;/label>
 &lt;div>
 &lt;button type=&quot;button&quot; data-meno>
-&lt;span data-icona=&quot;minus&quot; data-testo=&quot;Una in meno&quot;>&lt;/span>&lt;/button>
+&lt;span data-icona=&quot;minus&quot; data-testo=&quot;One fewer&quot;>&lt;/span>&lt;/button>
 &lt;input id=&quot;qta&quot; type=&quot;number&quot; min=&quot;0&quot; max=&quot;10&quot; value=&quot;2&quot;>
 &lt;button type=&quot;button&quot; data-piu>
-&lt;span data-icona=&quot;plus&quot; data-testo=&quot;Una in più&quot;>&lt;/span>&lt;/button>&lt;/div>
-&lt;/div></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copia</button><span role="status" class="muto"></span></div></details></article>
-<article id="c-azione-art"><h3>Azione</h3><p>È un pulsante con un contorno sottile. Diventa viola solo mentre è premuto o attivo.</p><div class="prova"><div class="fila"><button type="button" class="m-azione">Conferma arrivo</button><button type="button" class="m-azione lieve">Non ora</button><button type="button" class="m-azione" aria-pressed="true">Attivo</button><button type="button" class="m-azione" disabled>Non disponibile</button></div></div><details class="cod"><summary>Codice</summary><pre tabindex="0" aria-label="Codice di Azione"><code>&lt;div class=&quot;fila&quot;>
-&lt;button type=&quot;button&quot; class=&quot;m-azione&quot;>Conferma arrivo&lt;/button>
-&lt;button type=&quot;button&quot; class=&quot;m-azione lieve&quot;>Non ora&lt;/button>
-&lt;button type=&quot;button&quot; class=&quot;m-azione&quot; aria-pressed=&quot;true&quot;>Attivo&lt;/button>
-&lt;button type=&quot;button&quot; class=&quot;m-azione&quot; disabled>Non disponibile&lt;/button>&lt;/div></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copia</button><span role="status" class="muto"></span></div></details></article>
-<article id="c-allegato-art"><h3>Allegato</h3><p>Raccoglie un file, toccando o trascinando.</p><div class="prova"><button type="button" class="finto" id="finto"><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /><polyline points="17 8 12 3 7 8" /><line x1="12" x2="12" y1="3" y2="15" /></svg><span><span>Aggiungi una foto della barca</span><span data-nome>Tocca qui per provare</span></span></button><div class="m-avanzamento" id="finto-p" hidden><div><label for="finto-b">Simulo il caricamento</label><span></span></div><progress id="finto-b" value="0" max="5"></progress></div><p class="muto">È una simulazione: nessun file viene scelto, letto o inviato.</p></div><details class="cod"><summary>Codice</summary><pre tabindex="0" aria-label="Codice di Allegato"><code>&lt;label class=&quot;m-allegato&quot;>&lt;span data-icona=&quot;upload&quot;>&lt;/span>&lt;span>&lt;span>Aggiungi una foto della barca&lt;/span>&lt;span data-nome>Tocca o trascina qui, fino a 10 MB&lt;/span>&lt;/span>&lt;input id=&quot;al&quot; type=&quot;file&quot; accept=&quot;image/*&quot;>&lt;/label></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copia</button><span role="status" class="muto"></span></div></details></article>
-<article id="c-interruttore-art"><h3>Interruttore</h3><p>Accende o spegne qualcosa con effetto immediato.</p><div class="prova"><label class="m-interruttore"><span>Avvisi agli equipaggi<small>Un messaggio se il vento sale</small></span><input id="in1" type="checkbox" role="switch" checked></label><label class="m-interruttore"><span>Posti liberi sul sito</span><input id="in2" type="checkbox" role="switch"></label></div><details class="cod"><summary>Codice</summary><pre tabindex="0" aria-label="Codice di Interruttore"><code>&lt;label class=&quot;m-interruttore&quot;>
-&lt;span>Avvisi agli equipaggi&lt;small>Un messaggio se il vento sale&lt;/small>&lt;/span>
+&lt;span data-icona=&quot;plus&quot; data-testo=&quot;One more&quot;>&lt;/span>&lt;/button>&lt;/div>
+&lt;/div></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copy</button><span role="status" class="muto"></span></div></details></article>
+<article id="c-azione-art"><h3>Button</h3><p>A button with a thin outline. It turns purple only while it’s pressed or active.</p><div class="prova"><div class="fila"><button type="button" class="m-azione">Confirm arrival</button><button type="button" class="m-azione lieve">Not now</button><button type="button" class="m-azione" aria-pressed="true">Active</button><button type="button" class="m-azione" disabled>Not available</button></div></div><details class="cod"><summary>Code</summary><pre tabindex="0" aria-label="Code for Button"><code>&lt;div class=&quot;fila&quot;>
+&lt;button type=&quot;button&quot; class=&quot;m-azione&quot;>Confirm arrival&lt;/button>
+&lt;button type=&quot;button&quot; class=&quot;m-azione lieve&quot;>Not now&lt;/button>
+&lt;button type=&quot;button&quot; class=&quot;m-azione&quot; aria-pressed=&quot;true&quot;>Active&lt;/button>
+&lt;button type=&quot;button&quot; class=&quot;m-azione&quot; disabled>Not available&lt;/button>&lt;/div></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copy</button><span role="status" class="muto"></span></div></details></article>
+<article id="c-allegato-art"><h3>File upload</h3><p>Collects a file, by tapping or dragging.</p><div class="prova"><button type="button" class="finto" id="finto"><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /><polyline points="17 8 12 3 7 8" /><line x1="12" x2="12" y1="3" y2="15" /></svg><span><span>Add a photo of the boat</span><span data-nome>Tap here to try</span></span></button><div class="m-avanzamento" id="finto-p" hidden><div><label for="finto-b">Simulating the upload</label><span></span></div><progress id="finto-b" value="0" max="5"></progress></div><p class="muto">This is a simulation: no file is chosen, read or sent.</p></div><details class="cod"><summary>Code</summary><pre tabindex="0" aria-label="Code for File upload"><code>&lt;label class=&quot;m-allegato&quot;>&lt;span data-icona=&quot;upload&quot;>&lt;/span>&lt;span>&lt;span>Add a photo of the boat&lt;/span>&lt;span data-nome>Tap or drag here, up to 10 MB&lt;/span>&lt;/span>&lt;input id=&quot;al&quot; type=&quot;file&quot; accept=&quot;image/*&quot;>&lt;/label></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copy</button><span role="status" class="muto"></span></div></details></article>
+<article id="c-interruttore-art"><h3>Switch</h3><p>Turns something on or off with immediate effect.</p><div class="prova"><label class="m-interruttore"><span>Alerts to crews<small>A message if the wind picks up</small></span><input id="in1" type="checkbox" role="switch" checked></label><label class="m-interruttore"><span>Free berths on the website</span><input id="in2" type="checkbox" role="switch"></label></div><details class="cod"><summary>Code</summary><pre tabindex="0" aria-label="Code for Switch"><code>&lt;label class=&quot;m-interruttore&quot;>
+&lt;span>Alerts to crews&lt;small>A message if the wind picks up&lt;/small>&lt;/span>
 &lt;input id=&quot;in1&quot; type=&quot;checkbox&quot; role=&quot;switch&quot; checked>&lt;/label>
 &lt;label class=&quot;m-interruttore&quot;>
-&lt;span>Posti liberi sul sito&lt;/span>
-&lt;input id=&quot;in2&quot; type=&quot;checkbox&quot; role=&quot;switch&quot;>&lt;/label></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copia</button><span role="status" class="muto"></span></div></details></article>
-<article id="c-conferma-art"><h3>Conferma</h3><p>Mette la domanda al posto del pulsante, senza finestre sopra la pagina.</p><div class="prova"><div><button type="button" class="m-azione" data-conferma="La prenotazione di Marta sparirà per sempre." data-si="Elimina" data-no="Tieni" data-segno="trash">Elimina prenotazione</button></div></div><details class="cod"><summary>Codice</summary><pre tabindex="0" aria-label="Codice di Conferma"><code>&lt;div>
-&lt;button type=&quot;button&quot; class=&quot;m-azione&quot; data-conferma=&quot;La prenotazione di Marta sparirà per sempre.&quot; data-si=&quot;Elimina&quot; data-no=&quot;Tieni&quot; data-segno=&quot;trash&quot;>Elimina prenotazione&lt;/button>&lt;/div></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copia</button><span role="status" class="muto"></span></div></details></article>
-<article id="c-opzione-art"><h3>Opzione</h3><p>Fa prendere una sola tra poche alternative che hanno bisogno di una spiegazione.</p><div class="prova"><fieldset class="m-gruppo"><legend>Quando avvisare Marta</legend><label class="m-spunta"><input id="op1" type="radio" name="op" checked><span>Appena si libera un posto<small>Anche la sera</small></span></label><label class="m-spunta"><input id="op2" type="radio" name="op"><span>In orario di apertura<small>Dalle 9 alle 18</small></span></label></fieldset></div><details class="cod"><summary>Codice</summary><pre tabindex="0" aria-label="Codice di Opzione"><code>&lt;fieldset class=&quot;m-gruppo&quot;>
-&lt;legend>Quando avvisare Marta&lt;/legend>
+&lt;span>Free berths on the website&lt;/span>
+&lt;input id=&quot;in2&quot; type=&quot;checkbox&quot; role=&quot;switch&quot;>&lt;/label></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copy</button><span role="status" class="muto"></span></div></details></article>
+<article id="c-conferma-art"><h3>Confirmation</h3><p>Puts the question in place of the button, with no dialog over the page.</p><div class="prova"><div><button type="button" class="m-azione" data-conferma="Marta’s booking will be gone for good." data-si="Delete" data-no="Keep" data-segno="trash">Delete booking</button></div></div><details class="cod"><summary>Code</summary><pre tabindex="0" aria-label="Code for Confirmation"><code>&lt;div>
+&lt;button type=&quot;button&quot; class=&quot;m-azione&quot; data-conferma=&quot;Marta’s booking will be gone for good.&quot; data-si=&quot;Delete&quot; data-no=&quot;Keep&quot; data-segno=&quot;trash&quot;>Delete booking&lt;/button>&lt;/div></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copy</button><span role="status" class="muto"></span></div></details></article>
+<article id="c-opzione-art"><h3>Radio option</h3><p>Lets you pick just one of a few alternatives that need an explanation.</p><div class="prova"><fieldset class="m-gruppo"><legend>When to tell Marta</legend><label class="m-spunta"><input id="op1" type="radio" name="op" checked><span>As soon as a berth is free<small>Evenings too</small></span></label><label class="m-spunta"><input id="op2" type="radio" name="op"><span>During opening hours<small>From 9:00 to 18:00</small></span></label></fieldset></div><details class="cod"><summary>Code</summary><pre tabindex="0" aria-label="Code for Radio option"><code>&lt;fieldset class=&quot;m-gruppo&quot;>
+&lt;legend>When to tell Marta&lt;/legend>
 &lt;label class=&quot;m-spunta&quot;>
 &lt;input id=&quot;op1&quot; type=&quot;radio&quot; name=&quot;op&quot; checked>
-&lt;span>Appena si libera un posto&lt;small>Anche la sera&lt;/small>&lt;/span>&lt;/label>
+&lt;span>As soon as a berth is free&lt;small>Evenings too&lt;/small>&lt;/span>&lt;/label>
 &lt;label class=&quot;m-spunta&quot;>
 &lt;input id=&quot;op2&quot; type=&quot;radio&quot; name=&quot;op&quot;>
-&lt;span>In orario di apertura&lt;small>Dalle 9 alle 18&lt;/small>&lt;/span>&lt;/label>
-&lt;/fieldset></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copia</button><span role="status" class="muto"></span></div></details></article>
-<article id="c-spunta-art"><h3>Spunta</h3><p>Segna una o più cose in un elenco.</p><div class="prova"><fieldset class="m-gruppo" data-tutte><legend>Cosa controllare</legend><label class="m-spunta"><input id="sp0" type="checkbox"><span>Tutto</span></label><div class="m-rientro"><label class="m-spunta"><input id="sp1" type="checkbox" checked><span>Ormeggi</span></label><label class="m-spunta"><input id="sp2" type="checkbox" checked><span>Motore</span></label><label class="m-spunta"><input id="sp3" type="checkbox"><span>Scafo</span></label></div></fieldset><label class="m-spunta"><input id="sp4" type="checkbox" disabled><span>Vele, non presenti</span></label></div><details class="cod"><summary>Codice</summary><pre tabindex="0" aria-label="Codice di Spunta"><code>&lt;fieldset class=&quot;m-gruppo&quot; data-tutte>
-&lt;legend>Cosa controllare&lt;/legend>
+&lt;span>During opening hours&lt;small>From 9:00 to 18:00&lt;/small>&lt;/span>&lt;/label>
+&lt;/fieldset></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copy</button><span role="status" class="muto"></span></div></details></article>
+<article id="c-spunta-art"><h3>Checkbox</h3><p>Marks one or more things in a list.</p><div class="prova"><fieldset class="m-gruppo" data-tutte><legend>What to check</legend><label class="m-spunta"><input id="sp0" type="checkbox"><span>Everything</span></label><div class="m-rientro"><label class="m-spunta"><input id="sp1" type="checkbox" checked><span>Mooring lines</span></label><label class="m-spunta"><input id="sp2" type="checkbox" checked><span>Engine</span></label><label class="m-spunta"><input id="sp3" type="checkbox"><span>Hull</span></label></div></fieldset><label class="m-spunta"><input id="sp4" type="checkbox" disabled><span>Sails, not fitted</span></label></div><details class="cod"><summary>Code</summary><pre tabindex="0" aria-label="Code for Checkbox"><code>&lt;fieldset class=&quot;m-gruppo&quot; data-tutte>
+&lt;legend>What to check&lt;/legend>
 &lt;label class=&quot;m-spunta&quot;>
 &lt;input id=&quot;sp0&quot; type=&quot;checkbox&quot;>
-&lt;span>Tutto&lt;/span>&lt;/label>
+&lt;span>Everything&lt;/span>&lt;/label>
 &lt;div class=&quot;m-rientro&quot;>
 &lt;label class=&quot;m-spunta&quot;>
 &lt;input id=&quot;sp1&quot; type=&quot;checkbox&quot; checked>
-&lt;span>Ormeggi&lt;/span>&lt;/label>
+&lt;span>Mooring lines&lt;/span>&lt;/label>
 &lt;label class=&quot;m-spunta&quot;>
 &lt;input id=&quot;sp2&quot; type=&quot;checkbox&quot; checked>
-&lt;span>Motore&lt;/span>&lt;/label>
+&lt;span>Engine&lt;/span>&lt;/label>
 &lt;label class=&quot;m-spunta&quot;>
 &lt;input id=&quot;sp3&quot; type=&quot;checkbox&quot;>
-&lt;span>Scafo&lt;/span>&lt;/label>
+&lt;span>Hull&lt;/span>&lt;/label>
 &lt;/div>
 &lt;/fieldset>
 &lt;label class=&quot;m-spunta&quot;>
 &lt;input id=&quot;sp4&quot; type=&quot;checkbox&quot; disabled>
-&lt;span>Vele, non presenti&lt;/span>&lt;/label></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copia</button><span role="status" class="muto"></span></div></details></article>
-<article id="c-data-art"><h3>Data</h3><p>Mostra un mese intero dentro la pagina.</p><div class="prova"><div data-data="2027-01-14" data-min="2027-01-07" data-etichetta="Giorno di arrivo"></div></div><details class="cod"><summary>Codice</summary><pre tabindex="0" aria-label="Codice di Data"><code>&lt;div data-data=&quot;2027-01-14&quot; data-min=&quot;2027-01-07&quot; data-etichetta=&quot;Giorno di arrivo&quot;>&lt;/div></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copia</button><span role="status" class="muto"></span></div></details></article>
+&lt;span>Sails, not fitted&lt;/span>&lt;/label></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copy</button><span role="status" class="muto"></span></div></details></article>
+<article id="c-data-art"><h3>Date</h3><p>Shows a whole month inside the page.</p><div class="prova"><div data-data="2027-01-14" data-min="2027-01-07" data-etichetta="Arrival day"></div></div><details class="cod"><summary>Code</summary><pre tabindex="0" aria-label="Code for Date"><code>&lt;div data-data=&quot;2027-01-14&quot; data-min=&quot;2027-01-07&quot; data-etichetta=&quot;Arrival day&quot;>&lt;/div></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copy</button><span role="status" class="muto"></span></div></details></article>
 </div></div>
 <div role="tabpanel" id="gr-Navigazione" aria-labelledby="tab-Navigazione"><div class="lista">
-<article id="c-collegamento-art"><h3>Collegamento</h3><p>Porta in un’altra pagina; un’Azione fa qualcosa.</p><div class="prova"><p style="margin:0">Le regole sono nella <a class="m-link" href="#componenti">guida del porto</a>.</p></div><details class="cod"><summary>Codice</summary><pre tabindex="0" aria-label="Codice di Collegamento"><code>&lt;p style=&quot;margin:0&quot;>Le regole sono nella &lt;a class=&quot;m-link&quot; href=&quot;#componenti&quot;>guida del porto&lt;/a>.&lt;/p></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copia</button><span role="status" class="muto"></span></div></details></article>
-<article id="c-pagine-art"><h3>Pagine</h3><p>Scorre un elenco lungo una pagina alla volta.</p><div class="prova"><nav data-pagine="8" data-pagina="3" aria-label="Pagine delle soste"></nav></div><details class="cod"><summary>Codice</summary><pre tabindex="0" aria-label="Codice di Pagine"><code>&lt;nav data-pagine=&quot;8&quot; data-pagina=&quot;3&quot; aria-label=&quot;Pagine delle soste&quot;>&lt;/nav></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copia</button><span role="status" class="muto"></span></div></details></article>
-<article id="c-testata-art"><h3>Testata</h3><p>Dice dove ti trovi e come tornare.</p><div class="prova"><header class="m-testata"><button type="button"><svg class="m-icona" viewBox="0 0 24 24" role="img" aria-label="Indietro"><path d="m15 18-6-6 6-6" /></svg></button><h2>Libeccio</h2><button type="button"><svg class="m-icona" viewBox="0 0 24 24" role="img" aria-label="Cerca"><circle cx="11" cy="11" r="8" /><path d="m21 21-4.3-4.3" /></svg></button></header></div><details class="cod"><summary>Codice</summary><pre tabindex="0" aria-label="Codice di Testata"><code>&lt;header class=&quot;m-testata&quot;>
+<article id="c-collegamento-art"><h3>Link</h3><p>Takes you to another page; a Button does something.</p><div class="prova"><p style="margin:0">The rules are in the <a class="m-link" href="#componenti">marina guide</a>.</p></div><details class="cod"><summary>Code</summary><pre tabindex="0" aria-label="Code for Link"><code>&lt;p style=&quot;margin:0&quot;>The rules are in the &lt;a class=&quot;m-link&quot; href=&quot;#componenti&quot;>marina guide&lt;/a>.&lt;/p></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copy</button><span role="status" class="muto"></span></div></details></article>
+<article id="c-pagine-art"><h3>Pagination</h3><p>Goes through a long list one page at a time.</p><div class="prova"><nav data-pagine="8" data-pagina="3" aria-label="Pages of stays"></nav></div><details class="cod"><summary>Code</summary><pre tabindex="0" aria-label="Code for Pagination"><code>&lt;nav data-pagine=&quot;8&quot; data-pagina=&quot;3&quot; aria-label=&quot;Pages of stays&quot;>&lt;/nav></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copy</button><span role="status" class="muto"></span></div></details></article>
+<article id="c-testata-art"><h3>Header</h3><p>Says where you are and how to go back.</p><div class="prova"><header class="m-testata"><button type="button"><svg class="m-icona" viewBox="0 0 24 24" role="img" aria-label="Back"><path d="m15 18-6-6 6-6" /></svg></button><h2>Libeccio</h2><button type="button"><svg class="m-icona" viewBox="0 0 24 24" role="img" aria-label="Search"><circle cx="11" cy="11" r="8" /><path d="m21 21-4.3-4.3" /></svg></button></header></div><details class="cod"><summary>Code</summary><pre tabindex="0" aria-label="Code for Header"><code>&lt;header class=&quot;m-testata&quot;>
 &lt;button type=&quot;button&quot;>
-&lt;span data-icona=&quot;chevron-left&quot; data-testo=&quot;Indietro&quot;>&lt;/span>&lt;/button>
+&lt;span data-icona=&quot;chevron-left&quot; data-testo=&quot;Back&quot;>&lt;/span>&lt;/button>
 &lt;h2>Libeccio&lt;/h2>
 &lt;button type=&quot;button&quot;>
-&lt;span data-icona=&quot;search&quot; data-testo=&quot;Cerca&quot;>&lt;/span>&lt;/button>&lt;/header></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copia</button><span role="status" class="muto"></span></div></details></article>
-<article id="c-passi-art"><h3>Passi</h3><p>Mostra l’avanzare in una procedura di tre, quattro o cinque tappe.</p><div class="prova"><ol class="m-passi"><li class="fatto"><svg class="m-icona" viewBox="0 0 24 24" role="img" aria-label="Fatto"><path d="M20 6 9 17l-5-5" /></svg> Barca</li><li aria-current="step">Posto</li><li>Prezzo</li><li>Invio</li></ol></div><details class="cod"><summary>Codice</summary><pre tabindex="0" aria-label="Codice di Passi"><code>&lt;ol class=&quot;m-passi&quot;>
+&lt;span data-icona=&quot;search&quot; data-testo=&quot;Search&quot;>&lt;/span>&lt;/button>&lt;/header></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copy</button><span role="status" class="muto"></span></div></details></article>
+<article id="c-passi-art"><h3>Steps</h3><p>Shows progress through a procedure of three, four or five stages.</p><div class="prova"><ol class="m-passi"><li class="fatto"><svg class="m-icona" viewBox="0 0 24 24" role="img" aria-label="Done"><path d="M20 6 9 17l-5-5" /></svg> Boat</li><li aria-current="step">Berth</li><li>Price</li><li>Send</li></ol></div><details class="cod"><summary>Code</summary><pre tabindex="0" aria-label="Code for Steps"><code>&lt;ol class=&quot;m-passi&quot;>
 &lt;li class=&quot;fatto&quot;>
-&lt;span data-icona=&quot;check&quot; data-testo=&quot;Fatto&quot;>&lt;/span> Barca&lt;/li>
-&lt;li aria-current=&quot;step&quot;>Posto&lt;/li>
-&lt;li>Prezzo&lt;/li>
-&lt;li>Invio&lt;/li>
-&lt;/ol></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copia</button><span role="status" class="muto"></span></div></details></article>
-<article id="c-schede-art"><h3>Schede</h3><p>Divide una cosa sola in viste alternative.</p><div class="prova"><div class="m-schede"><div role="tablist" aria-label="Libeccio"><button type="button" role="tab" id="t1" aria-controls="p1" aria-selected="true">Sosta</button><button type="button" role="tab" id="t2" aria-controls="p2">Servizi</button><button type="button" role="tab" id="t3" aria-controls="p3">Storia</button></div><div role="tabpanel" id="p1" aria-labelledby="t1">Posto B7 fino a domenica.</div><div role="tabpanel" id="p2" aria-labelledby="t2" hidden>Acqua e corrente, 96 €.</div><div role="tabpanel" id="p3" aria-labelledby="t3" hidden>Terza sosta in due anni.</div></div></div><details class="cod"><summary>Codice</summary><pre tabindex="0" aria-label="Codice di Schede"><code>&lt;div class=&quot;m-schede&quot;>
+&lt;span data-icona=&quot;check&quot; data-testo=&quot;Done&quot;>&lt;/span> Boat&lt;/li>
+&lt;li aria-current=&quot;step&quot;>Berth&lt;/li>
+&lt;li>Price&lt;/li>
+&lt;li>Send&lt;/li>
+&lt;/ol></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copy</button><span role="status" class="muto"></span></div></details></article>
+<article id="c-schede-art"><h3>Tabs</h3><p>Divides a single thing into alternative views.</p><div class="prova"><div class="m-schede"><div role="tablist" aria-label="Libeccio"><button type="button" role="tab" id="t1" aria-controls="p1" aria-selected="true">Stay</button><button type="button" role="tab" id="t2" aria-controls="p2">Services</button><button type="button" role="tab" id="t3" aria-controls="p3">History</button></div><div role="tabpanel" id="p1" aria-labelledby="t1">Berth B7 until Sunday.</div><div role="tabpanel" id="p2" aria-labelledby="t2" hidden>Water and power, €96.</div><div role="tabpanel" id="p3" aria-labelledby="t3" hidden>Third stay in two years.</div></div></div><details class="cod"><summary>Code</summary><pre tabindex="0" aria-label="Code for Tabs"><code>&lt;div class=&quot;m-schede&quot;>
 &lt;div role=&quot;tablist&quot; aria-label=&quot;Libeccio&quot;>
-&lt;button type=&quot;button&quot; role=&quot;tab&quot; id=&quot;t1&quot; aria-controls=&quot;p1&quot; aria-selected=&quot;true&quot;>Sosta&lt;/button>
-&lt;button type=&quot;button&quot; role=&quot;tab&quot; id=&quot;t2&quot; aria-controls=&quot;p2&quot;>Servizi&lt;/button>
-&lt;button type=&quot;button&quot; role=&quot;tab&quot; id=&quot;t3&quot; aria-controls=&quot;p3&quot;>Storia&lt;/button>&lt;/div>
-&lt;div role=&quot;tabpanel&quot; id=&quot;p1&quot; aria-labelledby=&quot;t1&quot;>Posto B7 fino a domenica.&lt;/div>
-&lt;div role=&quot;tabpanel&quot; id=&quot;p2&quot; aria-labelledby=&quot;t2&quot; hidden>Acqua e corrente, 96 €.&lt;/div>
-&lt;div role=&quot;tabpanel&quot; id=&quot;p3&quot; aria-labelledby=&quot;t3&quot; hidden>Terza sosta in due anni.&lt;/div>
-&lt;/div></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copia</button><span role="status" class="muto"></span></div></details></article>
-<article id="c-percorso-art"><h3>Percorso</h3><p>Fa vedere quanto sei in profondità. È la linea di Navigazione che scende di un gradino a ogni livello.</p><div class="prova"><nav class="m-percorso" id="perc" data-livelli="Porto,Molo B,Posto 7"></nav><div style="margin-top:28px"><button type="button" class="m-azione" id="perc-giu">Scendi di un livello</button></div></div><details class="cod"><summary>Codice</summary><pre tabindex="0" aria-label="Codice di Percorso"><code>&lt;nav class=&quot;m-percorso&quot; id=&quot;perc&quot; data-livelli=&quot;Porto,Molo B,Posto 7&quot;>&lt;/nav>
+&lt;button type=&quot;button&quot; role=&quot;tab&quot; id=&quot;t1&quot; aria-controls=&quot;p1&quot; aria-selected=&quot;true&quot;>Stay&lt;/button>
+&lt;button type=&quot;button&quot; role=&quot;tab&quot; id=&quot;t2&quot; aria-controls=&quot;p2&quot;>Services&lt;/button>
+&lt;button type=&quot;button&quot; role=&quot;tab&quot; id=&quot;t3&quot; aria-controls=&quot;p3&quot;>History&lt;/button>&lt;/div>
+&lt;div role=&quot;tabpanel&quot; id=&quot;p1&quot; aria-labelledby=&quot;t1&quot;>Berth B7 until Sunday.&lt;/div>
+&lt;div role=&quot;tabpanel&quot; id=&quot;p2&quot; aria-labelledby=&quot;t2&quot; hidden>Water and power, €96.&lt;/div>
+&lt;div role=&quot;tabpanel&quot; id=&quot;p3&quot; aria-labelledby=&quot;t3&quot; hidden>Third stay in two years.&lt;/div>
+&lt;/div></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copy</button><span role="status" class="muto"></span></div></details></article>
+<article id="c-percorso-art"><h3>Path</h3><p>Shows how deep you are. It’s the Navigation line, going down a step at every level.</p><div class="prova"><nav class="m-percorso" id="perc" data-livelli="Marina,Pier B,Berth 7"></nav><div style="margin-top:28px"><button type="button" class="m-azione" id="perc-giu">Go down a level</button></div></div><details class="cod"><summary>Code</summary><pre tabindex="0" aria-label="Code for Path"><code>&lt;nav class=&quot;m-percorso&quot; id=&quot;perc&quot; data-livelli=&quot;Marina,Pier B,Berth 7&quot;>&lt;/nav>
 &lt;div style=&quot;margin-top:28px&quot;>
-&lt;button type=&quot;button&quot; class=&quot;m-azione&quot; id=&quot;perc-giu&quot;>Scendi di un livello&lt;/button>&lt;/div></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copia</button><span role="status" class="muto"></span></div></details></article>
-<article id="c-menu-art"><h3>Menu</h3><p>Raccoglie le azioni che servono di rado.</p><div class="prova"><div><button type="button" class="m-azione" data-apre="men" aria-expanded="true"><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="1" /><circle cx="19" cy="12" r="1" /><circle cx="5" cy="12" r="1" /></svg>Altro</button><div class="m-menu" id="men"><button type="button"><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" /><path d="M14 2v4a2 2 0 0 0 2 2h4" /></svg>Duplica</button><button type="button"><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2v4" /><path d="M16 2v4" /><rect width="18" height="18" x="3" y="4" rx="2" /><path d="M3 10h18" /></svg>Sposta a un altro giorno</button><button type="button"><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg>Affida a un collega</button></div></div></div><details class="cod"><summary>Codice</summary><pre tabindex="0" aria-label="Codice di Menu"><code>&lt;div>
+&lt;button type=&quot;button&quot; class=&quot;m-azione&quot; id=&quot;perc-giu&quot;>Go down a level&lt;/button>&lt;/div></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copy</button><span role="status" class="muto"></span></div></details></article>
+<article id="c-menu-art"><h3>Menu</h3><p>Gathers the actions that are rarely needed.</p><div class="prova"><div><button type="button" class="m-azione" data-apre="men" aria-expanded="true"><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="1" /><circle cx="19" cy="12" r="1" /><circle cx="5" cy="12" r="1" /></svg>More</button><div class="m-menu" id="men"><button type="button"><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" /><path d="M14 2v4a2 2 0 0 0 2 2h4" /></svg>Duplicate</button><button type="button"><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2v4" /><path d="M16 2v4" /><rect width="18" height="18" x="3" y="4" rx="2" /><path d="M3 10h18" /></svg>Move to another day</button><button type="button"><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /><path d="m12 5 7 7-7 7" /></svg>Hand over to a colleague</button></div></div></div><details class="cod"><summary>Code</summary><pre tabindex="0" aria-label="Code for Menu"><code>&lt;div>
 &lt;button type=&quot;button&quot; class=&quot;m-azione&quot; data-apre=&quot;men&quot; aria-expanded=&quot;true&quot;>
-&lt;span data-icona=&quot;more&quot;>&lt;/span>Altro&lt;/button>
+&lt;span data-icona=&quot;more&quot;>&lt;/span>More&lt;/button>
 &lt;div class=&quot;m-menu&quot; id=&quot;men&quot;>
 &lt;button type=&quot;button&quot;>
-&lt;span data-icona=&quot;file&quot;>&lt;/span>Duplica&lt;/button>
+&lt;span data-icona=&quot;file&quot;>&lt;/span>Duplicate&lt;/button>
 &lt;button type=&quot;button&quot;>
-&lt;span data-icona=&quot;calendar&quot;>&lt;/span>Sposta a un altro giorno&lt;/button>
+&lt;span data-icona=&quot;calendar&quot;>&lt;/span>Move to another day&lt;/button>
 &lt;button type=&quot;button&quot;>
-&lt;span data-icona=&quot;arrow-right&quot;>&lt;/span>Affida a un collega&lt;/button>&lt;/div>
-&lt;/div></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copia</button><span role="status" class="muto"></span></div></details></article>
-<article id="c-navigazione-art"><h3>Navigazione</h3><p>Porta alle sezioni principali, da tre a cinque. Il separatore è una linea: piatta quando non c’è niente, si alza sopra la sezione che ha una novità e la dice a parole.</p><div class="prova"><nav class="m-nav" aria-label="Sezioni"><button type="button" aria-current="page"><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" /><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /></svg>Oggi</button><button type="button" data-nota="2 in arrivo"><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 21c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1 .6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1" /><path d="M19.38 20A11.6 11.6 0 0 0 21 14l-9-4-9 4c0 2.9.94 5.34 2.81 7.76" /><path d="M19 13V7a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v6" /><path d="M12 10v4" /><path d="M12 2v3" /></svg>Barche</button><button type="button"><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z" /><path d="M15 5.764v15" /><path d="M9 3.236v15" /></svg>Posti</button><button type="button" data-nota="Urgente" data-urgente><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="12" x="2" y="6" rx="2" /><circle cx="12" cy="12" r="2" /><path d="M6 12h.01M18 12h.01" /></svg>Conti</button></nav><p class="l" style="margin:4px 0 20px">Di lato, su schermi larghi</p><nav class="m-nav lato" aria-label="Sezioni, schermo largo"><button type="button" aria-current="page"><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" /><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /></svg>Oggi</button><button type="button" data-nota="2 in arrivo"><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 21c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1 .6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1" /><path d="M19.38 20A11.6 11.6 0 0 0 21 14l-9-4-9 4c0 2.9.94 5.34 2.81 7.76" /><path d="M19 13V7a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v6" /><path d="M12 10v4" /><path d="M12 2v3" /></svg>Barche</button><button type="button"><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z" /><path d="M15 5.764v15" /><path d="M9 3.236v15" /></svg>Posti</button><button type="button" data-nota="Urgente" data-urgente><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="12" x="2" y="6" rx="2" /><circle cx="12" cy="12" r="2" /><path d="M6 12h.01M18 12h.01" /></svg>Conti</button></nav></div><details class="cod"><summary>Codice</summary><pre tabindex="0" aria-label="Codice di Navigazione"><code>&lt;nav class=&quot;m-nav&quot; aria-label=&quot;Sezioni&quot;>
+&lt;span data-icona=&quot;arrow-right&quot;>&lt;/span>Hand over to a colleague&lt;/button>&lt;/div>
+&lt;/div></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copy</button><span role="status" class="muto"></span></div></details></article>
+<article id="c-navigazione-art"><h3>Navigation</h3><p>Takes you to the main sections, from three to five. The divider is a line: flat when there’s nothing, it rises above the section that has news and says it in words.</p><div class="prova"><nav class="m-nav" aria-label="Sections"><button type="button" aria-current="page"><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" /><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /></svg>Today</button><button type="button" data-nota="2 arriving"><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 21c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1 .6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1" /><path d="M19.38 20A11.6 11.6 0 0 0 21 14l-9-4-9 4c0 2.9.94 5.34 2.81 7.76" /><path d="M19 13V7a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v6" /><path d="M12 10v4" /><path d="M12 2v3" /></svg>Boats</button><button type="button"><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z" /><path d="M15 5.764v15" /><path d="M9 3.236v15" /></svg>Berths</button><button type="button" data-nota="Urgent" data-urgente><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="12" x="2" y="6" rx="2" /><circle cx="12" cy="12" r="2" /><path d="M6 12h.01M18 12h.01" /></svg>Money</button></nav><p class="l" style="margin:4px 0 20px">At the side, on wide screens</p><nav class="m-nav lato" aria-label="Sections, wide screen"><button type="button" aria-current="page"><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" /><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /></svg>Today</button><button type="button" data-nota="2 arriving"><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 21c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1 .6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1" /><path d="M19.38 20A11.6 11.6 0 0 0 21 14l-9-4-9 4c0 2.9.94 5.34 2.81 7.76" /><path d="M19 13V7a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v6" /><path d="M12 10v4" /><path d="M12 2v3" /></svg>Boats</button><button type="button"><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z" /><path d="M15 5.764v15" /><path d="M9 3.236v15" /></svg>Berths</button><button type="button" data-nota="Urgent" data-urgente><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="12" x="2" y="6" rx="2" /><circle cx="12" cy="12" r="2" /><path d="M6 12h.01M18 12h.01" /></svg>Money</button></nav></div><details class="cod"><summary>Code</summary><pre tabindex="0" aria-label="Code for Navigation"><code>&lt;nav class=&quot;m-nav&quot; aria-label=&quot;Sections&quot;>
 &lt;button type=&quot;button&quot; aria-current=&quot;page&quot;>
-&lt;span data-icona=&quot;home&quot;>&lt;/span>Oggi&lt;/button>
-&lt;button type=&quot;button&quot; data-nota=&quot;2 in arrivo&quot;>
-&lt;span data-icona=&quot;ship&quot;>&lt;/span>Barche&lt;/button>
+&lt;span data-icona=&quot;home&quot;>&lt;/span>Today&lt;/button>
+&lt;button type=&quot;button&quot; data-nota=&quot;2 arriving&quot;>
+&lt;span data-icona=&quot;ship&quot;>&lt;/span>Boats&lt;/button>
 &lt;button type=&quot;button&quot;>
-&lt;span data-icona=&quot;map&quot;>&lt;/span>Posti&lt;/button>
-&lt;button type=&quot;button&quot; data-nota=&quot;Urgente&quot; data-urgente>
-&lt;span data-icona=&quot;cash&quot;>&lt;/span>Conti&lt;/button>&lt;/nav>
-&lt;p class=&quot;l&quot; style=&quot;margin:4px 0 20px&quot;>Di lato, su schermi larghi&lt;/p>
-&lt;nav class=&quot;m-nav lato&quot; aria-label=&quot;Sezioni, schermo largo&quot;>
+&lt;span data-icona=&quot;map&quot;>&lt;/span>Berths&lt;/button>
+&lt;button type=&quot;button&quot; data-nota=&quot;Urgent&quot; data-urgente>
+&lt;span data-icona=&quot;cash&quot;>&lt;/span>Money&lt;/button>&lt;/nav>
+&lt;p class=&quot;l&quot; style=&quot;margin:4px 0 20px&quot;>At the side, on wide screens&lt;/p>
+&lt;nav class=&quot;m-nav lato&quot; aria-label=&quot;Sections, wide screen&quot;>
 &lt;button type=&quot;button&quot; aria-current=&quot;page&quot;>
-&lt;span data-icona=&quot;home&quot;>&lt;/span>Oggi&lt;/button>
-&lt;button type=&quot;button&quot; data-nota=&quot;2 in arrivo&quot;>
-&lt;span data-icona=&quot;ship&quot;>&lt;/span>Barche&lt;/button>
+&lt;span data-icona=&quot;home&quot;>&lt;/span>Today&lt;/button>
+&lt;button type=&quot;button&quot; data-nota=&quot;2 arriving&quot;>
+&lt;span data-icona=&quot;ship&quot;>&lt;/span>Boats&lt;/button>
 &lt;button type=&quot;button&quot;>
-&lt;span data-icona=&quot;map&quot;>&lt;/span>Posti&lt;/button>
-&lt;button type=&quot;button&quot; data-nota=&quot;Urgente&quot; data-urgente>
-&lt;span data-icona=&quot;cash&quot;>&lt;/span>Conti&lt;/button>&lt;/nav></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copia</button><span role="status" class="muto"></span></div></details></article>
+&lt;span data-icona=&quot;map&quot;>&lt;/span>Berths&lt;/button>
+&lt;button type=&quot;button&quot; data-nota=&quot;Urgent&quot; data-urgente>
+&lt;span data-icona=&quot;cash&quot;>&lt;/span>Money&lt;/button>&lt;/nav></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copy</button><span role="status" class="muto"></span></div></details></article>
 </div></div>
 <div role="tabpanel" id="gr-Contenuti" aria-labelledby="tab-Contenuti"><div class="lista">
-<article id="c-persona-art"><h3>Persona</h3><p>Identifica qualcuno con iniziali o foto e nome.</p><div class="prova"><div class="m-persona"><span aria-hidden="true">MR</span><span>Marta Riva<small>Armatrice di Libeccio</small></span></div></div><details class="cod"><summary>Codice</summary><pre tabindex="0" aria-label="Codice di Persona"><code>&lt;div class=&quot;m-persona&quot;>
+<article id="c-persona-art"><h3>Person</h3><p>Identifies someone with initials or a photo and a name.</p><div class="prova"><div class="m-persona"><span aria-hidden="true">MR</span><span>Marta Riva<small>Owner of Libeccio</small></span></div></div><details class="cod"><summary>Code</summary><pre tabindex="0" aria-label="Code for Person"><code>&lt;div class=&quot;m-persona&quot;>
 &lt;span aria-hidden=&quot;true&quot;>MR&lt;/span>
-&lt;span>Marta Riva&lt;small>Armatrice di Libeccio&lt;/small>&lt;/span>&lt;/div></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copia</button><span role="status" class="muto"></span></div></details></article>
-<article id="c-etichetta-art"><h3>Etichetta</h3><p>È un filtro da accendere o una parola da togliere.</p><div class="prova"><div class="m-etichette"><button type="button" class="m-etichetta" aria-pressed="true">In arrivo</button><button type="button" class="m-etichetta" aria-pressed="false">Prenotata</button></div><div class="m-etichette" aria-label="Servizi"><span class="m-etichetta">Acqua<button type="button" data-togli><svg class="m-icona" viewBox="0 0 24 24" role="img" aria-label="Togli Acqua"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg></button></span><span class="m-etichetta">Corrente<button type="button" data-togli><svg class="m-icona" viewBox="0 0 24 24" role="img" aria-label="Togli Corrente"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg></button></span></div></div><details class="cod"><summary>Codice</summary><pre tabindex="0" aria-label="Codice di Etichetta"><code>&lt;div class=&quot;m-etichette&quot;>
-&lt;button type=&quot;button&quot; class=&quot;m-etichetta&quot; aria-pressed=&quot;true&quot;>In arrivo&lt;/button>
-&lt;button type=&quot;button&quot; class=&quot;m-etichetta&quot; aria-pressed=&quot;false&quot;>Prenotata&lt;/button>&lt;/div>
-&lt;div class=&quot;m-etichette&quot; aria-label=&quot;Servizi&quot;>
-&lt;span class=&quot;m-etichetta&quot;>Acqua&lt;button type=&quot;button&quot; data-togli>
-&lt;span data-icona=&quot;x&quot; data-testo=&quot;Togli Acqua&quot;>&lt;/span>&lt;/button>&lt;/span>
-&lt;span class=&quot;m-etichetta&quot;>Corrente&lt;button type=&quot;button&quot; data-togli>
-&lt;span data-icona=&quot;x&quot; data-testo=&quot;Togli Corrente&quot;>&lt;/span>&lt;/button>&lt;/span>&lt;/div></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copia</button><span role="status" class="muto"></span></div></details></article>
-<article id="c-aiuto-art"><h3>Aiuto</h3><p>Spiega un termine quando la persona lo chiede.</p><div class="prova"><div class="m-aiuto"><div><span>Acconto</span><button type="button" data-apre="aiu" aria-expanded="true"><svg class="m-icona" viewBox="0 0 24 24" role="img" aria-label="Cos’è l’acconto"><circle cx="12" cy="12" r="10" /><path d="M12 16v-4" /><path d="M12 8h.01" /></svg></button></div><p id="aiu">La parte pagata per tenere il posto.</p></div></div><details class="cod"><summary>Codice</summary><pre tabindex="0" aria-label="Codice di Aiuto"><code>&lt;div class=&quot;m-aiuto&quot;>
+&lt;span>Marta Riva&lt;small>Owner of Libeccio&lt;/small>&lt;/span>&lt;/div></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copy</button><span role="status" class="muto"></span></div></details></article>
+<article id="c-etichetta-art"><h3>Tag</h3><p>A filter to turn on or a word to remove.</p><div class="prova"><div class="m-etichette"><button type="button" class="m-etichetta" aria-pressed="true">Arriving</button><button type="button" class="m-etichetta" aria-pressed="false">Booked</button></div><div class="m-etichette" aria-label="Services"><span class="m-etichetta">Water<button type="button" data-togli><svg class="m-icona" viewBox="0 0 24 24" role="img" aria-label="Remove Water"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg></button></span><span class="m-etichetta">Power<button type="button" data-togli><svg class="m-icona" viewBox="0 0 24 24" role="img" aria-label="Remove Power"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg></button></span></div></div><details class="cod"><summary>Code</summary><pre tabindex="0" aria-label="Code for Tag"><code>&lt;div class=&quot;m-etichette&quot;>
+&lt;button type=&quot;button&quot; class=&quot;m-etichetta&quot; aria-pressed=&quot;true&quot;>Arriving&lt;/button>
+&lt;button type=&quot;button&quot; class=&quot;m-etichetta&quot; aria-pressed=&quot;false&quot;>Booked&lt;/button>&lt;/div>
+&lt;div class=&quot;m-etichette&quot; aria-label=&quot;Services&quot;>
+&lt;span class=&quot;m-etichetta&quot;>Water&lt;button type=&quot;button&quot; data-togli>
+&lt;span data-icona=&quot;x&quot; data-testo=&quot;Remove Water&quot;>&lt;/span>&lt;/button>&lt;/span>
+&lt;span class=&quot;m-etichetta&quot;>Power&lt;button type=&quot;button&quot; data-togli>
+&lt;span data-icona=&quot;x&quot; data-testo=&quot;Remove Power&quot;>&lt;/span>&lt;/button>&lt;/span>&lt;/div></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copy</button><span role="status" class="muto"></span></div></details></article>
+<article id="c-aiuto-art"><h3>Help</h3><p>Explains a term when the person asks.</p><div class="prova"><div class="m-aiuto"><div><span>Deposit</span><button type="button" data-apre="aiu" aria-expanded="true"><svg class="m-icona" viewBox="0 0 24 24" role="img" aria-label="What the deposit is"><circle cx="12" cy="12" r="10" /><path d="M12 16v-4" /><path d="M12 8h.01" /></svg></button></div><p id="aiu">The part paid to hold the berth.</p></div></div><details class="cod"><summary>Code</summary><pre tabindex="0" aria-label="Code for Help"><code>&lt;div class=&quot;m-aiuto&quot;>
 &lt;div>
-&lt;span>Acconto&lt;/span>
+&lt;span>Deposit&lt;/span>
 &lt;button type=&quot;button&quot; data-apre=&quot;aiu&quot; aria-expanded=&quot;true&quot;>
-&lt;span data-icona=&quot;info&quot; data-testo=&quot;Cos’è l’acconto&quot;>&lt;/span>&lt;/button>&lt;/div>
-&lt;p id=&quot;aiu&quot;>La parte pagata per tenere il posto.&lt;/p>
-&lt;/div></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copia</button><span role="status" class="muto"></span></div></details></article>
-<article id="c-avanzamento-art"><h3>Avanzamento</h3><p>Mostra un’attesa di cui si conosce la fine.</p><div class="prova"><div class="m-avanzamento"><div><label for="pr">Carico le foto</label><span>3 di 5</span></div><progress id="pr" value="3" max="5"></progress></div><div><button type="button" class="m-azione" aria-busy="true">Invio in corso…</button></div></div><details class="cod"><summary>Codice</summary><pre tabindex="0" aria-label="Codice di Avanzamento"><code>&lt;div class=&quot;m-avanzamento&quot;>
+&lt;span data-icona=&quot;info&quot; data-testo=&quot;What the deposit is&quot;>&lt;/span>&lt;/button>&lt;/div>
+&lt;p id=&quot;aiu&quot;>The part paid to hold the berth.&lt;/p>
+&lt;/div></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copy</button><span role="status" class="muto"></span></div></details></article>
+<article id="c-avanzamento-art"><h3>Progress</h3><p>Shows a wait whose end is known.</p><div class="prova"><div class="m-avanzamento"><div><label for="pr">Uploading photos</label><span>3 of 5</span></div><progress id="pr" value="3" max="5"></progress></div><div><button type="button" class="m-azione" aria-busy="true">Sending…</button></div></div><details class="cod"><summary>Code</summary><pre tabindex="0" aria-label="Code for Progress"><code>&lt;div class=&quot;m-avanzamento&quot;>
 &lt;div>
-&lt;label for=&quot;pr&quot;>Carico le foto&lt;/label>
-&lt;span>3 di 5&lt;/span>&lt;/div>
+&lt;label for=&quot;pr&quot;>Uploading photos&lt;/label>
+&lt;span>3 of 5&lt;/span>&lt;/div>
 &lt;progress id=&quot;pr&quot; value=&quot;3&quot; max=&quot;5&quot;>&lt;/progress>&lt;/div>
 &lt;div>
-&lt;button type=&quot;button&quot; class=&quot;m-azione&quot; aria-busy=&quot;true&quot;>Invio in corso…&lt;/button>&lt;/div></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copia</button><span role="status" class="muto"></span></div></details></article>
-<article id="c-stato-art"><h3>Stato</h3><p>Dice a che punto è una cosa, con una forma e una parola.</p><div class="prova"><div class="g" style="gap:8px"><span class="m-stato">Prenotata</span><span class="m-stato corso">In arrivo</span><span class="m-stato fatto">Pronto</span><span class="m-stato bloccato">Bloccato</span></div></div><details class="cod"><summary>Codice</summary><pre tabindex="0" aria-label="Codice di Stato"><code>&lt;div class=&quot;g&quot; style=&quot;gap:8px&quot;>
-&lt;span class=&quot;m-stato&quot;>Prenotata&lt;/span>
-&lt;span class=&quot;m-stato corso&quot;>In arrivo&lt;/span>
-&lt;span class=&quot;m-stato fatto&quot;>Pronto&lt;/span>
-&lt;span class=&quot;m-stato bloccato&quot;>Bloccato&lt;/span>&lt;/div></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copia</button><span role="status" class="muto"></span></div></details></article>
-<article id="c-vuoto-art"><h3>Vuoto</h3><p>Spiega perché una schermata non ha contenuti e cosa fare.</p><div class="prova"><div class="m-vuoto"><h3>Nessun arrivo oggi</h3><p>Quando confermi una prenotazione, la barca compare qui.</p><button type="button" class="m-azione">Nuova prenotazione</button></div></div><details class="cod"><summary>Codice</summary><pre tabindex="0" aria-label="Codice di Vuoto"><code>&lt;div class=&quot;m-vuoto&quot;>
-&lt;h3>Nessun arrivo oggi&lt;/h3>
-&lt;p>Quando confermi una prenotazione, la barca compare qui.&lt;/p>
-&lt;button type=&quot;button&quot; class=&quot;m-azione&quot;>Nuova prenotazione&lt;/button>&lt;/div></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copia</button><span role="status" class="muto"></span></div></details></article>
-<article id="c-dettagli-art"><h3>Dettagli</h3><p>Nasconde un approfondimento che serve a pochi.</p><div class="prova"><details class="m-dettagli" open><summary>Cosa comprende la sosta<svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></summary><div><p>Ormeggio, acqua, corrente e docce.</p></div></details><details class="m-dettagli"><summary>Fino a che ora si arriva<svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></summary><div><p>Fino alle 22. Dopo serve una telefonata.</p></div></details></div><details class="cod"><summary>Codice</summary><pre tabindex="0" aria-label="Codice di Dettagli"><code>&lt;details class=&quot;m-dettagli&quot; open>
-&lt;summary>Cosa comprende la sosta&lt;span data-icona=&quot;chevron-down&quot;>&lt;/span>&lt;/summary>
+&lt;button type=&quot;button&quot; class=&quot;m-azione&quot; aria-busy=&quot;true&quot;>Sending…&lt;/button>&lt;/div></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copy</button><span role="status" class="muto"></span></div></details></article>
+<article id="c-stato-art"><h3>Status</h3><p>Says how far along something is, with a shape and a word.</p><div class="prova"><div class="g" style="gap:8px"><span class="m-stato">Booked</span><span class="m-stato corso">Arriving</span><span class="m-stato fatto">Ready</span><span class="m-stato bloccato">Blocked</span></div></div><details class="cod"><summary>Code</summary><pre tabindex="0" aria-label="Code for Status"><code>&lt;div class=&quot;g&quot; style=&quot;gap:8px&quot;>
+&lt;span class=&quot;m-stato&quot;>Booked&lt;/span>
+&lt;span class=&quot;m-stato corso&quot;>Arriving&lt;/span>
+&lt;span class=&quot;m-stato fatto&quot;>Ready&lt;/span>
+&lt;span class=&quot;m-stato bloccato&quot;>Blocked&lt;/span>&lt;/div></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copy</button><span role="status" class="muto"></span></div></details></article>
+<article id="c-vuoto-art"><h3>Empty state</h3><p>Explains why a screen has no content and what to do.</p><div class="prova"><div class="m-vuoto"><h3>No arrivals today</h3><p>When you confirm a booking, the boat appears here.</p><button type="button" class="m-azione">New booking</button></div></div><details class="cod"><summary>Code</summary><pre tabindex="0" aria-label="Code for Empty state"><code>&lt;div class=&quot;m-vuoto&quot;>
+&lt;h3>No arrivals today&lt;/h3>
+&lt;p>When you confirm a booking, the boat appears here.&lt;/p>
+&lt;button type=&quot;button&quot; class=&quot;m-azione&quot;>New booking&lt;/button>&lt;/div></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copy</button><span role="status" class="muto"></span></div></details></article>
+<article id="c-dettagli-art"><h3>Details</h3><p>Hides extra information that only a few people need.</p><div class="prova"><details class="m-dettagli" open><summary>What the stay includes<svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></summary><div><p>Mooring, water, power and showers.</p></div></details><details class="m-dettagli"><summary>Latest arrival time<svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></summary><div><p>Until 22:00. After that, please call.</p></div></details></div><details class="cod"><summary>Code</summary><pre tabindex="0" aria-label="Code for Details"><code>&lt;details class=&quot;m-dettagli&quot; open>
+&lt;summary>What the stay includes&lt;span data-icona=&quot;chevron-down&quot;>&lt;/span>&lt;/summary>
 &lt;div>
-&lt;p>Ormeggio, acqua, corrente e docce.&lt;/p>
+&lt;p>Mooring, water, power and showers.&lt;/p>
 &lt;/div>
 &lt;/details>
 &lt;details class=&quot;m-dettagli&quot;>
-&lt;summary>Fino a che ora si arriva&lt;span data-icona=&quot;chevron-down&quot;>&lt;/span>&lt;/summary>
+&lt;summary>Latest arrival time&lt;span data-icona=&quot;chevron-down&quot;>&lt;/span>&lt;/summary>
 &lt;div>
-&lt;p>Fino alle 22. Dopo serve una telefonata.&lt;/p>
+&lt;p>Until 22:00. After that, please call.&lt;/p>
 &lt;/div>
-&lt;/details></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copia</button><span role="status" class="muto"></span></div></details></article>
-<article id="c-attesa-art"><h3>Attesa</h3><p>Tiene il posto di una voce che sta arrivando.</p><div class="prova"><div class="m-attesa f-riga" role="status">Carico gli arrivi…</div><div class="m-attesa f-goccia" role="status">Carico i messaggi…</div></div><details class="cod"><summary>Codice</summary><pre tabindex="0" aria-label="Codice di Attesa"><code>&lt;div class=&quot;m-attesa f-riga&quot; role=&quot;status&quot;>Carico gli arrivi…&lt;/div>
-&lt;div class=&quot;m-attesa f-goccia&quot; role=&quot;status&quot;>Carico i messaggi…&lt;/div></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copia</button><span role="status" class="muto"></span></div></details></article>
-<article id="c-avviso-art"><h3>Avviso</h3><p>È un messaggio dentro la pagina, vicino a ciò che lo ha causato.</p><div class="prova"><div class="m-avviso" role="status"><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg><p><strong>Conferma inviata a Marta</strong>Puoi annullare entro un minuto.</p></div><div class="m-avviso"><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M12 16v-4" /><path d="M12 8h.01" /></svg><p>Domani il distributore è chiuso.</p></div><div class="m-avviso errore" role="alert"><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg><div><p><strong>La conferma non è partita</strong>Manca la connessione. Il testo è salvato.</p><div class="m-azioni"><button type="button" class="m-azione">Riprova</button></div></div></div></div><details class="cod"><summary>Codice</summary><pre tabindex="0" aria-label="Codice di Avviso"><code>&lt;div class=&quot;m-avviso&quot; role=&quot;status&quot;>
+&lt;/details></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copy</button><span role="status" class="muto"></span></div></details></article>
+<article id="c-attesa-art"><h3>Placeholder</h3><p>Holds the place of an item that’s on its way.</p><div class="prova"><div class="m-attesa f-riga" role="status">Loading arrivals…</div><div class="m-attesa f-goccia" role="status">Loading messages…</div></div><details class="cod"><summary>Code</summary><pre tabindex="0" aria-label="Code for Placeholder"><code>&lt;div class=&quot;m-attesa f-riga&quot; role=&quot;status&quot;>Loading arrivals…&lt;/div>
+&lt;div class=&quot;m-attesa f-goccia&quot; role=&quot;status&quot;>Loading messages…&lt;/div></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copy</button><span role="status" class="muto"></span></div></details></article>
+<article id="c-avviso-art"><h3>Notice</h3><p>A message inside the page, near whatever caused it.</p><div class="prova"><div class="m-avviso" role="status"><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg><p><strong>Confirmation sent to Marta</strong>You can undo it within a minute.</p></div><div class="m-avviso"><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M12 16v-4" /><path d="M12 8h.01" /></svg><p>The fuel dock is closed tomorrow.</p></div><div class="m-avviso errore" role="alert"><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg><div><p><strong>The confirmation wasn’t sent</strong>There’s no connection. The text is saved.</p><div class="m-azioni"><button type="button" class="m-azione">Try again</button></div></div></div></div><details class="cod"><summary>Code</summary><pre tabindex="0" aria-label="Code for Notice"><code>&lt;div class=&quot;m-avviso&quot; role=&quot;status&quot;>
 &lt;span data-icona=&quot;check&quot;>&lt;/span>
 &lt;p>
-&lt;strong>Conferma inviata a Marta&lt;/strong>Puoi annullare entro un minuto.&lt;/p>
+&lt;strong>Confirmation sent to Marta&lt;/strong>You can undo it within a minute.&lt;/p>
 &lt;/div>
 &lt;div class=&quot;m-avviso&quot;>
 &lt;span data-icona=&quot;info&quot;>&lt;/span>
-&lt;p>Domani il distributore è chiuso.&lt;/p>
+&lt;p>The fuel dock is closed tomorrow.&lt;/p>
 &lt;/div>
 &lt;div class=&quot;m-avviso errore&quot; role=&quot;alert&quot;>
 &lt;span data-icona=&quot;close&quot;>&lt;/span>
 &lt;div>
 &lt;p>
-&lt;strong>La conferma non è partita&lt;/strong>Manca la connessione. Il testo è salvato.&lt;/p>
+&lt;strong>The confirmation wasn’t sent&lt;/strong>There’s no connection. The text is saved.&lt;/p>
 &lt;div class=&quot;m-azioni&quot;>
-&lt;button type=&quot;button&quot; class=&quot;m-azione&quot;>Riprova&lt;/button>&lt;/div>
+&lt;button type=&quot;button&quot; class=&quot;m-azione&quot;>Try again&lt;/button>&lt;/div>
 &lt;/div>
-&lt;/div></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copia</button><span role="status" class="muto"></span></div></details></article>
-<article id="c-icona-art"><h3>Icona</h3><p>Accompagna una parola, non la sostituisce. Sono 380, divise in 21 argomenti.</p><div class="prova"><div id="lib"></div></div><details class="cod"><summary>Codice</summary><pre tabindex="0" aria-label="Codice di Icona"><code>&lt;span data-icona=&quot;ship&quot;>&lt;/span>
+&lt;/div></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copy</button><span role="status" class="muto"></span></div></details></article>
+<article id="c-icona-art"><h3>Icon</h3><p>Goes with a word, doesn’t replace it. There are 380, divided into 21 topics.</p><div class="prova"><div id="lib"></div></div><details class="cod"><summary>Code</summary><pre tabindex="0" aria-label="Code for Icon"><code>&lt;span data-icona=&quot;ship&quot;>&lt;/span>
 
-// oppure
+// or
 Altamarea.icona('ship')
-Altamarea.cercaIcone('nave')</code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copia</button><span role="status" class="muto"></span></div></details></article>
-<article id="c-tabella-art"><h3>Tabella</h3><p>Confronta le stesse informazioni su più righe.</p><div class="prova"><div class="m-tabella"><table><caption>Arrivi della settimana</caption><thead><tr><th scope="col"><button type="button">Barca<svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></button></th><th scope="col">Posto</th><th scope="col">Stato</th><th scope="col" class="num"><button type="button">Prezzo<svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></button></th></tr></thead><tbody><tr><th scope="row">Libeccio</th><td>B7</td><td><span class="m-stato corso">In arrivo</span></td><td class="num" data-v="251">251&nbsp;€</td></tr><tr><th scope="row">Stella</th><td>A2</td><td><span class="m-stato bloccato">In ritardo</span></td><td class="num" data-v="80">80&nbsp;€</td></tr><tr><th scope="row">Nina</th><td>C4</td><td><span class="m-stato">Prenotata</span></td><td class="num" data-v="60">60&nbsp;€</td></tr></tbody></table></div></div><details class="cod"><summary>Codice</summary><pre tabindex="0" aria-label="Codice di Tabella"><code>&lt;div class=&quot;m-tabella&quot;>
+Altamarea.cercaIcone('boat')</code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copy</button><span role="status" class="muto"></span></div></details></article>
+<article id="c-tabella-art"><h3>Table</h3><p>Compares the same information across several rows.</p><div class="prova"><div class="m-tabella"><table><caption>This week’s arrivals</caption><thead><tr><th scope="col"><button type="button">Boat<svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></button></th><th scope="col">Berth</th><th scope="col">Status</th><th scope="col" class="num"><button type="button">Price<svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></button></th></tr></thead><tbody><tr><th scope="row">Libeccio</th><td>B7</td><td><span class="m-stato corso">Arriving</span></td><td class="num" data-v="251">€251</td></tr><tr><th scope="row">Stella</th><td>A2</td><td><span class="m-stato bloccato">Late</span></td><td class="num" data-v="80">€80</td></tr><tr><th scope="row">Nina</th><td>C4</td><td><span class="m-stato">Booked</span></td><td class="num" data-v="60">€60</td></tr></tbody></table></div></div><details class="cod"><summary>Code</summary><pre tabindex="0" aria-label="Code for Table"><code>&lt;div class=&quot;m-tabella&quot;>
 &lt;table>
-&lt;caption>Arrivi della settimana&lt;/caption>
+&lt;caption>This week’s arrivals&lt;/caption>
 &lt;thead>
 &lt;tr>
 &lt;th scope=&quot;col&quot;>
-&lt;button type=&quot;button&quot;>Barca&lt;span data-icona=&quot;chevron-down&quot;>&lt;/span>&lt;/button>&lt;/th>
-&lt;th scope=&quot;col&quot;>Posto&lt;/th>
-&lt;th scope=&quot;col&quot;>Stato&lt;/th>
+&lt;button type=&quot;button&quot;>Boat&lt;span data-icona=&quot;chevron-down&quot;>&lt;/span>&lt;/button>&lt;/th>
+&lt;th scope=&quot;col&quot;>Berth&lt;/th>
+&lt;th scope=&quot;col&quot;>Status&lt;/th>
 &lt;th scope=&quot;col&quot; class=&quot;num&quot;>
-&lt;button type=&quot;button&quot;>Prezzo&lt;span data-icona=&quot;chevron-down&quot;>&lt;/span>&lt;/button>&lt;/th>&lt;/tr>
+&lt;button type=&quot;button&quot;>Price&lt;span data-icona=&quot;chevron-down&quot;>&lt;/span>&lt;/button>&lt;/th>&lt;/tr>
 &lt;/thead>
 &lt;tbody>
 &lt;tr>
 &lt;th scope=&quot;row&quot;>Libeccio&lt;/th>
 &lt;td>B7&lt;/td>
 &lt;td>
-&lt;span class=&quot;m-stato corso&quot;>In arrivo&lt;/span>&lt;/td>
-&lt;td class=&quot;num&quot; data-v=&quot;251&quot;>251&amp;nbsp;€&lt;/td>&lt;/tr>
+&lt;span class=&quot;m-stato corso&quot;>Arriving&lt;/span>&lt;/td>
+&lt;td class=&quot;num&quot; data-v=&quot;251&quot;>€251&lt;/td>&lt;/tr>
 &lt;tr>
 &lt;th scope=&quot;row&quot;>Stella&lt;/th>
 &lt;td>A2&lt;/td>
 &lt;td>
-&lt;span class=&quot;m-stato bloccato&quot;>In ritardo&lt;/span>&lt;/td>
-&lt;td class=&quot;num&quot; data-v=&quot;80&quot;>80&amp;nbsp;€&lt;/td>&lt;/tr>
+&lt;span class=&quot;m-stato bloccato&quot;>Late&lt;/span>&lt;/td>
+&lt;td class=&quot;num&quot; data-v=&quot;80&quot;>€80&lt;/td>&lt;/tr>
 &lt;tr>
 &lt;th scope=&quot;row&quot;>Nina&lt;/th>
 &lt;td>C4&lt;/td>
 &lt;td>
-&lt;span class=&quot;m-stato&quot;>Prenotata&lt;/span>&lt;/td>
-&lt;td class=&quot;num&quot; data-v=&quot;60&quot;>60&amp;nbsp;€&lt;/td>&lt;/tr>
-&lt;/tbody>&lt;/table>&lt;/div></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copia</button><span role="status" class="muto"></span></div></details></article>
+&lt;span class=&quot;m-stato&quot;>Booked&lt;/span>&lt;/td>
+&lt;td class=&quot;num&quot; data-v=&quot;60&quot;>€60&lt;/td>&lt;/tr>
+&lt;/tbody>&lt;/table>&lt;/div></code></pre><div class="fila"><button type="button" class="m-azione" data-copia="c">Copy</button><span role="status" class="muto"></span></div></details></article>
 </div></div>
   </div>
   </div>
@@ -547,33 +552,33 @@ Altamarea.cercaIcone('nave')</code></pre><div class="fila"><button type="button"
   <div class="riva" style="--p:62%"><svg viewBox="0 0 40 28" aria-hidden="true"><path fill="none" stroke="currentColor" d="M0 27.5C20 27.5 20 .5 40 .5"/></svg></div>
   <div class="largo">
   <div class="capo">
-    <h2>Tre file e sei dentro</h2>
-    <p>Non c’è niente da compilare. Scarichi la cartella, colleghi due fogli di stile e uno script, e i componenti si attivano da soli. In tutto sono 55 KB compressi, più 51 KB di carattere.</p>
+    <h2>Three files and you’re in</h2>
+    <p>There’s nothing to compile. Download the folder, link two style sheets and one script, and the components start by themselves. In all it’s 57 KB compressed, plus 51 KB for the typeface.</p>
   </div>
   <div class="codice-e-testo">
     <div>
-      <h3>Scarica Altamarea</h3>
-      <p>Su GitHub trovi i componenti, le icone, il carattere Albert Sans e la guida con le regole d’uso.</p>
-      <p class="fila"><a class="m-azione piena" href="https://github.com/erikvikinglab/altamarea">Scarica da GitHub</a><button type="button" class="m-azione" data-copia="inizio">Copia l’esempio</button></p>
+      <h3>Download Altamarea</h3>
+      <p>On GitHub you’ll find the components, the icons, the Albert Sans typeface and the guide with the rules of use.</p>
+      <p class="fila"><a class="m-azione piena" href="https://github.com/erikvikinglab/altamarea">Download from GitHub</a><button type="button" class="m-azione" data-copia="inizio">Copy the example</button></p>
       <p role="status" class="muto" id="copiato"></p>
-      <h3>Licenze</h3>
-      <p>Altamarea è open source, con licenza <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a>: la usi gratis, anche in app private o in vendita, conservando licenza e avvisi. Nome e logo restano di Erik Viking Lab. Il carattere Albert Sans e le icone Lucide sono gratuiti anche per uso commerciale e si possono ridistribuire. <a href="altamarea/LICENZE.txt">Leggi le licenze dei materiali</a>.</p>
+      <h3>Licences</h3>
+      <p>Altamarea is open source, under the <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a> licence: use it for free, even in private or paid apps, keeping the licence and notices. The name and logo remain the property of Erik Viking Lab. The Albert Sans typeface and the Lucide icons are also free for commercial use and can be redistributed. <a href="altamarea/LICENZE.txt">Read the licences of the materials</a>.</p>
     </div>
-    <pre tabindex="0" id="inizio-cod" aria-label="Esempio completo"><code id="inizio-t">&lt;link rel=&quot;stylesheet&quot; href=&quot;altamarea/tokens.css&quot;>
+    <pre tabindex="0" id="inizio-cod" aria-label="Complete example"><code id="inizio-t">&lt;link rel=&quot;stylesheet&quot; href=&quot;altamarea/tokens.css&quot;>
 &lt;link rel=&quot;stylesheet&quot; href=&quot;altamarea/bundle.css&quot;>
 
-&lt;div id=&quot;oggi&quot;>&lt;/div>
+&lt;div id=&quot;today&quot;>&lt;/div>
 
 &lt;script src=&quot;altamarea/bundle.js&quot;>&lt;/script>
 &lt;script>
-  Altamarea.Schermo(document.getElementById('oggi'), {
+  Altamarea.Schermo(document.getElementById('today'), {
     voci: [
-      { id: 'arrivi', nome: 'Arrivi', livello: 'attivo',
-        goccia: '3 oggi', riga: 'Libeccio alle 11:30',
-        titolo: 'Libeccio arriva tra 10 minuti' },
-      { id: 'posti', nome: 'Posti barca', livello: 'fermo',
-        goccia: '6 liberi', riga: '42 occupati su 48',
-        titolo: '6 posti liberi stanotte' }
+      { id: 'arrivals', nome: 'Arrivals', livello: 'attivo',
+        goccia: '3 today', riga: 'Libeccio at 11:30',
+        titolo: 'Libeccio in 10 minutes' },
+      { id: 'berths', nome: 'Berths', livello: 'fermo',
+        goccia: '6 free', riga: '42 of 48 taken',
+        titolo: '6 free berths tonight' }
     ]
   });
 &lt;/script></code></pre>
@@ -584,16 +589,17 @@ Altamarea.cercaIcone('nave')</code></pre><div class="fila"><button type="button"
 <section id="domande">
   <div class="riva su" style="--p:25%"><svg viewBox="0 0 40 28" aria-hidden="true"><path fill="none" stroke="currentColor" d="M0 27.5C20 27.5 20 .5 40 .5"/></svg></div>
   <div class="largo domande">
-  <h2>Domande frequenti</h2>
+  <h2>Frequently asked questions</h2>
   <div>
-    <details class="m-dettagli"><summary>Che cos’è un design system?<svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></summary><div><p>È l’insieme di regole, componenti e materiali con cui si costruisce l’interfaccia di un’applicazione: pulsanti, campi, colori, caratteri, parole. Serve a non ridisegnare tutto ogni volta e a dare alle schermate lo stesso comportamento.</p></div></details>
-    <details class="m-dettagli"><summary>È gratis? Posso usarlo in un’app privata o in vendita?<svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></summary><div><p>Sì, a tutte e due. La licenza Apache 2.0 permette di usarlo, modificarlo e venderlo dentro i tuoi prodotti, e non ti obbliga a pubblicare il tuo codice. Se lo distribuisci, conserva il testo della licenza e gli avvisi, e segnala i file che hai modificato.</p></div></details>
-    <details class="m-dettagli"><summary>Posso usarlo con React, Vue o Angular?<svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></summary><div><p>Sì, ma non ci sono ancora componenti pronti per questi framework. Lo stile funziona con qualsiasi HTML. Per il comportamento, chiama <code>Altamarea.avvia(elemento)</code> dopo che il framework ha disegnato la pagina.</p></div></details>
-    <details class="m-dettagli"><summary>Va bene per app iOS e Android?<svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></summary><div><p>Per le app web e quelle che mostrano pagine web, sì. Per le app native non ci sono componenti pronti: puoi riprendere colori, misure e regole, e riscrivere la funzione che distribuisce le 12 unità in Swift o Kotlin.</p></div></details>
-    <details class="m-dettagli"><summary>È accessibile?<svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></summary><div><p>Ci abbiamo lavorato dall’inizio. Le aree da toccare partono da 44 pixel, tutto si usa da tastiera e un’urgenza nuova viene annunciata ai lettori di schermo senza spostare il focus. Nessuno stato è affidato solo al colore. Non abbiamo ancora fatto una verifica esterna né prove con utenti che usano tecnologie assistive.</p></div></details>
-    <details class="m-dettagli"><summary>E se ho più di sette cose da mostrare?<svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></summary><div><p>Sette voci per colonna è il massimo. Le meno importanti si raccolgono in una voce sola, “Altre”, che apre l’elenco completo. Su uno schermo largo le colonne sono due, ognuna con le sue 12 unità.</p></div></details>
-    <details class="m-dettagli"><summary>Posso cambiare il viola?<svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></summary><div><p>Sì. I colori sono variabili CSS in <code>tokens.css</code>: cambia <code>--attivo</code> e <code>--focus</code>. Scegli un colore che si legga bene con il testo bianco sopra, e usalo solo per ciò che è attivo.</p></div></details>
-    <details class="m-dettagli"><summary>C’è il tema scuro?<svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></summary><div><p>Sì, e parte da solo: segue l’impostazione del dispositivo. Per fissarlo scrivi <code>data-tema="notte"</code> o <code>data-tema="giorno"</code> nell’elemento <code>html</code>, oppure in una sola parte della pagina.</p></div></details>
+    <details class="m-dettagli"><summary>What is a design system?<svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></summary><div><p>It’s the set of rules, components and materials used to build an app’s interface: buttons, fields, colours, type, words. It saves you from redrawing everything each time and makes all the screens behave the same way.</p></div></details>
+    <details class="m-dettagli"><summary>Is it free? Can I use it in a private or paid app?<svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></summary><div><p>Yes to both. The Apache 2.0 licence lets you use it, modify it and sell it inside your products, and doesn’t oblige you to publish your code. If you distribute it, keep the licence text and the notices, and mark the files you’ve changed.</p></div></details>
+    <details class="m-dettagli"><summary>Can I use it with React, Vue or Angular?<svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></summary><div><p>Yes, but there are no ready-made components for these frameworks yet. The styles work with any HTML. For the behaviour, call <code>Altamarea.avvia(element)</code> after the framework has drawn the page.</p></div></details>
+    <details class="m-dettagli"><summary>Does it work for iOS and Android apps?<svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></summary><div><p>For web apps and apps that show web pages, yes. There are no ready-made components for native apps: you can reuse the colours, sizes and rules, and rewrite the function that shares out the 12 units in Swift or Kotlin.</p></div></details>
+    <details class="m-dettagli"><summary>Is it accessible?<svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></summary><div><p>We’ve worked on it from the start. Touch areas begin at 44 pixels, everything works from the keyboard, and a new urgent item is announced to screen readers without moving the focus. No state relies on colour alone. We haven’t yet had an external audit or tested with people who use assistive technology.</p></div></details>
+    <details class="m-dettagli"><summary>What if I have more than seven things to show?<svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></summary><div><p>Seven items per column is the maximum. The less important ones are gathered into a single item that opens the full list. On a wide screen there are two columns, each with its own 12 units.</p></div></details>
+    <details class="m-dettagli"><summary>Can I change the purple?<svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></summary><div><p>Yes. The colours are CSS variables in <code>tokens.css</code>: change <code>--attivo</code>, <code>--attivo-testo</code> and <code>--focus</code>, for both light and dark. Choose a colour that’s easy to read with white text on top, and use it only for what’s active.</p></div></details>
+    <details class="m-dettagli"><summary>Is there a dark theme?<svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></summary><div><p>Yes, and it starts by itself: it follows the device setting. To fix it, write <code>data-tema="notte"</code> for dark or <code>data-tema="giorno"</code> for light on the <code>html</code> element, or on just one part of the page.</p></div></details>
+    <details class="m-dettagli"><summary>Which languages does it speak?<svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></summary><div><p>English and Italian. The messages that the components write themselves, such as errors, months and “Urgent”, follow the <code>lang</code> attribute of the page.</p></div></details>
   </div>
   </div>
 </section>
@@ -602,10 +608,11 @@ Altamarea.cercaIcone('nave')</code></pre><div class="fila"><button type="button"
 <footer>
   <div class="riva" style="--p:50%"><svg viewBox="0 0 40 28" aria-hidden="true"><path fill="none" stroke="currentColor" d="M0 27.5C20 27.5 20 .5 40 .5"/></svg></div>
   <div class="largo piede">
-    <div><picture><source srcset="immagini/logo-notte.svg" media="(prefers-color-scheme: dark)"><img src="immagini/logo.svg" width="467" height="114" alt="Altamarea"></picture><p>Il design system per applicazioni che non interrompono.</p></div>
-    <nav aria-label="Fondo pagina"><a href="#funziona">Come funziona</a><a href="#componenti">Componenti</a><a href="#domande">Domande frequenti</a><a href="https://github.com/erikvikinglab/altamarea">GitHub</a><a href="privacy.html">Privacy e cookie</a><a href="altamarea/LICENZE.txt">Licenze dei materiali</a></nav>
-    <div class="lab"><p>Un progetto di</p><a href="https://erikvikinglab.com"><picture><source srcset="immagini/erik-viking-lab-notte.svg" media="(prefers-color-scheme: dark)"><img src="immagini/erik-viking-lab.svg" width="798" height="212" alt="Erik Viking Lab"></picture></a></div>
-    <p class="muto fine">© 2027 Erik Viking Lab. Questo sito non usa cookie.</p>
+    <div><picture><source srcset="immagini/logo-notte.svg" media="(prefers-color-scheme: dark)"><img src="immagini/logo.svg" width="467" height="114" alt="Altamarea"></picture><p>The design system for apps that don’t interrupt.</p></div>
+    <nav aria-label="Footer"><a href="#funziona">How it works</a><a href="#componenti">Components</a><a href="#domande">Questions</a><a href="https://github.com/erikvikinglab/altamarea">GitHub</a><a href="privacy.html">Privacy and cookies</a><a href="altamarea/LICENZE.txt">Material licences</a></nav>
+    <div class="lab"><p>A project by</p><a href="https://erikvikinglab.com"><picture><source srcset="immagini/erik-viking-lab-notte.svg" media="(prefers-color-scheme: dark)"><img src="immagini/erik-viking-lab.svg" width="798" height="212" alt="Erik Viking Lab"></picture></a></div>
+    <nav class="lingue-piede" aria-label="Site languages"><a href="./" hreflang="en" lang="en" aria-current="true">English</a><a href="it/" hreflang="it" lang="it">Italiano</a></nav>
+    <p class="muto fine">© 2027 Erik Viking Lab. This site doesn’t use cookies.</p>
   </div>
 </footer>
 <script src="altamarea/bundle.js"></script>

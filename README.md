@@ -1,54 +1,60 @@
 # Altamarea
 
-Un design system per applicazioni che non interrompono.
+English · [Italiano](README.it.md)
 
-Altamarea è una libreria di 44 componenti in HTML, CSS e JavaScript, senza dipendenze. Ogni schermata ha 12 unità di attenzione: tu dici quanto conta ogni cosa in questo momento, Altamarea le dà la forma giusta e le altre si riducono. Niente finestre sopra la pagina, niente avvisi che spariscono, niente pallini rossi.
+A design system for apps that don’t interrupt.
 
-Da provare: https://altamarea.erikvikinglab.com
+Altamarea is a library of 44 components in HTML, CSS and JavaScript, with no dependencies. Every screen has 12 units of attention: you say how much each thing matters right now, Altamarea gives it the right shape and everything else shrinks. No dialogs over the page, no notices that disappear, no red dots.
 
-## Per iniziare
+Try it: https://altamarea.erikvikinglab.com
 
-1. Scarica il repository con **Code**, poi **Download ZIP**.
-2. Copia la cartella `altamarea` nel tuo progetto.
-3. Collega i file:
+## Getting started
+
+1. Download the repository with **Code**, then **Download ZIP**.
+2. Copy the `altamarea` folder into your project.
+3. Link the files:
 
 ```html
 <link rel="stylesheet" href="altamarea/tokens.css">
 <link rel="stylesheet" href="altamarea/bundle.css">
 
-<div id="oggi"></div>
+<div id="today"></div>
 
 <script src="altamarea/bundle.js"></script>
 <script>
-  Altamarea.Schermo(document.getElementById('oggi'), {
+  Altamarea.Schermo(document.getElementById('today'), {
     voci: [
-      { id: 'arrivi', nome: 'Arrivi', livello: 'attivo',
-        goccia: '3 oggi', riga: 'Libeccio alle 11:30',
-        titolo: 'Libeccio arriva tra 10 minuti' },
-      { id: 'posti', nome: 'Posti barca', livello: 'fermo',
-        goccia: '6 liberi', riga: '42 occupati su 48',
-        titolo: '6 posti liberi stanotte' }
+      { id: 'arrivals', nome: 'Arrivals', livello: 'attivo',
+        goccia: '3 today', riga: 'Libeccio at 11:30',
+        titolo: 'Libeccio in 10 minutes' },
+      { id: 'berths', nome: 'Berths', livello: 'fermo',
+        goccia: '6 free', riga: '42 of 48 taken',
+        titolo: '6 free berths tonight' }
     ]
   });
 </script>
 ```
 
-Lo stesso esempio è in [esempio.html](esempio.html).
+The same example is in [example.html](example.html). Names in the code are in Italian: the [guide](GUIDE.md) explains them.
 
-## Chiaro e scuro
+## Language
 
-I colori seguono l’impostazione del dispositivo. Metti in ogni pagina `<meta name="color-scheme" content="light dark">` e dai allo sfondo `var(--ground)` e al testo `var(--ink)`. Per fissare un tema scrivi `data-tema="giorno"` o `data-tema="notte"` nell’elemento `html`, oppure in una sola parte della pagina.
+The components speak English and Italian. What they write themselves, such as errors, months and “Urgent”, follows the `lang` attribute of the `html` element: with `lang="it"`, or without `lang`, it’s Italian; with any other value, English.
 
-## Che cosa c’è
+## Light and dark
 
-| Cartella o file | Contenuto |
+Colours follow the device setting. In every page, add `<meta name="color-scheme" content="light dark">` and use `var(--ground)` for the background and `var(--ink)` for the text. To fix a theme, write `data-tema="giorno"` (light) or `data-tema="notte"` (dark) on the `html` element, or on just one part of the page.
+
+## What’s inside
+
+| Folder or file | Content |
 | --- | --- |
-| `altamarea/` | La libreria: stile, comportamento, colori e misure, carattere, tipi TypeScript |
-| `GUIDA.md` | Le regole d’uso |
-| `docs/` | Il sito, con tutti i componenti e il loro codice |
+| `altamarea/` | The library: styles, behaviour, colours and sizes, typeface, TypeScript types |
+| `GUIDE.md` | The rules of use |
+| `docs/` | The website, with all the components and their code |
 
-## Licenza
+## Licence
 
-Il codice ha licenza [Apache 2.0](LICENSE): si usa gratis, anche in app private o in vendita. Il nome Altamarea, il nome Erik Viking Lab e i loro loghi non sono compresi nella licenza.
+The code is under the [Apache 2.0](LICENSE) licence: use it for free, even in private or paid apps. The name Altamarea, the name Erik Viking Lab and their logos are not covered by the licence.
 
-Il carattere Albert Sans e le icone Lucide hanno licenze proprie, libere anche per uso commerciale: i testi sono in [altamarea/LICENZE.txt](altamarea/LICENZE.txt).
+The Albert Sans typeface and the Lucide icons have their own licences, which also allow commercial use: the texts are in [altamarea/LICENZE.txt](altamarea/LICENZE.txt).

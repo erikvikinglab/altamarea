@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Altamarea example</title>
+<style>body { background: var(--ground); color: var(--ink); max-width: 420px; margin: 24px auto; padding: 0 16px; }</style>
+</head>
+<body>
+<link rel="stylesheet" href="altamarea/tokens.css">
+<link rel="stylesheet" href="altamarea/bundle.css">
+
+<div id="today"></div>
+
+<script src="altamarea/bundle.js"></script>
+<script>
+  Altamarea.Schermo(document.getElementById('today'), {
+    voci: [
+      { id: 'arrivals', nome: 'Arrivals', livello: 'attivo',
+        goccia: '3 today', riga: 'Libeccio at 11:30',
+        titolo: 'Libeccio in 10 minutes' },
+      { id: 'berths', nome: 'Berths', livello: 'fermo',
+        goccia: '6 free', riga: '42 of 48 taken',
+        titolo: '6 free berths tonight' }
+    ]
+  });
+</script>
+</body>
+</html>

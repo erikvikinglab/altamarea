@@ -92,7 +92,7 @@ Un campo è un solo contorno che contiene, in quest’ordine: icona, prefisso, t
 - L’icona c’è quando il dato ha un formato riconoscibile. Il testo libero resta senza icona.
 - L’etichetta è sempre sopra. Il segnaposto è un esempio, mai l’unica spiegazione.
 - L’unità di misura sta dentro il campo a destra, così la persona scrive solo il numero.
-- Il controllo arriva all’uscita dal campo. L’errore ha contorno più spesso, icona e una frase che dice cosa correggere, tutti in `errore`. Il campo corretto ha una spunta in `attivo`.
+- Il controllo arriva all’uscita dal campo. L’errore ha contorno più spesso, icona e una frase che dice cosa correggere, tutti in `errore`. Il campo corretto ha una spunta in `attivo-testo`.
 - Il campo disattivato è tratteggiato, e se può spiega perché.
 
 Niente si apre sopra la pagina: Menu, Ricerca, Conferma e Aiuto spingono il resto invece di coprirlo.
@@ -104,6 +104,10 @@ Ogni voce è un pulsante che dichiara se è aperta. Un’urgenza nuova viene ann
 ## Uso nel codice
 
 Carica `altamarea/bundle.css` e `altamarea/bundle.js` insieme ad `altamarea/tokens.css`, poi chiama `Altamarea.Schermo(elemento, { voci })`. I componenti standard si attivano da soli al caricamento; per HTML aggiunto dopo chiama `Altamarea.avvia(elemento)`. Il vecchio nome `Marea` resta valido come sinonimo di `Altamarea`. Gli eventi (`marea-campo`) e i token (`gap-marea`, `durata-marea`) non cambiano nome. Nei test usa `Altamarea.verifica(voci)`, che restituisce la lista delle regole violate. `Altamarea.alloca` è una funzione pura e si può riscrivere in Swift o Kotlin.
+
+### Lingue
+
+I componenti scrivono da soli alcune frasi: Urgente, i messaggi dei campi, i mesi, le pagine. Seguono la lingua di `<html lang>`: vuota o `it` dà l’italiano, ogni altra l’inglese. Numeri e date seguono la stessa regola; in inglese la data resta giorno, mese, anno. Se cambi lingua senza ricaricare, ridisegna i componenti. Per i tuoi testi puoi usare `Altamarea.T('Salva', 'Save')`. Nomi di classi, attributi, eventi e funzioni non cambiano.
 
 ## Licenze
 

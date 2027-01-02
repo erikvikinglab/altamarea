@@ -42,6 +42,13 @@ export function Schermo(el: HTMLElement, props: SchermoProps): {
   distruggi(): void;
 };
 
+/** Lingua dei testi scritti dai componenti, letta da <html lang> a ogni uso: vuota o it dà l’italiano, ogni altra l’inglese. */
+export function lingua(): 'it' | 'en';
+/** Sceglie il testo nella lingua della pagina. */
+export function T<X>(it: X, en: X): X;
+/** 'it-IT' o 'en-GB', per numeri e date. */
+export function loc(): string;
+
 /** Attiva i componenti standard dentro la radice. Si può richiamare più volte. */
 export function avvia(radice?: ParentNode): void;
 export const ICONE: NomeIcona[];
@@ -49,7 +56,7 @@ export const ICONE: NomeIcona[];
 export function icona(nome: NomeIcona, testo?: string): string;
 /** Cerca in inglese e in italiano: 'trash', 'cestino', 'elimina'. */
 export function cercaIcone(testo: string): NomeIcona[];
-export const GRUPPI_ICONE: { id: string; nome: string; icone: NomeIcona[]; parole: string[] }[];
+export const GRUPPI_ICONE: { id: string; nome: string; name: string; icone: NomeIcona[]; parole: string[]; words: string[] }[];
 /** Il disegno completo, da salvare o incollare. */
 export function svgIcona(nome: NomeIcona): string;
 export interface PagineProps { pagina?: number; totale?: number; suCambio?(pagina: number): void }
