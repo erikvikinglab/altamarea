@@ -31,11 +31,10 @@ pre{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius-pian
 pre code{overflow-wrap:normal;white-space:pre;font-size:.9375rem;line-height:1.7}
 pre b{font-weight:400;background:var(--attivo);color:var(--on-attivo);padding:3px 7px;border-radius:6px}
 
-/* La riva: la linea della Navigazione, che qui divide le sezioni. */
-.riva{display:grid;grid-template-columns:var(--p) 40px minmax(0,1fr);height:28px}
-.riva::before,.riva::after{content:"";border-bottom:1px solid var(--line);height:28px}
-.riva::after{height:1px}
-.riva>svg{display:block;width:40px;height:28px;overflow:visible}
+/* La riva: la linea della Navigazione, che qui divide le sezioni.
+   È un tracciato unico, tratti dritti compresi: con i bordi CSS le giunzioni si vedevano. */
+.riva{display:grid;grid-template-columns:var(--p) 40px minmax(0,1fr);height:28px;overflow:hidden}
+.riva>svg{grid-column:2;display:block;width:40px;height:28px;overflow:visible;color:var(--line)}
 .riva.su{scale:-1 1}
 
 header.largo{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px 32px;padding-block:20px 8px}
