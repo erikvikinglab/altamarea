@@ -173,3 +173,16 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+
+----------------------------------------------------------------------
+SIMBOLO DI GITHUB (usato solo in questo sito, non fa parte di Altamarea)
+   Proprietario: GitHub, Inc.
+   Origine: @primer/octicons 19.44.0, https://github.com/primer/octicons
+   Regole d'uso: https://brand.github.com/foundations/logo
+   Dove si trova: immagini/github-bianco.svg
+   Il simbolo è un marchio di GitHub, Inc. Non è coperto dalla licenza
+   Apache 2.0 né dalle altre licenze elencate qui. Compare senza modifiche nei
+   pulsanti che portano al nostro progetto su GitHub. Chi riusa questo sito o
+   Altamarea deve seguire le regole di GitHub. GitHub non sponsorizza né
+   approva questo progetto.
