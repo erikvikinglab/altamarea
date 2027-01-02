@@ -19,7 +19,7 @@
 <meta property="og:description" content="44 UI components in HTML, CSS and JavaScript. No pop-ups, no toasts, no red dots.">
 <meta property="og:image" content="https://altamarea.erikvikinglab.com/immagini/anteprima.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="The Altamarea logo and the example app Approdo on a phone">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://altamarea.erikvikinglab.com/#sito","url":"https://altamarea.erikvikinglab.com/","name":"Altamarea","inLanguage":"en","publisher":{"@id":"https://altamarea.erikvikinglab.com/#lab"}},{"@type":"Organization","@id":"https://altamarea.erikvikinglab.com/#lab","name":"Erik Viking Lab","url":"https://erikvikinglab.com","sameAs":["https://github.com/erikvikinglab"]},{"@type":"SoftwareSourceCode","name":"Altamarea","url":"https://altamarea.erikvikinglab.com/","codeRepository":"https://github.com/erikvikinglab/altamarea","license":"https://www.apache.org/licenses/LICENSE-2.0","isAccessibleForFree":true,"programmingLanguage":["JavaScript","CSS","HTML"],"inLanguage":"en","author":{"@id":"https://altamarea.erikvikinglab.com/#lab"},"description":"Design system for web apps: 44 UI components in HTML, CSS and JavaScript, with no dependencies."}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://altamarea.erikvikinglab.com/#sito","url":"https://altamarea.erikvikinglab.com/","name":"Altamarea","inLanguage":"en","publisher":{"@id":"https://erikvikinglab.com/#organization"}},{"@type":"Organization","@id":"https://erikvikinglab.com/#organization","name":"Erik Viking Lab","url":"https://erikvikinglab.com","sameAs":["https://github.com/erikvikinglab"]},{"@type":"WebPage","@id":"https://altamarea.erikvikinglab.com/","url":"https://altamarea.erikvikinglab.com/","name":"Altamarea, a design system for apps that don’t interrupt","inLanguage":"en","isPartOf":{"@id":"https://altamarea.erikvikinglab.com/#sito"},"about":{"@id":"https://altamarea.erikvikinglab.com/#altamarea"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://altamarea.erikvikinglab.com/immagini/anteprima.png","width":1200,"height":630}},{"@type":"SoftwareSourceCode","@id":"https://altamarea.erikvikinglab.com/#altamarea","name":"Altamarea","url":"https://altamarea.erikvikinglab.com/","codeRepository":"https://github.com/erikvikinglab/altamarea","license":"https://www.apache.org/licenses/LICENSE-2.0","isAccessibleForFree":true,"programmingLanguage":["JavaScript","CSS","HTML"],"inLanguage":"en","author":{"@id":"https://erikvikinglab.com/#organization"},"description":"Design system for web apps: 44 UI components in HTML, CSS and JavaScript, with no dependencies."}]}</script>
 <meta name="description" content="Altamarea is an open source design system for web apps: 44 UI components in HTML, CSS and JavaScript, with no dependencies. No pop-ups, no red dots.">
 <link rel="icon" href="immagini/icona.svg" type="image/svg+xml">
 <link rel="icon" href="immagini/favicon.ico" sizes="48x48">
@@ -28,6 +28,9 @@
 <link rel="stylesheet" href="altamarea/tokens.css">
 <link rel="stylesheet" href="altamarea/bundle.css">
 <link rel="stylesheet" href="css/sito.css">
+<script defer src="altamarea/bundle.js"></script>
+<script defer src="js/approdo.js"></script>
+<script defer src="js/sito.js"></script>
 </head>
 <body>
 <a class="salta" href="#contenuto">Skip to content</a>
@@ -68,7 +71,7 @@
         <nav class="m-nav" id="nav-eroe" aria-label="Approdo sections, example"><button type="button" aria-current="page"><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" /><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /></svg>Today</button><button type="button"><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.106 5.553a2 2 0 0 0 1.788 0l3.659-1.83A1 1 0 0 1 21 4.619v12.764a1 1 0 0 1-.553.894l-4.553 2.277a2 2 0 0 1-1.788 0l-4.212-2.106a2 2 0 0 0-1.788 0l-3.659 1.83A1 1 0 0 1 3 19.381V6.618a1 1 0 0 1 .553-.894l4.553-2.277a2 2 0 0 1 1.788 0z" /><path d="M15 5.764v15" /><path d="M9 3.236v15" /></svg>Berths</button><button type="button" data-nota="1 arriving"><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 21c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1 .6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1" /><path d="M19.38 20A11.6 11.6 0 0 0 21 14l-9-4-9 4c0 2.9.94 5.34 2.81 7.76" /><path d="M19 13V7a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v6" /><path d="M12 10v4" /><path d="M12 2v3" /></svg>Boats</button><button type="button"><svg class="m-icona" viewBox="0 0 24 24" aria-hidden="true"><rect width="20" height="12" x="2" y="6" rx="2" /><circle cx="12" cy="12" r="2" /><path d="M6 12h.01M18 12h.01" /></svg>Money</button></nav>
       </div></div>
     </div>
-    <figcaption id="esito" role="status">Approdo is a made-up app for a small marina. It’s built with the real components: tap the items.</figcaption>
+    <figcaption><p id="esito" role="status">Approdo is a made-up app for a small marina. It’s built with the real components: tap the items.</p></figcaption>
   </figure>
 </section>
 
@@ -615,8 +618,5 @@ Altamarea.cercaIcone('boat')</code></pre><div class="fila"><button type="button"
     <p class="muto fine">© 2027 Erik Viking Lab. This site doesn’t use cookies.</p>
   </div>
 </footer>
-<script src="altamarea/bundle.js"></script>
-<script src="js/approdo.js"></script>
-<script src="js/sito.js"></script>
 </body>
 </html>
