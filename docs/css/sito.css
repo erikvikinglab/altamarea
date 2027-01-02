@@ -50,6 +50,7 @@ header .sezioni a:hover,.piede nav a:hover,.lingue-piede a:hover{text-decoration
 .fatti{margin-top:20px}
 .scena{display:grid;gap:20px}
 .scena .m-scelta{max-width:560px}
+.invito{display:none}
 .scena figcaption{font-size:.9375rem;color:var(--ink-muted);min-height:3.1em}
 .schermi{position:relative;height:640px}
 .telefono{position:relative;width:100%;max-width:348px;border:1px solid var(--line);border-radius:44px;padding:8px;background:var(--ground)}
@@ -174,6 +175,8 @@ footer.largo{max-width:820px;padding-block:0 36px}
 @media(max-width:1180px){.catalogo .lista{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:1200px){
 .apre{grid-template-columns:minmax(0,1fr)}
+/* Testo e demo sono uno sopra l'altra: la riva e un titolo dicono dove comincia la demo. */
+.invito{display:grid;gap:8px;margin-top:clamp(20px,4vw,40px)}.invito .riva{margin:0 calc(var(--lato)*-1) 28px}.invito h2{font-size:clamp(2rem,5vw,2.75rem)}
 .finestra{zoom:.6;left:150px}}
 @media(max-width:1060px){
 header .sezioni{order:4;width:100%;margin:0;gap:0 20px}

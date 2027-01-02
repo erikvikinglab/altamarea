@@ -16,7 +16,7 @@ const creaApprodo = lingua => {
   return {
     voci, forte,
     calma: con({}),
-    arrivo: con({ arrivi: { livello: 'attivo', titolo: t('Libeccio in 10 minutes', 'Libeccio arriva tra 10 minuti') } }),
+    arrivo: con({ arrivi: { livello: 'attivo', titolo: t('Libeccio in 10 minutes', 'Libeccio tra 10 minuti') } }),
     vento: con({ vento: forte }),
     // Le 17, per il confronto con l'app di sempre.
     sera: con({ arrivi: tardi }), seraVento: con({ arrivi: tardi, vento: forte }),
