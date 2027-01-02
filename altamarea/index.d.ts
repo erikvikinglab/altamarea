@@ -48,6 +48,8 @@ export function lingua(): 'it' | 'en';
 export function T<X>(it: X, en: X): X;
 /** 'it-IT' o 'en-GB', per numeri e date. */
 export function loc(): string;
+/** '180 €' in italiano, '€180' in inglese; le altre unità restano dopo il numero. */
+export function conUnita(numero: number | string, unita?: string): string;
 
 /** Attiva i componenti standard dentro la radice. Si può richiamare più volte. */
 export function avvia(radice?: ParentNode): void;
